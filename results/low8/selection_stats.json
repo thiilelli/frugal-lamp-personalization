@@ -1,0 +1,23 @@
+{
+ "LaMP_2": {
+  "n_dev": 1410,
+  "n_eligible": 629,
+  "n_excluded": 781,
+  "pct_excluded": 55.39,
+  "n_tuning_reserved": 20,
+  "role": "low8",
+  "n_sampled": 334,
+  "profile_size_before": {
+   "mean": 65.53617021276595,
+   "median": 13.0,
+   "min": 3,
+   "max": 774
+  },
+  "profile_size_after": {
+   "mean": 137.71701112877582,
+   "median": 46.0,
+   "min": 16,
+   "max": 774
+  }
+ }
+}

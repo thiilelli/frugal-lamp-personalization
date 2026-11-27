@@ -1,0 +1,65 @@
+{
+ "LaMP_2": {
+  "n_dev": 1410,
+  "n_eligible": 629,
+  "n_excluded": 781,
+  "pct_excluded": 55.39,
+  "n_tuning_reserved": 20,
+  "role": "eval",
+  "n_sampled": 500,
+  "profile_size_before": {
+   "mean": 65.53617021276595,
+   "median": 13.0,
+   "min": 3,
+   "max": 774
+  },
+  "profile_size_after": {
+   "mean": 137.71701112877582,
+   "median": 46.0,
+   "min": 16,
+   "max": 774
+  }
+ },
+ "LaMP_3": {
+  "n_dev": 2500,
+  "n_eligible": 2500,
+  "n_excluded": 0,
+  "pct_excluded": 0.0,
+  "n_tuning_reserved": 20,
+  "role": "eval",
+  "n_sampled": 500,
+  "profile_size_before": {
+   "mean": 182.452,
+   "median": 137.0,
+   "min": 97,
+   "max": 1020
+  },
+  "profile_size_after": {
+   "mean": 182.452,
+   "median": 137.0,
+   "min": 97,
+   "max": 1020
+  }
+ },
+ "LaMP_5": {
+  "n_dev": 1500,
+  "n_eligible": 1500,
+  "n_excluded": 0,
+  "pct_excluded": 0.0,
+  "n_tuning_reserved": 20,
+  "role": "eval",
+  "n_sampled": 500,
+  "profile_size_before": {
+   "mean": 88.10733333333333,
+   "median": 71.0,
+   "min": 47,
+   "max": 533
+  },
+  "profile_size_after": {
+   "mean": 88.10733333333333,
+   "median": 71.0,
+   "min": 47,
+   "max": 533
+  }
+ }
+}

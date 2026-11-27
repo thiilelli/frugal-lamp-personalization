@@ -1,0 +1,693 @@
+===== /kaggle/input/datasets/thillelirouas/frugal-full/logs/LaMP_2__0.5B.log (353 lignes)
+W1126 16:25:36.337000 815 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1126 16:25:36.337000 815 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1126 16:25:36.338000 815 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=815) INFO 11-26 16:25:44 [startup.py:96] non-default args: {'dtype': 'float16', 'seed': 42, 'max_model_len': 6144, 'gpu_memory_utilization': 0.85, 'disable_log_stats': True, 'model': 'Qwen/Qwen2.5-0.5B-Instruct'}
+(MainProcess pid=815) INFO 11-26 16:25:45 [model.py:761] Resolved architecture: Qwen2ForCausalLM
+...
+  sum 150/500  (22173 tok/s)
+  sum 200/500  (23112 tok/s)
+  sum 250/500  (23174 tok/s)
+  sum 300/500  (29100 tok/s)
+  sum 350/500  (27038 tok/s)
+  sum 400/500  (26252 tok/s)
+  sum 450/500  (28622 tok/s)
+  sum 500/500  (26690 tok/s)
+[sum_bm25_k1] déjà faits : 0, à faire : 500
+  sum_bm25_k1 50/500  (19199 tok/s)
+  sum_bm25_k1 100/500  (19032 tok/s)
+  sum_bm25_k1 150/500  (19834 tok/s)
+  sum_bm25_k1 200/500  (19292 tok/s)
+  sum_bm25_k1 250/500  (19130 tok/s)
+  sum_bm25_k1 300/500  (20012 tok/s)
+  sum_bm25_k1 350/500  (21071 tok/s)
+  sum_bm25_k1 400/500  (20714 tok/s)
+  sum_bm25_k1 450/500  (20256 tok/s)
+  sum_bm25_k1 500/500  (21062 tok/s)
+TERMINÉ
+(MainProcess pid=815) INFO 11-26 16:33:48 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=849) INFO 11-26 16:33:48 [core.py:1698] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=849) INFO 11-26 16:33:48 [core.py:1889] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=849) INFO 11-26 16:33:48 [core.py:1920] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=849) INFO 11-26 16:33:48 [core.py:1746] [shutdown] EngineCore: exiting busy loop
+
+===== /kaggle/input/datasets/thillelirouas/frugal-full/logs/LaMP_2__1.5B.log (372 lignes)
+W1126 19:18:37.183000 1462 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1126 19:18:37.184000 1462 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1126 19:18:37.184000 1462 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=1462) INFO 11-26 19:18:44 [startup.py:96] non-default args: {'dtype': 'float16', 'seed': 42, 'max_model_len': 6144, 'gpu_memory_utilization': 0.85, 'disable_log_stats': True, 'model': 'Qwen/Qwen2.5-1.5B-Instruct'}
+(MainProcess pid=1462) INFO 11-26 19:18:44 [model.py:761] Resolved architecture: Qwen2ForCausalLM
+...
+  sum 150/500  (7719 tok/s)
+  sum 200/500  (7536 tok/s)
+  sum 250/500  (8571 tok/s)
+  sum 300/500  (9873 tok/s)
+  sum 350/500  (9429 tok/s)
+  sum 400/500  (9745 tok/s)
+  sum 450/500  (9416 tok/s)
+  sum 500/500  (9353 tok/s)
+[sum_bm25_k1] déjà faits : 0, à faire : 500
+  sum_bm25_k1 50/500  (6421 tok/s)
+  sum_bm25_k1 100/500  (6397 tok/s)
+  sum_bm25_k1 150/500  (6892 tok/s)
+  sum_bm25_k1 200/500  (6414 tok/s)
+  sum_bm25_k1 250/500  (7013 tok/s)
+  sum_bm25_k1 300/500  (6716 tok/s)
+  sum_bm25_k1 350/500  (7074 tok/s)
+  sum_bm25_k1 400/500  (7372 tok/s)
+  sum_bm25_k1 450/500  (7196 tok/s)
+  sum_bm25_k1 500/500  (6823 tok/s)
+TERMINÉ
+(MainProcess pid=1462) INFO 11-26 19:40:14 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=1497) INFO 11-26 19:40:14 [core.py:1698] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=1497) INFO 11-26 19:40:14 [core.py:1889] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=1497) INFO 11-26 19:40:14 [core.py:1920] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=1497) INFO 11-26 19:40:14 [core.py:1746] [shutdown] EngineCore: exiting busy loop
+
+===== /kaggle/input/datasets/thillelirouas/frugal-full/logs/LaMP_2__3B.log (425 lignes)
+W1126 19:38:46.659000 1628 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1126 19:38:46.660000 1628 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1126 19:38:46.660000 1628 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=1628) INFO 11-26 19:38:54 [startup.py:96] non-default args: {'dtype': 'float16', 'seed': 42, 'max_model_len': 6144, 'gpu_memory_utilization': 0.85, 'disable_log_stats': True, 'model': 'Qwen/Qwen2.5-3B-Instruct'}
+(MainProcess pid=1628) INFO 11-26 19:38:54 [model.py:761] Resolved architecture: Qwen2ForCausalLM
+...
+  sum 150/500  (4159 tok/s)
+  sum 200/500  (4015 tok/s)
+  sum 250/500  (4450 tok/s)
+  sum 300/500  (4974 tok/s)
+  sum 350/500  (5328 tok/s)
+  sum 400/500  (4823 tok/s)
+  sum 450/500  (5717 tok/s)
+  sum 500/500  (4884 tok/s)
+[sum_bm25_k1] déjà faits : 0, à faire : 500
+  sum_bm25_k1 50/500  (3295 tok/s)
+  sum_bm25_k1 100/500  (3357 tok/s)
+  sum_bm25_k1 150/500  (3327 tok/s)
+  sum_bm25_k1 200/500  (3326 tok/s)
+  sum_bm25_k1 250/500  (3431 tok/s)
+  sum_bm25_k1 300/500  (3367 tok/s)
+  sum_bm25_k1 350/500  (3532 tok/s)
+  sum_bm25_k1 400/500  (3635 tok/s)
+  sum_bm25_k1 450/500  (3383 tok/s)
+  sum_bm25_k1 500/500  (3458 tok/s)
+TERMINÉ
+(MainProcess pid=1628) INFO 11-26 20:16:18 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=1666) INFO 11-26 20:16:18 [core.py:1698] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=1666) INFO 11-26 20:16:18 [core.py:1889] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=1666) INFO 11-26 20:16:18 [core.py:1920] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=1666) INFO 11-26 20:16:18 [core.py:1746] [shutdown] EngineCore: exiting busy loop
+
+===== /kaggle/input/datasets/thillelirouas/frugal-full/logs/LaMP_3__0.5B.log (354 lignes)
+W1126 16:04:06.718000 668 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1126 16:04:06.719000 668 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1126 16:04:06.719000 668 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=668) INFO 11-26 16:04:15 [startup.py:96] non-default args: {'dtype': 'float16', 'seed': 42, 'max_model_len': 6144, 'gpu_memory_utilization': 0.85, 'disable_log_stats': True, 'model': 'Qwen/Qwen2.5-0.5B-Instruct'}
+(MainProcess pid=668) INFO 11-26 16:04:15 [model.py:761] Resolved architecture: Qwen2ForCausalLM
+...
+  sum 150/500  (16044 tok/s)
+  sum 200/500  (15109 tok/s)
+  sum 250/500  (15870 tok/s)
+  sum 300/500  (16681 tok/s)
+  sum 350/500  (14960 tok/s)
+  sum 400/500  (15633 tok/s)
+  sum 450/500  (15272 tok/s)
+  sum 500/500  (16058 tok/s)
+[sum_bm25_k1] déjà faits : 0, à faire : 500
+  sum_bm25_k1 50/500  (13980 tok/s)
+  sum_bm25_k1 100/500  (15084 tok/s)
+  sum_bm25_k1 150/500  (15365 tok/s)
+  sum_bm25_k1 200/500  (14571 tok/s)
+  sum_bm25_k1 250/500  (14977 tok/s)
+  sum_bm25_k1 300/500  (17101 tok/s)
+  sum_bm25_k1 350/500  (14013 tok/s)
+  sum_bm25_k1 400/500  (14868 tok/s)
+  sum_bm25_k1 450/500  (14312 tok/s)
+  sum_bm25_k1 500/500  (15139 tok/s)
+TERMINÉ
+(MainProcess pid=668) INFO 11-26 16:25:18 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=703) INFO 11-26 16:25:18 [core.py:1698] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=703) INFO 11-26 16:25:18 [core.py:1889] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=703) INFO 11-26 16:25:18 [core.py:1920] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=703) INFO 11-26 16:25:18 [core.py:1746] [shutdown] EngineCore: exiting busy loop
+
+===== /kaggle/input/datasets/thillelirouas/frugal-full/logs/LaMP_3__1.5B.log (375 lignes)
+W1126 18:21:50.029000 1333 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1126 18:21:50.030000 1333 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1126 18:21:50.031000 1333 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=1333) INFO 11-26 18:21:58 [startup.py:96] non-default args: {'dtype': 'float16', 'seed': 42, 'max_model_len': 6144, 'gpu_memory_utilization': 0.85, 'disable_log_stats': True, 'model': 'Qwen/Qwen2.5-1.5B-Instruct'}
+(MainProcess pid=1333) INFO 11-26 18:21:58 [model.py:761] Resolved architecture: Qwen2ForCausalLM
+...
+  sum 150/500  (5588 tok/s)
+  sum 200/500  (5528 tok/s)
+  sum 250/500  (5580 tok/s)
+  sum 300/500  (5778 tok/s)
+  sum 350/500  (5381 tok/s)
+  sum 400/500  (5613 tok/s)
+  sum 450/500  (5466 tok/s)
+  sum 500/500  (5509 tok/s)
+[sum_bm25_k1] déjà faits : 0, à faire : 500
+  sum_bm25_k1 50/500  (5135 tok/s)
+  sum_bm25_k1 100/500  (5528 tok/s)
+  sum_bm25_k1 150/500  (5501 tok/s)
+  sum_bm25_k1 200/500  (5386 tok/s)
+  sum_bm25_k1 250/500  (5390 tok/s)
+  sum_bm25_k1 300/500  (5923 tok/s)
+  sum_bm25_k1 350/500  (5206 tok/s)
+  sum_bm25_k1 400/500  (5319 tok/s)
+  sum_bm25_k1 450/500  (5079 tok/s)
+  sum_bm25_k1 500/500  (5335 tok/s)
+TERMINÉ
+(MainProcess pid=1333) INFO 11-26 19:18:21 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=1367) INFO 11-26 19:18:21 [core.py:1698] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=1367) INFO 11-26 19:18:21 [core.py:1889] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=1367) INFO 11-26 19:18:21 [core.py:1920] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=1367) INFO 11-26 19:18:21 [core.py:1746] [shutdown] EngineCore: exiting busy loop
+
+===== /kaggle/input/datasets/thillelirouas/frugal-full/logs/LaMP_3__3B.log (429 lignes)
+W1126 18:08:58.249000 1190 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1126 18:08:58.249000 1190 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1126 18:08:58.250000 1190 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=1190) INFO 11-26 18:09:06 [startup.py:96] non-default args: {'dtype': 'float16', 'seed': 42, 'max_model_len': 6144, 'gpu_memory_utilization': 0.85, 'disable_log_stats': True, 'model': 'Qwen/Qwen2.5-3B-Instruct'}
+(MainProcess pid=1190) INFO 11-26 18:09:06 [model.py:761] Resolved architecture: Qwen2ForCausalLM
+...
+  sum 150/500  (2857 tok/s)
+  sum 200/500  (2750 tok/s)
+  sum 250/500  (2774 tok/s)
+  sum 300/500  (3009 tok/s)
+  sum 350/500  (2774 tok/s)
+  sum 400/500  (2780 tok/s)
+  sum 450/500  (2838 tok/s)
+  sum 500/500  (2855 tok/s)
+[sum_bm25_k1] déjà faits : 0, à faire : 500
+  sum_bm25_k1 50/500  (2673 tok/s)
+  sum_bm25_k1 100/500  (2838 tok/s)
+  sum_bm25_k1 150/500  (2561 tok/s)
+  sum_bm25_k1 200/500  (2553 tok/s)
+  sum_bm25_k1 250/500  (2556 tok/s)
+  sum_bm25_k1 300/500  (2652 tok/s)
+  sum_bm25_k1 350/500  (2439 tok/s)
+  sum_bm25_k1 400/500  (2506 tok/s)
+  sum_bm25_k1 450/500  (2520 tok/s)
+  sum_bm25_k1 500/500  (2481 tok/s)
+TERMINÉ
+(MainProcess pid=1190) INFO 11-26 19:38:30 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=1226) INFO 11-26 19:38:30 [core.py:1698] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=1226) INFO 11-26 19:38:30 [core.py:1889] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=1226) INFO 11-26 19:38:30 [core.py:1920] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=1226) INFO 11-26 19:38:30 [core.py:1746] [shutdown] EngineCore: exiting busy loop
+
+===== /kaggle/input/datasets/thillelirouas/frugal-full/logs/LaMP_5__0.5B.log (367 lignes)
+W1126 15:20:23.277000 183 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1126 15:20:23.278000 183 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1126 15:20:23.278000 183 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=183) INFO 11-26 15:20:36 [startup.py:96] non-default args: {'dtype': 'float16', 'seed': 42, 'max_model_len': 6144, 'gpu_memory_utilization': 0.85, 'disable_log_stats': True, 'model': 'Qwen/Qwen2.5-0.5B-Instruct'}
+(MainProcess pid=183) INFO 11-26 15:20:54 [model.py:761] Resolved architecture: Qwen2ForCausalLM
+...
+  sum 450/500  (12154 tok/s)
+  sum 500/500  (12070 tok/s)
+[sum_bm25_k1] déjà faits : 0, à faire : 500
+  sum_bm25_k1 50/500  (12148 tok/s)
+  sum_bm25_k1 100/500  (11919 tok/s)
+  sum_bm25_k1 150/500  (11829 tok/s)
+  sum_bm25_k1 200/500  (12032 tok/s)
+  sum_bm25_k1 250/500  (11664 tok/s)
+  sum_bm25_k1 300/500  (11381 tok/s)
+  sum_bm25_k1 350/500  (11747 tok/s)
+  sum_bm25_k1 400/500  (11672 tok/s)
+  sum_bm25_k1 450/500  (12051 tok/s)
+  sum_bm25_k1 500/500  (11504 tok/s)
+TERMINÉ
+(MainProcess pid=183) INFO 11-26 16:03:47 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=299) INFO 11-26 16:03:47 [core.py:1698] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=299) INFO 11-26 16:03:47 [core.py:1889] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=299) INFO 11-26 16:03:47 [core.py:1920] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=299) INFO 11-26 16:03:47 [core.py:1746] [shutdown] EngineCore: exiting busy loop
+(MainProcess pid=183) WARNING 11-26 16:03:51 [core_client.py:869] [shutdown] MPClient: engine core exited unexpectedly; starting cleanup
+(MainProcess pid=183) INFO 11-26 16:03:51 [core_client.py:822] [shutdown] MPClient: start timeout=default
+(MainProcess pid=183) INFO 11-26 16:03:51 [core_client.py:824] [shutdown] MPClient: stopping engine manager
+(MainProcess pid=183) INFO 11-26 16:03:51 [core_client.py:826] [shutdown] MPClient: engine manager stopped
+(MainProcess pid=183) INFO 11-26 16:03:51 [core_client.py:827] [shutdown] MPClient: cleaning up background resources
+(MainProcess pid=183) INFO 11-26 16:03:51 [core_client.py:829] [shutdown] MPClient: complete
+
+===== /kaggle/input/datasets/thillelirouas/frugal-full/logs/LaMP_5__1.5B.log (389 lignes)
+W1126 16:34:06.744000 983 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1126 16:34:06.745000 983 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1126 16:34:06.745000 983 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=983) INFO 11-26 16:34:14 [startup.py:96] non-default args: {'dtype': 'float16', 'seed': 42, 'max_model_len': 6144, 'gpu_memory_utilization': 0.85, 'disable_log_stats': True, 'model': 'Qwen/Qwen2.5-1.5B-Instruct'}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+...
+  sum 450/500  (4173 tok/s)
+  sum 500/500  (4270 tok/s)
+[sum_bm25_k1] déjà faits : 0, à faire : 500
+  sum_bm25_k1 50/500  (4393 tok/s)
+  sum_bm25_k1 100/500  (4334 tok/s)
+  sum_bm25_k1 150/500  (4391 tok/s)
+  sum_bm25_k1 200/500  (4371 tok/s)
+  sum_bm25_k1 250/500  (4270 tok/s)
+  sum_bm25_k1 300/500  (4141 tok/s)
+  sum_bm25_k1 350/500  (4294 tok/s)
+  sum_bm25_k1 400/500  (4291 tok/s)
+  sum_bm25_k1 450/500  (4333 tok/s)
+  sum_bm25_k1 500/500  (3988 tok/s)
+TERMINÉ
+(MainProcess pid=983) INFO 11-26 18:21:31 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=1020) INFO 11-26 18:21:31 [core.py:1698] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=1020) INFO 11-26 18:21:31 [core.py:1889] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=1020) INFO 11-26 18:21:31 [core.py:1920] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=1020) INFO 11-26 18:21:31 [core.py:1746] [shutdown] EngineCore: exiting busy loop
+(MainProcess pid=983) WARNING 11-26 18:21:34 [core_client.py:869] [shutdown] MPClient: engine core exited unexpectedly; starting cleanup
+(MainProcess pid=983) INFO 11-26 18:21:34 [core_client.py:822] [shutdown] MPClient: start timeout=default
+(MainProcess pid=983) INFO 11-26 18:21:34 [core_client.py:824] [shutdown] MPClient: stopping engine manager
+(MainProcess pid=983) INFO 11-26 18:21:34 [core_client.py:826] [shutdown] MPClient: engine manager stopped
+(MainProcess pid=983) INFO 11-26 18:21:34 [core_client.py:827] [shutdown] MPClient: cleaning up background resources
+(MainProcess pid=983) INFO 11-26 18:21:34 [core_client.py:829] [shutdown] MPClient: complete
+
+===== /kaggle/input/datasets/thillelirouas/frugal-full/logs/LaMP_5__3B.log (445 lignes)
+W1126 15:20:23.245000 184 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1126 15:20:23.246000 184 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1126 15:20:23.247000 184 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=184) INFO 11-26 15:20:36 [startup.py:96] non-default args: {'dtype': 'float16', 'seed': 42, 'max_model_len': 6144, 'gpu_memory_utilization': 0.85, 'disable_log_stats': True, 'model': 'Qwen/Qwen2.5-3B-Instruct'}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+...
+  sum 450/500  (2280 tok/s)
+  sum 500/500  (2232 tok/s)
+[sum_bm25_k1] déjà faits : 0, à faire : 500
+  sum_bm25_k1 50/500  (2450 tok/s)
+  sum_bm25_k1 100/500  (2090 tok/s)
+  sum_bm25_k1 150/500  (2112 tok/s)
+  sum_bm25_k1 200/500  (2138 tok/s)
+  sum_bm25_k1 250/500  (2092 tok/s)
+  sum_bm25_k1 300/500  (2067 tok/s)
+  sum_bm25_k1 350/500  (2156 tok/s)
+  sum_bm25_k1 400/500  (2153 tok/s)
+  sum_bm25_k1 450/500  (2169 tok/s)
+  sum_bm25_k1 500/500  (2123 tok/s)
+TERMINÉ
+(MainProcess pid=184) INFO 11-26 18:08:39 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=308) INFO 11-26 18:08:39 [core.py:1698] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=308) INFO 11-26 18:08:39 [core.py:1889] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=308) INFO 11-26 18:08:39 [core.py:1920] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=308) INFO 11-26 18:08:39 [core.py:1746] [shutdown] EngineCore: exiting busy loop
+(MainProcess pid=184) WARNING 11-26 18:08:43 [core_client.py:869] [shutdown] MPClient: engine core exited unexpectedly; starting cleanup
+(MainProcess pid=184) INFO 11-26 18:08:43 [core_client.py:822] [shutdown] MPClient: start timeout=default
+(MainProcess pid=184) INFO 11-26 18:08:43 [core_client.py:824] [shutdown] MPClient: stopping engine manager
+(MainProcess pid=184) INFO 11-26 18:08:43 [core_client.py:826] [shutdown] MPClient: engine manager stopped
+(MainProcess pid=184) INFO 11-26 18:08:43 [core_client.py:827] [shutdown] MPClient: cleaning up background resources
+(MainProcess pid=184) INFO 11-26 18:08:43 [core_client.py:829] [shutdown] MPClient: complete
+
+===== /kaggle/input/datasets/thillelirouas/frugal-low8/frugal/low8/logs/LaMP_2__0.5B.log (246 lignes)
+W1126 20:30:03.509000 184 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1126 20:30:03.510000 184 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1126 20:30:03.510000 184 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=184) INFO 11-26 20:30:15 [startup.py:96] non-default args: {'dtype': 'float16', 'seed': 42, 'max_model_len': 6144, 'gpu_memory_utilization': 0.85, 'disable_log_stats': True, 'model': 'Qwen/Qwen2.5-0.5B-Instruct'}
+(MainProcess pid=184) INFO 11-26 20:30:31 [model.py:761] Resolved architecture: Qwen2ForCausalLM
+...
+  bm25_k2 250/334  (18604 tok/s)
+  bm25_k2 300/334  (18357 tok/s)
+  bm25_k2 334/334  (19370 tok/s)
+[bm25_k4] déjà faits : 0, à faire : 334
+  bm25_k4 50/334  (17030 tok/s)
+  bm25_k4 100/334  (17024 tok/s)
+  bm25_k4 150/334  (17242 tok/s)
+  bm25_k4 200/334  (17262 tok/s)
+  bm25_k4 250/334  (17409 tok/s)
+  bm25_k4 300/334  (16855 tok/s)
+  bm25_k4 334/334  (17366 tok/s)
+[bm25_k8] déjà faits : 0, à faire : 334
+  bm25_k8 50/334  (14046 tok/s)
+  bm25_k8 100/334  (14124 tok/s)
+  bm25_k8 150/334  (13977 tok/s)
+  bm25_k8 200/334  (14527 tok/s)
+  bm25_k8 250/334  (14085 tok/s)
+  bm25_k8 300/334  (14092 tok/s)
+  bm25_k8 334/334  (14311 tok/s)
+TERMINÉ
+(MainProcess pid=184) INFO 11-26 20:33:23 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=304) INFO 11-26 20:33:23 [core.py:1698] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=304) INFO 11-26 20:33:23 [core.py:1889] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=304) INFO 11-26 20:33:23 [core.py:1920] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=304) INFO 11-26 20:33:23 [core.py:1746] [shutdown] EngineCore: exiting busy loop
+
+===== /kaggle/input/datasets/thillelirouas/frugal-low8/frugal/low8/logs/LaMP_2__1.5B.log (271 lignes)
+W1126 20:33:40.330000 668 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1126 20:33:40.330000 668 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1126 20:33:40.331000 668 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=668) INFO 11-26 20:33:48 [startup.py:96] non-default args: {'dtype': 'float16', 'seed': 42, 'max_model_len': 6144, 'gpu_memory_utilization': 0.85, 'disable_log_stats': True, 'model': 'Qwen/Qwen2.5-1.5B-Instruct'}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+...
+  bm25_k2 250/334  (6393 tok/s)
+  bm25_k2 300/334  (6448 tok/s)
+  bm25_k2 334/334  (6888 tok/s)
+[bm25_k4] déjà faits : 0, à faire : 334
+  bm25_k4 50/334  (5936 tok/s)
+  bm25_k4 100/334  (5933 tok/s)
+  bm25_k4 150/334  (6073 tok/s)
+  bm25_k4 200/334  (6021 tok/s)
+  bm25_k4 250/334  (6065 tok/s)
+  bm25_k4 300/334  (5894 tok/s)
+  bm25_k4 334/334  (5962 tok/s)
+[bm25_k8] déjà faits : 0, à faire : 334
+  bm25_k8 50/334  (5137 tok/s)
+  bm25_k8 100/334  (5149 tok/s)
+  bm25_k8 150/334  (5142 tok/s)
+  bm25_k8 200/334  (5333 tok/s)
+  bm25_k8 250/334  (5275 tok/s)
+  bm25_k8 300/334  (5092 tok/s)
+  bm25_k8 334/334  (5198 tok/s)
+TERMINÉ
+(MainProcess pid=668) INFO 11-26 20:37:43 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=705) INFO 11-26 20:37:43 [core.py:1698] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=705) INFO 11-26 20:37:43 [core.py:1889] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=705) INFO 11-26 20:37:43 [core.py:1920] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=705) INFO 11-26 20:37:43 [core.py:1746] [shutdown] EngineCore: exiting busy loop
+
+===== /kaggle/input/datasets/thillelirouas/frugal-low8/frugal/low8/logs/LaMP_2__3B.log (324 lignes)
+W1126 20:30:03.546000 183 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1126 20:30:03.546000 183 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1126 20:30:03.547000 183 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=183) INFO 11-26 20:30:15 [startup.py:96] non-default args: {'dtype': 'float16', 'seed': 42, 'max_model_len': 6144, 'gpu_memory_utilization': 0.85, 'disable_log_stats': True, 'model': 'Qwen/Qwen2.5-3B-Instruct'}
+(MainProcess pid=183) INFO 11-26 20:30:31 [model.py:761] Resolved architecture: Qwen2ForCausalLM
+...
+  bm25_k2 250/334  (3116 tok/s)
+  bm25_k2 300/334  (2990 tok/s)
+  bm25_k2 334/334  (3252 tok/s)
+[bm25_k4] déjà faits : 0, à faire : 334
+  bm25_k4 50/334  (3117 tok/s)
+  bm25_k4 100/334  (3034 tok/s)
+  bm25_k4 150/334  (3117 tok/s)
+  bm25_k4 200/334  (3113 tok/s)
+  bm25_k4 250/334  (3213 tok/s)
+  bm25_k4 300/334  (2839 tok/s)
+  bm25_k4 334/334  (2538 tok/s)
+[bm25_k8] déjà faits : 0, à faire : 334
+  bm25_k8 50/334  (2001 tok/s)
+  bm25_k8 100/334  (2005 tok/s)
+  bm25_k8 150/334  (1973 tok/s)
+  bm25_k8 200/334  (2021 tok/s)
+  bm25_k8 250/334  (2011 tok/s)
+  bm25_k8 300/334  (2004 tok/s)
+  bm25_k8 334/334  (2062 tok/s)
+TERMINÉ
+(MainProcess pid=183) INFO 11-26 20:37:38 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=305) INFO 11-26 20:37:38 [core.py:1698] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=305) INFO 11-26 20:37:38 [core.py:1889] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=305) INFO 11-26 20:37:38 [core.py:1920] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=305) INFO 11-26 20:37:38 [core.py:1746] [shutdown] EngineCore: exiting busy loop
+
+===== /kaggle/input/notebooks/thillelirouas/notebook166e1be79d/frugal/latency/logs/LaMP_2__0.5B.log (208 lignes)
+W1126 21:11:01.243000 782 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1126 21:11:01.244000 782 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1126 21:11:01.245000 782 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=782) INFO 11-26 21:11:08 [startup.py:96] non-default args: {'dtype': 'float16', 'seed': 42, 'max_model_len': 6144, 'enable_prefix_caching': False, 'gpu_memory_utilization': 0.85, 'disable_log_stats': True, 'model': 'Qwen/Qwen2.5-0.5B-Instruct'}
+(MainProcess pid=782) INFO 11-26 21:11:08 [model.py:761] Resolved architecture: Qwen2ForCausalLM
+...
+(EngineCore pid=816) INFO 11-26 21:11:39 [extensible_kv_cache.py:536] Extended KV cache to 14016 blocks (10.27 GiB).
+(EngineCore pid=816) INFO 11-26 21:11:39 [core.py:451] init engine (profile, create kv cache, warmup model) took 19.00 s (compilation: 0.24 s)
+(EngineCore pid=816) INFO 11-26 21:11:39 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(MainProcess pid=782) INFO 11-26 21:11:39 [hf.py:743] Detected the chat template content format to be 'string'. You can set `--chat-template-content-format` to override this.
+[LaMP_2 | 0.5B] moteur = vllm
+(EngineCore pid=816) WARNING 11-26 21:11:39 [jit_monitor.py:143] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.
+  latence k0 : ok
+  latence bm25_k1 : ok
+  latence bm25_k2 : ok
+  latence bm25_k4 : ok
+  latence bm25_k8 : ok
+  latence bm25_k16 : ok
+  latence ctr_k1 : ok
+  latence ctr_k2 : ok
+  latence ctr_k4 : ok
+  latence ctr_k8 : ok
+  latence ctr_k16 : ok
+  latence sum : ok
+  latence sum_bm25_k1 : ok
+TERMINÉ (latence seule)
+(MainProcess pid=782) INFO 11-26 21:13:23 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=816) INFO 11-26 21:13:23 [core.py:1698] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=816) INFO 11-26 21:13:23 [core.py:1889] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=816) INFO 11-26 21:13:23 [core.py:1920] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=816) INFO 11-26 21:13:23 [core.py:1746] [shutdown] EngineCore: exiting busy loop
+
+===== /kaggle/input/notebooks/thillelirouas/notebook166e1be79d/frugal/latency/logs/LaMP_2__1.5B.log (233 lignes)
+W1126 21:38:29.942000 1520 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1126 21:38:29.943000 1520 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1126 21:38:29.943000 1520 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=1520) INFO 11-26 21:38:37 [startup.py:96] non-default args: {'dtype': 'float16', 'seed': 42, 'max_model_len': 6144, 'enable_prefix_caching': False, 'gpu_memory_utilization': 0.85, 'disable_log_stats': True, 'model': 'Qwen/Qwen2.5-1.5B-Instruct'}
+(MainProcess pid=1520) INFO 11-26 21:38:37 [model.py:761] Resolved architecture: Qwen2ForCausalLM
+...
+(EngineCore pid=1608) INFO 11-26 21:39:27 [extensible_kv_cache.py:536] Extended KV cache to 4640 blocks (7.93 GiB).
+(EngineCore pid=1608) INFO 11-26 21:39:27 [core.py:451] init engine (profile, create kv cache, warmup model) took 36.96 s (compilation: 0.30 s)
+(EngineCore pid=1608) INFO 11-26 21:39:27 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(MainProcess pid=1520) INFO 11-26 21:39:28 [hf.py:743] Detected the chat template content format to be 'string'. You can set `--chat-template-content-format` to override this.
+[LaMP_2 | 1.5B] moteur = vllm
+(EngineCore pid=1608) WARNING 11-26 21:39:29 [jit_monitor.py:143] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.
+  latence k0 : ok
+  latence bm25_k1 : ok
+  latence bm25_k2 : ok
+  latence bm25_k4 : ok
+  latence bm25_k8 : ok
+  latence bm25_k16 : ok
+  latence ctr_k1 : ok
+  latence ctr_k2 : ok
+  latence ctr_k4 : ok
+  latence ctr_k8 : ok
+  latence ctr_k16 : ok
+  latence sum : ok
+  latence sum_bm25_k1 : ok
+TERMINÉ (latence seule)
+(MainProcess pid=1520) INFO 11-26 21:43:40 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=1608) INFO 11-26 21:43:40 [core.py:1698] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=1608) INFO 11-26 21:43:40 [core.py:1889] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=1608) INFO 11-26 21:43:40 [core.py:1920] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=1608) INFO 11-26 21:43:40 [core.py:1746] [shutdown] EngineCore: exiting busy loop
+
+===== /kaggle/input/notebooks/thillelirouas/notebook166e1be79d/frugal/latency/logs/LaMP_2__3B.log (295 lignes)
+W1126 21:37:52.727000 1431 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1126 21:37:52.728000 1431 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1126 21:37:52.728000 1431 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=1431) INFO 11-26 21:37:59 [startup.py:96] non-default args: {'dtype': 'float16', 'seed': 42, 'max_model_len': 6144, 'enable_prefix_caching': False, 'gpu_memory_utilization': 0.85, 'disable_log_stats': True, 'model': 'Qwen/Qwen2.5-3B-Instruct'}
+(MainProcess pid=1431) INFO 11-26 21:37:59 [model.py:761] Resolved architecture: Qwen2ForCausalLM
+...
+(EngineCore pid=1467) INFO 11-26 21:39:00 [extensible_kv_cache.py:536] Extended KV cache to 2208 blocks (4.85 GiB).
+(EngineCore pid=1467) INFO 11-26 21:39:00 [core.py:451] init engine (profile, create kv cache, warmup model) took 42.46 s (compilation: 0.36 s)
+(EngineCore pid=1467) INFO 11-26 21:39:00 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(MainProcess pid=1431) INFO 11-26 21:39:01 [hf.py:743] Detected the chat template content format to be 'string'. You can set `--chat-template-content-format` to override this.
+[LaMP_2 | 3B] moteur = vllm
+(EngineCore pid=1467) WARNING 11-26 21:39:01 [jit_monitor.py:143] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.
+  latence k0 : ok
+  latence bm25_k1 : ok
+  latence bm25_k2 : ok
+  latence bm25_k4 : ok
+  latence bm25_k8 : ok
+  latence bm25_k16 : ok
+  latence ctr_k1 : ok
+  latence ctr_k2 : ok
+  latence ctr_k4 : ok
+  latence ctr_k8 : ok
+  latence ctr_k16 : ok
+  latence sum : ok
+  latence sum_bm25_k1 : ok
+TERMINÉ (latence seule)
+(MainProcess pid=1431) INFO 11-26 21:45:40 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=1467) INFO 11-26 21:45:40 [core.py:1698] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=1467) INFO 11-26 21:45:40 [core.py:1889] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=1467) INFO 11-26 21:45:40 [core.py:1920] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=1467) INFO 11-26 21:45:40 [core.py:1746] [shutdown] EngineCore: exiting busy loop
+
+===== /kaggle/input/notebooks/thillelirouas/notebook166e1be79d/frugal/latency/logs/LaMP_3__0.5B.log (209 lignes)
+W1126 21:06:36.266000 613 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1126 21:06:36.266000 613 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1126 21:06:36.267000 613 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=613) INFO 11-26 21:06:43 [startup.py:96] non-default args: {'dtype': 'float16', 'seed': 42, 'max_model_len': 6144, 'enable_prefix_caching': False, 'gpu_memory_utilization': 0.85, 'disable_log_stats': True, 'model': 'Qwen/Qwen2.5-0.5B-Instruct'}
+(MainProcess pid=613) INFO 11-26 21:06:44 [model.py:761] Resolved architecture: Qwen2ForCausalLM
+...
+(EngineCore pid=648) INFO 11-26 21:07:40 [extensible_kv_cache.py:536] Extended KV cache to 14016 blocks (10.27 GiB).
+(EngineCore pid=648) INFO 11-26 21:07:40 [core.py:451] init engine (profile, create kv cache, warmup model) took 44.02 s (compilation: 0.28 s)
+(EngineCore pid=648) INFO 11-26 21:07:40 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(MainProcess pid=613) INFO 11-26 21:07:41 [hf.py:743] Detected the chat template content format to be 'string'. You can set `--chat-template-content-format` to override this.
+[LaMP_3 | 0.5B] moteur = vllm
+(EngineCore pid=648) WARNING 11-26 21:07:41 [jit_monitor.py:143] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.
+  latence k0 : ok
+  latence bm25_k1 : ok
+  latence bm25_k2 : ok
+  latence bm25_k4 : ok
+  latence bm25_k8 : ok
+  latence bm25_k16 : ok
+  latence ctr_k1 : ok
+  latence ctr_k2 : ok
+  latence ctr_k4 : ok
+  latence ctr_k8 : ok
+  latence ctr_k16 : ok
+  latence sum : ok
+  latence sum_bm25_k1 : ok
+TERMINÉ (latence seule)
+(MainProcess pid=613) INFO 11-26 21:10:46 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=648) INFO 11-26 21:10:46 [core.py:1698] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=648) INFO 11-26 21:10:46 [core.py:1889] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=648) INFO 11-26 21:10:46 [core.py:1920] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=648) INFO 11-26 21:10:46 [core.py:1746] [shutdown] EngineCore: exiting busy loop
+
+===== /kaggle/input/notebooks/thillelirouas/notebook166e1be79d/frugal/latency/logs/LaMP_3__1.5B.log (232 lignes)
+W1126 21:30:09.946000 1288 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1126 21:30:09.947000 1288 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1126 21:30:09.948000 1288 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=1288) INFO 11-26 21:30:17 [startup.py:96] non-default args: {'dtype': 'float16', 'seed': 42, 'max_model_len': 6144, 'enable_prefix_caching': False, 'gpu_memory_utilization': 0.85, 'disable_log_stats': True, 'model': 'Qwen/Qwen2.5-1.5B-Instruct'}
+(MainProcess pid=1288) INFO 11-26 21:30:17 [model.py:761] Resolved architecture: Qwen2ForCausalLM
+...
+(EngineCore pid=1321) INFO 11-26 21:31:01 [extensible_kv_cache.py:536] Extended KV cache to 4640 blocks (7.93 GiB).
+(EngineCore pid=1321) INFO 11-26 21:31:01 [core.py:451] init engine (profile, create kv cache, warmup model) took 30.38 s (compilation: 0.31 s)
+(EngineCore pid=1321) INFO 11-26 21:31:01 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(MainProcess pid=1288) INFO 11-26 21:31:02 [hf.py:743] Detected the chat template content format to be 'string'. You can set `--chat-template-content-format` to override this.
+[LaMP_3 | 1.5B] moteur = vllm
+(EngineCore pid=1321) WARNING 11-26 21:31:02 [jit_monitor.py:143] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.
+  latence k0 : ok
+  latence bm25_k1 : ok
+  latence bm25_k2 : ok
+  latence bm25_k4 : ok
+  latence bm25_k8 : ok
+  latence bm25_k16 : ok
+  latence ctr_k1 : ok
+  latence ctr_k2 : ok
+  latence ctr_k4 : ok
+  latence ctr_k8 : ok
+  latence ctr_k16 : ok
+  latence sum : ok
+  latence sum_bm25_k1 : ok
+TERMINÉ (latence seule)
+(MainProcess pid=1288) INFO 11-26 21:38:10 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=1321) INFO 11-26 21:38:10 [core.py:1698] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=1321) INFO 11-26 21:38:10 [core.py:1889] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=1321) INFO 11-26 21:38:10 [core.py:1920] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=1321) INFO 11-26 21:38:10 [core.py:1746] [shutdown] EngineCore: exiting busy loop
+
+===== /kaggle/input/notebooks/thillelirouas/notebook166e1be79d/frugal/latency/logs/LaMP_3__3B.log (286 lignes)
+W1126 21:25:35.624000 1120 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1126 21:25:35.624000 1120 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1126 21:25:35.625000 1120 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=1120) INFO 11-26 21:25:42 [startup.py:96] non-default args: {'dtype': 'float16', 'seed': 42, 'max_model_len': 6144, 'enable_prefix_caching': False, 'gpu_memory_utilization': 0.85, 'disable_log_stats': True, 'model': 'Qwen/Qwen2.5-3B-Instruct'}
+(MainProcess pid=1120) INFO 11-26 21:25:43 [model.py:761] Resolved architecture: Qwen2ForCausalLM
+...
+(EngineCore pid=1156) INFO 11-26 21:26:41 [extensible_kv_cache.py:536] Extended KV cache to 2208 blocks (4.85 GiB).
+(EngineCore pid=1156) INFO 11-26 21:26:41 [core.py:451] init engine (profile, create kv cache, warmup model) took 40.27 s (compilation: 0.32 s)
+(EngineCore pid=1156) INFO 11-26 21:26:41 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(MainProcess pid=1120) INFO 11-26 21:26:41 [hf.py:743] Detected the chat template content format to be 'string'. You can set `--chat-template-content-format` to override this.
+[LaMP_3 | 3B] moteur = vllm
+(EngineCore pid=1156) WARNING 11-26 21:26:41 [jit_monitor.py:143] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.
+  latence k0 : ok
+  latence bm25_k1 : ok
+  latence bm25_k2 : ok
+  latence bm25_k4 : ok
+  latence bm25_k8 : ok
+  latence bm25_k16 : ok
+  latence ctr_k1 : ok
+  latence ctr_k2 : ok
+  latence ctr_k4 : ok
+  latence ctr_k8 : ok
+  latence ctr_k16 : ok
+  latence sum : ok
+  latence sum_bm25_k1 : ok
+TERMINÉ (latence seule)
+(MainProcess pid=1120) INFO 11-26 21:37:36 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=1156) INFO 11-26 21:37:36 [core.py:1698] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=1156) INFO 11-26 21:37:36 [core.py:1889] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=1156) INFO 11-26 21:37:36 [core.py:1920] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=1156) INFO 11-26 21:37:36 [core.py:1746] [shutdown] EngineCore: exiting busy loop
+
+===== /kaggle/input/notebooks/thillelirouas/notebook166e1be79d/frugal/latency/logs/LaMP_5__0.5B.log (216 lignes)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+W1126 20:58:13.787000 130 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1126 20:58:13.787000 130 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1126 20:58:13.788000 130 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=130) INFO 11-26 20:58:24 [startup.py:96] non-default args: {'dtype': 'float16', 'seed': 42, 'max_model_len': 6144, 'enable_prefix_caching': False, 'gpu_memory_utilization': 0.85, 'disable_log_stats': True, 'model': 'Qwen/Qwen2.5-0.5B-Instruct'}
+...
+(EngineCore pid=246) INFO 11-26 21:00:37 [extensible_kv_cache.py:536] Extended KV cache to 14016 blocks (10.27 GiB).
+(EngineCore pid=246) INFO 11-26 21:00:37 [core.py:451] init engine (profile, create kv cache, warmup model) took 68.15 s (compilation: 21.19 s)
+(EngineCore pid=246) INFO 11-26 21:00:37 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(MainProcess pid=130) INFO 11-26 21:00:38 [hf.py:743] Detected the chat template content format to be 'string'. You can set `--chat-template-content-format` to override this.
+[LaMP_5 | 0.5B] moteur = vllm
+(EngineCore pid=246) WARNING 11-26 21:00:38 [jit_monitor.py:143] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.
+  latence k0 : ok
+  latence bm25_k1 : ok
+  latence bm25_k2 : ok
+  latence bm25_k4 : ok
+  latence bm25_k8 : ok
+  latence bm25_k16 : ok
+  latence ctr_k1 : ok
+  latence ctr_k2 : ok
+  latence ctr_k4 : ok
+  latence ctr_k8 : ok
+  latence ctr_k16 : ok
+  latence sum : ok
+  latence sum_bm25_k1 : ok
+TERMINÉ (latence seule)
+(MainProcess pid=130) INFO 11-26 21:06:20 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=246) INFO 11-26 21:06:20 [core.py:1698] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=246) INFO 11-26 21:06:20 [core.py:1889] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=246) INFO 11-26 21:06:20 [core.py:1920] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=246) INFO 11-26 21:06:20 [core.py:1746] [shutdown] EngineCore: exiting busy loop
+
+===== /kaggle/input/notebooks/thillelirouas/notebook166e1be79d/frugal/latency/logs/LaMP_5__1.5B.log (239 lignes)
+W1126 21:13:38.097000 909 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1126 21:13:38.098000 909 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1126 21:13:38.098000 909 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=909) INFO 11-26 21:13:45 [startup.py:96] non-default args: {'dtype': 'float16', 'seed': 42, 'max_model_len': 6144, 'enable_prefix_caching': False, 'gpu_memory_utilization': 0.85, 'disable_log_stats': True, 'model': 'Qwen/Qwen2.5-1.5B-Instruct'}
+(MainProcess pid=909) INFO 11-26 21:13:45 [model.py:761] Resolved architecture: Qwen2ForCausalLM
+...
+(EngineCore pid=947) INFO 11-26 21:15:31 [extensible_kv_cache.py:536] Extended KV cache to 4640 blocks (7.93 GiB).
+(EngineCore pid=947) INFO 11-26 21:15:31 [core.py:451] init engine (profile, create kv cache, warmup model) took 72.18 s (compilation: 17.63 s)
+(EngineCore pid=947) INFO 11-26 21:15:31 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(MainProcess pid=909) INFO 11-26 21:15:32 [hf.py:743] Detected the chat template content format to be 'string'. You can set `--chat-template-content-format` to override this.
+[LaMP_5 | 1.5B] moteur = vllm
+(EngineCore pid=947) WARNING 11-26 21:15:33 [jit_monitor.py:143] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.
+  latence k0 : ok
+  latence bm25_k1 : ok
+  latence bm25_k2 : ok
+  latence bm25_k4 : ok
+  latence bm25_k8 : ok
+  latence bm25_k16 : ok
+  latence ctr_k1 : ok
+  latence ctr_k2 : ok
+  latence ctr_k4 : ok
+  latence ctr_k8 : ok
+  latence ctr_k16 : ok
+  latence sum : ok
+  latence sum_bm25_k1 : ok
+TERMINÉ (latence seule)
+(MainProcess pid=909) INFO 11-26 21:29:54 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=947) INFO 11-26 21:29:54 [core.py:1698] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=947) INFO 11-26 21:29:54 [core.py:1889] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=947) INFO 11-26 21:29:54 [core.py:1920] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=947) INFO 11-26 21:29:54 [core.py:1746] [shutdown] EngineCore: exiting busy loop
+
+===== /kaggle/input/notebooks/thillelirouas/notebook166e1be79d/frugal/latency/logs/LaMP_5__3B.log (294 lignes)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+W1126 20:58:13.787000 129 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1126 20:58:13.787000 129 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1126 20:58:13.788000 129 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=129) INFO 11-26 20:58:24 [startup.py:96] non-default args: {'dtype': 'float16', 'seed': 42, 'max_model_len': 6144, 'enable_prefix_caching': False, 'gpu_memory_utilization': 0.85, 'disable_log_stats': True, 'model': 'Qwen/Qwen2.5-3B-Instruct'}
+...
+(EngineCore pid=255) INFO 11-26 21:01:04 [extensible_kv_cache.py:536] Extended KV cache to 2208 blocks (4.85 GiB).
+(EngineCore pid=255) INFO 11-26 21:01:04 [core.py:451] init engine (profile, create kv cache, warmup model) took 89.96 s (compilation: 24.54 s)
+(EngineCore pid=255) INFO 11-26 21:01:04 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(MainProcess pid=129) INFO 11-26 21:01:05 [hf.py:743] Detected the chat template content format to be 'string'. You can set `--chat-template-content-format` to override this.
+[LaMP_5 | 3B] moteur = vllm
+(EngineCore pid=255) WARNING 11-26 21:01:06 [jit_monitor.py:143] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.
+  latence k0 : ok
+  latence bm25_k1 : ok
+  latence bm25_k2 : ok
+  latence bm25_k4 : ok
+  latence bm25_k8 : ok
+  latence bm25_k16 : ok
+  latence ctr_k1 : ok
+  latence ctr_k2 : ok
+  latence ctr_k4 : ok
+  latence ctr_k8 : ok
+  latence ctr_k16 : ok
+  latence sum : ok
+  latence sum_bm25_k1 : ok
+TERMINÉ (latence seule)
+(MainProcess pid=129) INFO 11-26 21:25:20 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=255) INFO 11-26 21:25:20 [core.py:1698] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=255) INFO 11-26 21:25:20 [core.py:1889] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=255) INFO 11-26 21:25:20 [core.py:1920] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=255) INFO 11-26 21:25:20 [core.py:1746] [shutdown] EngineCore: exiting busy loop
+

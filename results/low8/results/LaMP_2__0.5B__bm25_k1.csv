@@ -1,0 +1,335 @@
+task,model,engine,condition,retriever,k,user_id,raw_output,prediction,valid,score,n_input_tokens,n_output_tokens,batch_time_s
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81872,sci-fi,sci-fi,True,0.0,207,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811102,sci-fi,sci-fi,True,0.0,240,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811191,sci-fi,sci-fi,True,0.0,330,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81252,sci-fi,sci-fi,True,1.0,238,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81447,psychology,psychology,True,0.0,163,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81825,dystopia,dystopia,True,0.0,289,4,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81529,fantasy,fantasy,True,0.0,219,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81659,sci-fi,sci-fi,True,0.0,197,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,8139,true story,true story,True,0.0,254,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811382,fantasy,fantasy,True,0.0,188,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811387,action,action,True,0.0,288,2,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811256,sci-fi,sci-fi,True,0.0,253,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,8125,comedy,comedy,True,1.0,190,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81182,sci-fi,sci-fi,True,0.0,242,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81413,sci-fi,sci-fi,True,0.0,290,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811099,comedy,comedy,True,0.0,335,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81690,psychology,psychology,True,0.0,178,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81824,fantasy,fantasy,True,0.0,235,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811304,fantasy,fantasy,True,1.0,216,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81869,sci-fi,sci-fi,True,0.0,254,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81719,comedy,comedy,True,1.0,263,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81761,fantasy,fantasy,True,0.0,270,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81138,sci-fi,sci-fi,True,0.0,238,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81742,comedy,comedy,True,0.0,243,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81654,action,action,True,0.0,240,2,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81414,sci-fi,sci-fi,True,0.0,315,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81243,sci-fi,sci-fi,True,0.0,314,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811097,true story,true story,True,0.0,206,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81133,action,action,True,0.0,262,2,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811303,sci-fi,sci-fi,True,0.0,241,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81178,sci-fi,sci-fi,True,1.0,233,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81631,sci-fi,sci-fi,True,0.0,238,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81707,sci-fi,sci-fi,True,0.0,257,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81198,dystopia,dystopia,True,0.0,254,4,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811381,fantasy,fantasy,True,1.0,236,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,8147,fantasy,fantasy,True,0.0,203,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81752,sci-fi,sci-fi,True,0.0,281,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81847,action,action,True,0.0,245,2,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81179,comedy,comedy,True,0.0,267,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811041,fantasy,fantasy,True,0.0,185,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811040,comedy,comedy,True,1.0,282,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81465,true story,true story,True,0.0,188,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81464,"sci-fi, action","sci-fi, action",False,0.0,219,5,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81288,sci-fi,sci-fi,True,0.0,317,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81605,action,action,True,0.0,248,2,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81589,sci-fi,sci-fi,True,0.0,242,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,8198,sci-fi,sci-fi,True,1.0,218,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,8184,sci-fi,sci-fi,True,1.0,284,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81966,sci-fi,sci-fi,True,0.0,305,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,8155,psychology,psychology,True,0.0,171,3,0.0144
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81721,psychology,psychology,True,0.0,212,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81811,"sci-fi, action, comedy","sci-fi, action, comedy",False,0.0,278,7,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811038,sci-fi,sci-fi,True,0.0,298,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81996,sci-fi,sci-fi,True,1.0,215,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811186,fantasy,fantasy,True,0.0,196,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81383,fantasy,fantasy,True,0.0,168,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81547,sci-fi,sci-fi,True,0.0,205,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811056,fantasy,fantasy,True,0.0,239,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81997,fantasy,fantasy,True,0.0,176,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81753,fantasy,fantasy,True,0.0,225,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811238,sci-fi,sci-fi,True,0.0,262,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81652,sci-fi,sci-fi,True,0.0,257,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811365,"sci-fi, comedy, action, dyst","sci-fi, comedy, action, dyst",False,0.0,220,8,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811371,sci-fi,sci-fi,True,0.0,233,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81519,comedy,comedy,True,0.0,192,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,8128,sci-fi,sci-fi,True,0.0,250,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811325,comedy,comedy,True,1.0,238,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81760,fantasy,fantasy,True,1.0,307,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81473,sci-fi,sci-fi,True,1.0,309,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811354,comedy,comedy,True,0.0,242,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811317,sci-fi,sci-fi,True,0.0,284,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81789,sci-fi,sci-fi,True,0.0,293,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81743,sci-fi,sci-fi,True,0.0,264,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811364,sci-fi,sci-fi,True,1.0,225,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811108,sci-fi,sci-fi,True,0.0,296,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81116,comedy,comedy,True,1.0,244,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81956,true story,true story,True,0.0,218,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,8191,sci-fi,sci-fi,True,0.0,330,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811039,sci-fi,sci-fi,True,0.0,267,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81118,true story,true story,True,0.0,281,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81137,sci-fi,sci-fi,True,0.0,214,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81160,true story,true story,True,0.0,276,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811015,sci-fi,sci-fi,True,0.0,222,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81717,comedy,comedy,True,1.0,225,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81807,fantasy,fantasy,True,0.0,283,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81889,romance,romance,True,1.0,246,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,815,comedy,comedy,True,1.0,294,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81701,sci-fi,sci-fi,True,0.0,213,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811348,comedy,comedy,True,0.0,214,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81379,fantasy,fantasy,True,0.0,245,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81999,sci-fi,sci-fi,True,1.0,251,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81718,"sci-fi, romance","sci-fi, romance",False,0.0,204,5,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,8146,fantasy,fantasy,True,0.0,215,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81294,romance,romance,True,1.0,280,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811235,sci-fi,sci-fi,True,0.0,272,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811199,classic,classic,True,0.0,195,2,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81504,romance,romance,True,0.0,253,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81295,comedy,comedy,True,1.0,303,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811080,comedy,comedy,True,0.0,197,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811275,comedy,comedy,True,0.0,230,3,0.0142
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81611,sci-fi,sci-fi,True,0.0,338,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81706,sci-fi,sci-fi,True,0.0,275,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811326,sci-fi,sci-fi,True,0.0,282,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811272,true story,true story,True,0.0,204,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81935,sci-fi,sci-fi,True,0.0,221,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81918,action,action,True,1.0,247,2,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81876,"sci-fi, adventure, wormhole,","sci-fi, adventure, wormhole",False,0.0,186,8,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,8140,sci-fi,sci-fi,True,0.0,321,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81296,sci-fi,sci-fi,True,0.0,223,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81582,true story,true story,True,0.0,253,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81292,sci-fi,sci-fi,True,0.0,194,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811222,sci-fi,sci-fi,True,1.0,276,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81604,action,action,True,0.0,261,2,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81814,crime,crime,False,0.0,200,2,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81859,sci-fi,sci-fi,True,0.0,263,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81676,comedy,comedy,True,1.0,256,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81421,sci-fi,sci-fi,True,0.0,275,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81633,sci-fi,sci-fi,True,0.0,320,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81864,true story,true story,True,0.0,195,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81583,true story,true story,True,0.0,264,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81965,action,action,True,0.0,294,2,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81298,comedy,comedy,True,1.0,234,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81588,sci-fi,sci-fi,True,0.0,331,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81380,sci-fi,sci-fi,True,0.0,216,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81474,sci-fi,sci-fi,True,1.0,196,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81482,sci-fi,sci-fi,True,0.0,248,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811192,romance,romance,True,0.0,223,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81634,sci-fi,sci-fi,True,0.0,196,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811379,action,action,True,0.0,225,2,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,8154,fantasy,fantasy,True,0.0,253,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811318,"sci-fi, comedy","sci-fi, comedy",False,0.0,293,5,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81270,comedy,comedy,True,0.0,210,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81120,"sci-fi, fantasy","sci-fi, fantasy",False,0.0,193,5,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81983,true story,true story,True,0.0,260,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811234,true story,true story,True,0.0,181,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81856,sci-fi,sci-fi,True,0.0,243,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811031,sci-fi,sci-fi,True,0.0,227,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81518,fantasy,fantasy,True,0.0,301,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811101,sci-fi,sci-fi,True,0.0,284,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811043,fantasy,fantasy,True,0.0,241,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81443,true story,true story,True,1.0,232,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81846,true story,true story,True,0.0,252,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,8182,sci-fi,sci-fi,True,0.0,270,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811004,action,action,True,0.0,222,2,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81658,psychology,psychology,True,0.0,221,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81132,comedy,comedy,True,0.0,221,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81968,sci-fi,sci-fi,True,0.0,240,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81629,sci-fi,sci-fi,True,0.0,239,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81592,fantasy,fantasy,True,0.0,255,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81452,sci-fi,sci-fi,True,0.0,219,3,0.0134
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81268,sci-fi,sci-fi,True,1.0,216,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,8129,true story,true story,True,1.0,249,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81755,sci-fi,sci-fi,True,0.0,242,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811378,sci-fi,sci-fi,True,0.0,205,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81653,"sci-fi, romance","sci-fi, romance",False,0.0,257,5,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81890,sci-fi,sci-fi,True,1.0,237,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81982,true story,true story,True,0.0,306,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81596,sci-fi,sci-fi,True,0.0,345,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811032,romance,romance,True,1.0,260,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81494,sci-fi,sci-fi,True,0.0,275,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811315,sci-fi,sci-fi,True,0.0,283,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81866,crime,crime,False,0.0,178,2,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81860,sci-fi,sci-fi,True,0.0,330,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81848,crime comedy,crime comedy,False,0.0,215,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81756,fantasy,fantasy,True,0.0,239,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81675,sci-fi,sci-fi,True,0.0,252,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81453,sci-fi,sci-fi,True,0.0,202,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81612,true story,true story,True,0.0,241,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81112,true story,true story,True,0.0,286,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81863,fantasy,fantasy,True,0.0,301,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81419,comedy,comedy,True,0.0,175,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81590,sci-fi,sci-fi,True,0.0,280,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811346,fantasy,fantasy,True,0.0,231,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811079,fantasy,fantasy,True,0.0,304,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,8181,sci-fi,sci-fi,True,1.0,185,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81870,romance,romance,True,0.0,176,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811044,true story,true story,True,0.0,256,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811257,sci-fi,sci-fi,True,0.0,195,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811230,action,action,True,1.0,314,2,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81998,psychology,psychology,True,0.0,250,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811091,sci-fi,sci-fi,True,0.0,212,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81203,sci-fi,sci-fi,True,0.0,255,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81849,sci-fi,sci-fi,True,1.0,269,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81152,sci-fi,sci-fi,True,1.0,179,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811306,sci-fi,sci-fi,True,0.0,349,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811213,sci-fi,sci-fi,True,1.0,262,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81422,fantasy,fantasy,True,0.0,205,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81387,"sci-fi, fantasy","sci-fi, fantasy",False,0.0,222,5,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,8122,true story,true story,True,0.0,292,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81630,action,action,True,1.0,227,2,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81192,action,action,True,1.0,232,2,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81736,sci-fi,sci-fi,True,1.0,231,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81156,fantasy,fantasy,True,0.0,209,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811305,true story,true story,True,1.0,243,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81919,action,action,True,1.0,229,2,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811109,sci-fi,sci-fi,True,0.0,258,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811274,sci-fi,sci-fi,True,0.0,226,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811089,fantasy,fantasy,True,0.0,283,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811086,sci-fi,sci-fi,True,0.0,371,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81469,sci-fi,sci-fi,True,0.0,245,3,0.0132
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81790,true story,true story,True,0.0,225,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,8137,sci-fi,sci-fi,True,1.0,308,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81386,"sci-fi, comedy","sci-fi, comedy",False,0.0,264,5,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81698,action,action,True,0.0,245,2,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81119,fantasy,fantasy,True,1.0,247,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81806,psychology,psychology,True,0.0,267,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81153,true story,true story,True,0.0,264,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81423,action,action,True,1.0,213,2,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81656,sci-fi,sci-fi,True,0.0,316,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811361,fantasy,fantasy,True,0.0,241,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811393,action,action,True,0.0,318,2,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81712,true story,true story,True,0.0,260,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81747,sci-fi,sci-fi,True,0.0,270,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811259,sci-fi,sci-fi,True,0.0,265,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811388,fantasy,fantasy,True,0.0,245,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81669,action,action,True,0.0,282,2,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81716,comedy,comedy,True,0.0,218,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81875,action,action,True,0.0,303,2,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81483,true story,true story,True,0.0,231,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811081,fantasy,fantasy,True,0.0,222,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,8121,comedy,comedy,True,0.0,322,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811355,comedy,comedy,True,0.0,211,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81841,comedy,comedy,True,0.0,224,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81109,true story,true story,True,1.0,297,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811380,fantasy,fantasy,True,1.0,269,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811385,comedy,comedy,True,0.0,295,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81952,true story,true story,True,0.0,218,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81813,"sci-fi, true story","sci-fi, true story",False,0.0,199,6,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,8130,romance,romance,True,0.0,259,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811141,romantic comedy,romantic comedy,False,0.0,245,4,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81606,psychology,psychology,True,0.0,256,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81498,sci-fi,sci-fi,True,0.0,251,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811185,sci-fi,sci-fi,True,0.0,218,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81702,comedy,comedy,True,0.0,219,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81757,sci-fi,sci-fi,True,0.0,247,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81444,sci-fi,sci-fi,True,0.0,290,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811065,sci-fi,sci-fi,True,0.0,250,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81867,comedy,comedy,True,0.0,167,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81169,sci-fi,sci-fi,True,0.0,253,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811084,sci-fi,sci-fi,True,0.0,284,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81304,fantasy,fantasy,True,0.0,241,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81995,sci-fi,sci-fi,True,1.0,288,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811103,sci-fi,sci-fi,True,0.0,236,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81150,sci-fi,sci-fi,True,1.0,246,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811139,sci-fi,sci-fi,True,0.0,187,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811367,action,action,True,0.0,262,2,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811014,fantasy,fantasy,True,0.0,195,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81933,sci-fi,sci-fi,True,0.0,226,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81741,sci-fi,sci-fi,True,0.0,299,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81267,comedy,comedy,True,0.0,273,3,0.0125
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811362,fantasy,fantasy,True,0.0,205,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81934,fantasy,fantasy,True,1.0,293,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811092,sci-fi,sci-fi,True,0.0,280,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811347,sci-fi,sci-fi,True,0.0,327,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81266,sci-fi,sci-fi,True,0.0,292,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81418,sci-fi,sci-fi,True,0.0,195,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811386,sci-fi,sci-fi,True,0.0,213,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81303,sci-fi,sci-fi,True,0.0,238,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81671,true story,true story,True,0.0,255,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81269,comedy,comedy,True,0.0,240,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811372,psychology,psychology,True,0.0,222,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811251,sci-fi,sci-fi,True,0.0,197,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81244,comedy,comedy,True,1.0,241,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811402,"sci-fi, comedy","sci-fi, comedy",False,0.0,171,5,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811098,sci-fi,sci-fi,True,0.0,278,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81497,sci-fi,sci-fi,True,0.0,178,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81689,comedy,comedy,True,0.0,281,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811085,sci-fi,sci-fi,True,0.0,224,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81976,sci-fi,sci-fi,True,0.0,302,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81541,true story,true story,True,1.0,195,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81159,sci-fi,sci-fi,True,0.0,276,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81496,sci-fi,sci-fi,True,0.0,213,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,8185,sci-fi,sci-fi,True,1.0,245,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81812,sci-fi,sci-fi,True,0.0,208,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81111,sci-fi,sci-fi,True,0.0,260,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81735,sci-fi,sci-fi,True,0.0,269,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81448,sci-fi,sci-fi,True,0.0,230,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811118,comedy,comedy,True,0.0,227,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811276,comedy,comedy,True,0.0,222,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81697,sci-fi,sci-fi,True,0.0,300,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81720,action,action,True,0.0,200,2,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81597,comedy,comedy,True,0.0,260,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,8127,comedy,comedy,True,0.0,230,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,814,comedy,comedy,True,0.0,210,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81539,comedy,comedy,True,1.0,286,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81468,"sci-fi, comedy, action","sci-fi, comedy, action",False,0.0,265,7,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811072,sci-fi,sci-fi,True,0.0,199,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811294,fantasy,fantasy,True,0.0,236,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,8135,psychology,psychology,True,0.0,196,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81542,comedy,comedy,True,0.0,193,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811253,"sci-fi, comedy","sci-fi, comedy",False,0.0,227,5,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81651,sci-fi,sci-fi,True,0.0,251,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81436,action,action,True,0.0,265,2,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81191,action,action,True,0.0,257,2,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81495,sci-fi,sci-fi,True,0.0,283,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811255,sci-fi,sci-fi,True,0.0,322,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81454,sci-fi,sci-fi,True,0.0,183,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81180,true story,true story,True,1.0,168,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81655,sci-fi,sci-fi,True,0.0,300,3,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811169,action,action,True,1.0,262,2,0.0126
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,8134,comedy,comedy,True,0.0,182,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81994,sci-fi,sci-fi,True,0.0,307,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81151,sci-fi,sci-fi,True,0.0,307,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81499,fantasy,fantasy,True,0.0,251,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81668,"sci-fi, fantasy","sci-fi, fantasy",False,0.0,193,5,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811088,fantasy,fantasy,True,0.0,249,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811258,comedy,comedy,True,1.0,200,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,8126,sci-fi,sci-fi,True,0.0,216,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81166,dystopia,dystopia,True,0.0,209,4,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81115,crime,crime,False,0.0,313,2,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81975,action,action,True,0.0,206,2,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811240,sci-fi,sci-fi,True,0.0,298,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81548,sci-fi,sci-fi,True,0.0,257,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811316,fantasy,fantasy,True,0.0,273,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,8136,sci-fi,sci-fi,True,1.0,265,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81549,action,action,True,0.0,277,2,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81794,sci-fi,sci-fi,True,0.0,268,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811237,action,action,True,0.0,287,2,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81967,action,action,True,1.0,230,2,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811100,sci-fi,sci-fi,True,0.0,245,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81873,comedy,comedy,True,1.0,272,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81287,sci-fi,sci-fi,True,0.0,253,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811064,true story,true story,True,0.0,198,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811302,fantasy,fantasy,True,0.0,222,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81737,true story,true story,True,0.0,280,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81183,sci-fi,sci-fi,True,0.0,280,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81463,sci-fi,sci-fi,True,0.0,196,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,811104,fantasy,fantasy,True,0.0,287,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81505,sci-fi,sci-fi,True,0.0,221,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81466,sci-fi,sci-fi,True,0.0,395,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81293,fantasy,fantasy,True,0.0,295,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81157,fantasy,fantasy,True,0.0,221,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81550,sci-fi,sci-fi,True,0.0,213,3,0.0122
+LaMP_2,0.5B,vllm,bm25_k1,bm25,1,81754,true story,true story,True,0.0,206,3,0.0122

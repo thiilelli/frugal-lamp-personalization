@@ -1,0 +1,32 @@
+{
+ "LaMP_2": {
+  "task": "LaMP_2",
+  "n_users": 500,
+  "n_items": 69037,
+  "n_items_truncated": 0,
+  "pct_items_truncated": 0.0,
+  "item_text_tokens_mean": 60.74691831916219,
+  "n_queries_truncated": 0,
+  "n_queries_without_marker": 0
+ },
+ "LaMP_3": {
+  "task": "LaMP_3",
+  "n_users": 500,
+  "n_items": 88599,
+  "n_items_truncated": 18674,
+  "pct_items_truncated": 21.08,
+  "item_text_tokens_mean": 121.37927064639555,
+  "n_queries_truncated": 19,
+  "n_queries_without_marker": 0
+ },
+ "LaMP_5": {
+  "task": "LaMP_5",
+  "n_users": 500,
+  "n_items": 44013,
+  "n_items_truncated": 5664,
+  "pct_items_truncated": 12.87,
+  "item_text_tokens_mean": 169.12730329675324,
+  "n_queries_truncated": 3,
+  "n_queries_without_marker": 0
+ }
+}

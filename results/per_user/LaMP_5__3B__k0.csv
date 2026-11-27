@@ -1,0 +1,986 @@
+task,model,engine,condition,retriever,k,user_id,raw_output,prediction,valid,score,n_input_tokens,n_output_tokens,batch_time_s,rouge1,rouge1_raw,rougeL_raw
+LaMP_5,3B,vllm,k0,,0,11181,"Title: ""Community Formation in the Internet of People: Challenges and Solutions for Collaborative Scenarios""",Community Formation in the Internet of People: Challenges and Solutions for Collaborative Scenarios,True,0.5,194,21,0.102,0.5,0.4761904761904762,0.4761904761904762
+LaMP_5,3B,vllm,k0,,0,111598,"Title: ""Monitoring Norms Across Disciplines: A Survey of Concepts, Processes, and Applications in Multi-Agent Systems""","Monitoring Norms Across Disciplines: A Survey of Concepts, Processes, and Applications in Multi-Agent Systems",True,0.3809523809523809,189,26,0.102,0.3809523809523809,0.3636363636363636,0.3636363636363636
+LaMP_5,3B,vllm,k0,,0,1111445,"Title: Quantum Probability Ranking Principle (QPRP): A Novel Approach for Enhancing Ligand-Based Virtual Screening Efficiency
+
+This title encapsulates the key innovation of",Quantum Probability Ranking Principle (QPRP): A Novel Approach for Enhancing Ligand-Based Virtual Screening Efficiency,True,0.7499999999999999,274,32,0.102,0.7499999999999999,0.5625,0.5625
+LaMP_5,3B,vllm,k0,,0,111302,"Title: Enhancing Resilience in Multi-Agent Systems: Adaptive Compensation and H∞ Control Protocols for Sensor and Actuator Faults
+
+This title encapsulates",Enhancing Resilience in Multi-Agent Systems: Adaptive Compensation and H∞ Control Protocols for Sensor and Actuator Faults,True,0.4516129032258064,244,32,0.102,0.6451612903225806,0.5714285714285714,0.4
+LaMP_5,3B,vllm,k0,,0,111961,"Title: ""Matching-Based Approach for Identifying Relevant Disaster Tweets: A Comparative Study""
+
+This title encapsulates the main focus of the paper, which is the proposed",Matching-Based Approach for Identifying Relevant Disaster Tweets: A Comparative Study,True,0.2857142857142856,242,32,0.102,0.4761904761904761,0.2857142857142857,0.1714285714285714
+LaMP_5,3B,vllm,k0,,0,111770,Title: GeoCUTS: A Novel Algorithm for Minimizing Interference in Web-Based Experimentation Using Geographical Clustering,GeoCUTS: A Novel Algorithm for Minimizing Interference in Web-Based Experimentation Using Geographical Clustering,True,0.1,212,27,0.102,0.1,0.0952380952380952,0.0952380952380952
+LaMP_5,3B,vllm,k0,,0,1111395,"Title: ""Efron's Bootstrap for Confidence Measures in Bayesian Network Structure Learning: Enhancing Robustness and Latent Variable Detection""",Efron's Bootstrap for Confidence Measures in Bayesian Network Structure Learning: Enhancing Robustness and Latent Variable Detection,True,0.0799999999999999,189,29,0.102,0.1599999999999999,0.1538461538461538,0.0769230769230769
+LaMP_5,3B,vllm,k0,,0,1111450,"Title: ""Impact of Affective Expressions in Pull-Request Issues on Acceptance: A Study on Collaboration and Mergability""
+
+This title encapsulates the",Impact of Affective Expressions in Pull-Request Issues on Acceptance: A Study on Collaboration and Mergability,True,0.24,232,32,0.102,0.24,0.2,0.2
+LaMP_5,3B,vllm,k0,,0,111202,"Title: ""Enhancing User Understanding in Content-Based Recommendation: Novel Metrics and Metrics Distribution Analysis""
+
+This title encapsulates the main focus of the paper, which is",Enhancing User Understanding in Content-Based Recommendation: Novel Metrics and Metrics Distribution Analysis,True,0.1538461538461538,214,32,0.102,0.1538461538461538,0.1578947368421052,0.1578947368421052
+LaMP_5,3B,vllm,k0,,0,111942,"Title: **Service-Oriented Enterprise Engineering (SoEE) for Strategic Sourcing: A Viable Systems Approach**
+
+This title encapsulates the key elements of",Service-Oriented Enterprise Engineering (SoEE) for Strategic Sourcing: A Viable Systems Approach,True,0.5161290322580646,250,32,0.102,0.7096774193548387,0.6153846153846154,0.4102564102564102
+LaMP_5,3B,vllm,k0,,0,1111244,"Title: Frequent Simplet Mining in Simplicial Complexes: A Bipartite Graph Approach
+
+This title encapsulates the main focus of the paper",Frequent Simplet Mining in Simplicial Complexes: A Bipartite Graph Approach,True,0.4705882352941176,311,32,0.102,0.588235294117647,0.3703703703703703,0.2962962962962963
+LaMP_5,3B,vllm,k0,,0,1111035,Title: Empirical Analysis of Vocabulary Reduction's Impact on Smoothing in Phrase Translation Models: A Comprehensive Study,Empirical Analysis of Vocabulary Reduction's Impact on Smoothing in Phrase Translation Models: A Comprehensive Study,True,0.2307692307692307,103,22,0.102,0.5384615384615384,0.5185185185185185,0.2222222222222222
+LaMP_5,3B,vllm,k0,,0,1111265,Title: Fair View Graph Neural Networks: Mitigating Discrimination Through Feature Masking and Correlation Variation Analysis,Fair View Graph Neural Networks: Mitigating Discrimination Through Feature Masking and Correlation Variation Analysis,True,0.32,263,23,0.102,0.32,0.3076923076923076,0.3076923076923076
+LaMP_5,3B,vllm,k0,,0,11139,"Title: Enhancing Predictive Modeling in High-Dimensional Data via Efficient Expert Knowledge Elicitation of Pairwise Feature Similarities
+
+This title encapsulates the main",Enhancing Predictive Modeling in High-Dimensional Data via Efficient Expert Knowledge Elicitation of Pairwise Feature Similarities,True,0.1333333333333333,198,32,0.102,0.1333333333333333,0.1666666666666666,0.1111111111111111
+LaMP_5,3B,vllm,k0,,0,1111067,"Title: Analyzing End-to-End Outage Probability and Energy Efficiency in Multi-Hop Hybrid Automatic Repeat Request Systems
+
+This title encapsulates the main focus of",Analyzing End-to-End Outage Probability and Energy Efficiency in Multi-Hop Hybrid Automatic Repeat Request Systems,True,0.2142857142857142,253,32,0.102,0.3571428571428571,0.2777777777777778,0.1666666666666666
+LaMP_5,3B,vllm,k0,,0,111899,"Title: ""Analyzing EEG Signals During Monotonous Tasks and Alcohol Consumption Using PCA, LDA, and Neural Networks""","Analyzing EEG Signals During Monotonous Tasks and Alcohol Consumption Using PCA, LDA, and Neural Networks",True,0.5333333333333333,233,26,0.102,0.6,0.5806451612903225,0.5161290322580646
+LaMP_5,3B,vllm,k0,,0,1111196,"Title: ""Honoring Mark Hepworth: A Personal Tribute to a Pioneering Scholar in Library and Information Science""
+
+This title encapsulates the purpose of the",Honoring Mark Hepworth: A Personal Tribute to a Pioneering Scholar in Library and Information Science,True,0.3157894736842105,123,32,0.102,0.3157894736842105,0.2222222222222221,0.2222222222222221
+LaMP_5,3B,vllm,k0,,0,111775,Title: Model-Driven Approach for Automatic Generation of AMF Configurations Using UML Profiles and ATL Transformations,Model-Driven Approach for Automatic Generation of AMF Configurations Using UML Profiles and ATL Transformations,True,0.4827586206896552,239,23,0.102,0.4827586206896552,0.4666666666666667,0.4666666666666667
+LaMP_5,3B,vllm,k0,,0,1111296,"Title: ""High-Quality GSL Glossed Corpora Accelerate Translation with Robust Language Model Performance""",High-Quality GSL Glossed Corpora Accelerate Translation with Robust Language Model Performance,True,0.1111111111111111,111,22,0.102,0.1666666666666666,0.1621621621621621,0.1081081081081081
+LaMP_5,3B,vllm,k0,,0,1111136,"Title: ""The Synergy of Domain Expertise and Computational Proficiency for Advancing Scientific and Engineering Applications""",The Synergy of Domain Expertise and Computational Proficiency for Advancing Scientific and Engineering Applications,True,0.2777777777777778,131,23,0.102,0.3333333333333332,0.3243243243243243,0.2702702702702702
+LaMP_5,3B,vllm,k0,,0,111902,"Title: ""Designing Vertical Slit Field-Effect Transistor-Based ASICs with Modern CMOS EDA Tools: Performance and Power Efficiency Comparison""
+
+This title",Designing Vertical Slit Field-Effect Transistor-Based ASICs with Modern CMOS EDA Tools: Performance and Power Efficiency Comparison,True,0.2962962962962963,151,32,0.102,0.2962962962962963,0.2666666666666666,0.2666666666666666
+LaMP_5,3B,vllm,k0,,0,111819,Title: Two-Phase Multipath (TPM) Scheme: Enhancing Public Cloud Throughput with Minimal Tenant Modifications,Two-Phase Multipath (TPM) Scheme: Enhancing Public Cloud Throughput with Minimal Tenant Modifications,True,0.3333333333333333,223,24,0.102,0.3333333333333333,0.32,0.32
+LaMP_5,3B,vllm,k0,,0,111368,Title: **KiWi: A Scalable Atomic KV-Map for Simultaneous Large Scans and Real-Time Access**,KiWi: A Scalable Atomic KV-Map for Simultaneous Large Scans and Real-Time Access,True,0.5,211,26,0.102,0.5833333333333334,0.56,0.48
+LaMP_5,3B,vllm,k0,,0,111121,"Title: Enhancing Hidden Markov Models with Student's t-Mixture Models through Local Subspace Consideration for Improved Clustering
+
+This title encapsulates the main",Enhancing Hidden Markov Models with Student's t-Mixture Models through Local Subspace Consideration for Improved Clustering,True,0.2666666666666666,124,32,0.102,0.4000000000000001,0.3333333333333333,0.2222222222222222
+LaMP_5,3B,vllm,k0,,0,111225,Title: Long-Term Dynamic Task Allocation and Service Migration in Edge-Cloud IoT Systems Using Deep Reinforcement Learning,Long-Term Dynamic Task Allocation and Service Migration in Edge-Cloud IoT Systems Using Deep Reinforcement Learning,True,0.787878787878788,344,23,0.102,0.787878787878788,0.7647058823529411,0.7647058823529411
+LaMP_5,3B,vllm,k0,,0,111262,"Title: Polynomial Bound on Maximal Cliques in Intersection Graphs of Homothetic Convex Polygons and Polytopes
+
+This title encapsulates the main",Polynomial Bound on Maximal Cliques in Intersection Graphs of Homothetic Convex Polygons and Polytopes,True,0.4347826086956521,248,32,0.102,0.6956521739130435,0.5517241379310346,0.3448275862068966
+LaMP_5,3B,vllm,k0,,0,111782,"Title: Ontology-Assisted Topic Clustering on Social Web Content: Hierarchical Discovery and Clustering without Predefined Topics
+
+This title encapsulates the key aspects",Ontology-Assisted Topic Clustering on Social Web Content: Hierarchical Discovery and Clustering without Predefined Topics,True,0.4615384615384615,402,32,0.102,0.6153846153846153,0.5454545454545455,0.3636363636363636
+LaMP_5,3B,vllm,k0,,0,111322,"Title: Optimal Static Distributed Control for Linear Systems: A Comparison with Centralized Controllers
+
+This title encapsulates the main focus of the paper, which is on",Optimal Static Distributed Control for Linear Systems: A Comparison with Centralized Controllers,True,0.3333333333333333,96,32,0.102,0.4166666666666667,0.3243243243243243,0.2162162162162162
+LaMP_5,3B,vllm,k0,,0,111201,"Title: ""Foundations of the Mizar System Formalized within the Isabelle Logical Framework: Types, Inhabitation, and Proof Mechanisms""","Foundations of the Mizar System Formalized within the Isabelle Logical Framework: Types, Inhabitation, and Proof Mechanisms",True,0.25,152,31,0.102,0.25,0.24,0.24
+LaMP_5,3B,vllm,k0,,0,111336,"Title: ""PLayBOOK: Enhancing Asynchronous Bayesian Optimization for Efficient Batch Hyperparameter Tuning""",PLayBOOK: Enhancing Asynchronous Bayesian Optimization for Efficient Batch Hyperparameter Tuning,True,0.2222222222222222,157,22,0.102,0.3333333333333332,0.3157894736842105,0.2105263157894737
+LaMP_5,3B,vllm,k0,,0,1111064,"Title: ""Subjective Logic-Based Mechanism for Reliable Information Fusion and Misbehavior Detection in Multiagent Systems for Intelligent Transportation Systems""",Subjective Logic-Based Mechanism for Reliable Information Fusion and Misbehavior Detection in Multiagent Systems for Intelligent Transportation Systems,True,0.3333333333333333,201,27,0.102,0.4444444444444444,0.4324324324324324,0.3243243243243243
+LaMP_5,3B,vllm,k0,,0,1111029,"Title: ""VidOR: A Large-Scale Dataset and Annotation Pipeline for Fine-Grained Video Object and Relation Recognition""",VidOR: A Large-Scale Dataset and Annotation Pipeline for Fine-Grained Video Object and Relation Recognition,True,0.0833333333333333,214,27,0.102,0.0833333333333333,0.0799999999999999,0.0799999999999999
+LaMP_5,3B,vllm,k0,,0,111270,"Title: **Fused Convolutional Neural Network for Accurate and Efficient Biomedical Image Classification**
+
+This title encapsulates the key aspects of the paper: the",Fused Convolutional Neural Network for Accurate and Efficient Biomedical Image Classification,True,0.761904761904762,324,32,0.102,0.761904761904762,0.5000000000000001,0.5000000000000001
+LaMP_5,3B,vllm,k0,,0,111805,"Title: **Photonic Acceleration of Convolutional Neural Networks: A WDM-Based PCNNA Design**
+
+This title encapsulates the key elements of the",Photonic Acceleration of Convolutional Neural Networks: A WDM-Based PCNNA Design,True,0.3333333333333332,289,32,0.102,0.5555555555555556,0.3703703703703703,0.2222222222222222
+LaMP_5,3B,vllm,k0,,0,1111241,"Title: ""Enhancing Reinforcement Learning with Linear Temporal Logic: A Method for Teaching Multiple Tasks Efficiently""",Enhancing Reinforcement Learning with Linear Temporal Logic: A Method for Teaching Multiple Tasks Efficiently,True,0.2608695652173913,128,24,0.102,0.2608695652173913,0.25,0.25
+LaMP_5,3B,vllm,k0,,0,1111052,"Title: ""GANet: A Novel Spatial Gated Attention Mechanism for Enhanced Multi-Scale Feature Interaction in Street-View Scene Segmentation""",GANet: A Novel Spatial Gated Attention Mechanism for Enhanced Multi-Scale Feature Interaction in Street-View Scene Segmentation,True,0.4827586206896552,113,30,0.102,0.4827586206896552,0.4666666666666667,0.4666666666666667
+LaMP_5,3B,vllm,k0,,0,111569,"Title: Schema-Agnostic Progressive Entity Resolution for Heterogeneous Data Sources
+
+This title encapsulates the main focus of the paper, which is the development",Schema-Agnostic Progressive Entity Resolution for Heterogeneous Data Sources,True,0.7142857142857143,325,32,0.102,0.7142857142857143,0.3571428571428571,0.3571428571428571
+LaMP_5,3B,vllm,k0,,0,1111193,"Title: ""Output Coverage Metrics and WebTest: Enhancing Dynamic Web Application Testing Through Uncovered Output Identification""
+
+This title encapsulates the main focus of the paper",Output Coverage Metrics and WebTest: Enhancing Dynamic Web Application Testing Through Uncovered Output Identification,True,0.2608695652173913,288,32,0.102,0.3478260869565217,0.2424242424242424,0.1818181818181818
+LaMP_5,3B,vllm,k0,,0,111380,Title: SentRL: Reinforcement Learning for Aspect-Based Sentiment Classification with Task-Relevant Exploration,SentRL: Reinforcement Learning for Aspect-Based Sentiment Classification with Task-Relevant Exploration,True,0.4210526315789474,290,20,0.102,0.631578947368421,0.6,0.4
+LaMP_5,3B,vllm,k0,,0,111784,"Title: ""Optimal and Suboptimal Combining Methods for Double-Layer Transmission in Wireless Relay Networks with Hierarchical Modulation""",Optimal and Suboptimal Combining Methods for Double-Layer Transmission in Wireless Relay Networks with Hierarchical Modulation,True,0.5333333333333333,298,28,0.102,0.6000000000000001,0.5806451612903226,0.5161290322580646
+LaMP_5,3B,vllm,k0,,0,111133,"Title: ""Improving WLAN Throughput through Adaptive Association Algorithm in Multi-Access Point Environments""",Improving WLAN Throughput through Adaptive Association Algorithm in Multi-Access Point Environments,True,0.2222222222222222,230,21,0.102,0.2222222222222222,0.2142857142857142,0.2142857142857142
+LaMP_5,3B,vllm,k0,,0,111103,"Title: ""Model Predictive Control with Inexact Dual Optimization: A Novel MPC Formulation for Scalable and Robust Real-Time Systems""",Model Predictive Control with Inexact Dual Optimization: A Novel MPC Formulation for Scalable and Robust Real-Time Systems,True,0.4285714285714285,191,29,0.102,0.4285714285714285,0.4137931034482758,0.4137931034482758
+LaMP_5,3B,vllm,k0,,0,1111202,"Title: ""The Race for Faster Supercomputers: Aligning Goals with Application Needs""",The Race for Faster Supercomputers: Aligning Goals with Application Needs,True,0.0,70,19,0.102,0.0,0.0,0.0
+LaMP_5,3B,vllm,k0,,0,111128,Title: Linear Sequence Discriminant Analysis (LSDA): A Novel Supervised Dimensionality Reduction for Temporal Sequence Data,Linear Sequence Discriminant Analysis (LSDA): A Novel Supervised Dimensionality Reduction for Temporal Sequence Data,True,0.2857142857142857,104,25,0.102,0.2857142857142857,0.2727272727272727,0.2727272727272727
+LaMP_5,3B,vllm,k0,,0,111390,Title: Enhancing Fault Modeling for Multi-threaded Applications in Supercomputers: Improving Program Vulnerability Factor and Fault Detection Mechanisms,Enhancing Fault Modeling for Multi-threaded Applications in Supercomputers: Improving Program Vulnerability Factor and Fault Detection Mechanisms,True,0.0869565217391304,175,28,0.102,0.0869565217391304,0.0833333333333333,0.0833333333333333
+LaMP_5,3B,vllm,k0,,0,1111456,"Title: ""Invariance to Rotation via Concentric Rectangles: A Novel Spatial Pyramid Approach for Image Classification""",Invariance to Rotation via Concentric Rectangles: A Novel Spatial Pyramid Approach for Image Classification,True,0.5454545454545454,111,24,0.102,0.5454545454545454,0.5217391304347827,0.5217391304347827
+LaMP_5,3B,vllm,k0,,0,111347,"Title: ""Collective Intelligence: Harnessing Wisdom of Crowds Through Diversity and Collective Cardinality, with Applications and Challenges""","Collective Intelligence: Harnessing Wisdom of Crowds Through Diversity and Collective Cardinality, with Applications and Challenges",True,0.2727272727272727,200,26,0.102,0.2727272727272727,0.2608695652173912,0.2608695652173912
+LaMP_5,3B,vllm,k0,,0,111619,"Title: ""Enhancing Mining Efficiency in Uncertain Databases: A Framework for Weighted Frequent Sequence Discovery""",Enhancing Mining Efficiency in Uncertain Databases: A Framework for Weighted Frequent Sequence Discovery,True,0.4,119,24,0.102,0.6,0.5714285714285714,0.3809523809523809
+LaMP_5,3B,vllm,k0,,0,111576,"Title: ""New Techniques for Cryptanalyzing Hash Functions: Neutral Bits and Multi-Block Approaches""",New Techniques for Cryptanalyzing Hash Functions: Neutral Bits and Multi-Block Approaches,True,0.1,147,22,0.102,0.1,0.0952380952380952,0.0952380952380952
+LaMP_5,3B,vllm,k0,,0,111160,"Title: Unsupervised Convolutional Neural Network for Body Part Regression in CT Slices: A Self-Organizing Approach
+
+This title encapsulates the key",Unsupervised Convolutional Neural Network for Body Part Regression in CT Slices: A Self-Organizing Approach,True,0.3846153846153846,247,32,0.102,0.5384615384615385,0.4374999999999999,0.3124999999999999
+LaMP_5,3B,vllm,k0,,0,1111084,"Title: ""Enhancing Multiscale Change Detection through Contextual Scale Information Fusion""
+
+This title encapsulates the main focus of the paper, which is about improving",Enhancing Multiscale Change Detection through Contextual Scale Information Fusion,True,0.1904761904761905,98,32,0.1057,0.2857142857142857,0.1714285714285714,0.1142857142857142
+LaMP_5,3B,vllm,k0,,0,1111294,"Title: ""Analyzing Real-World Humanoid Robots: Identifying Bugs through Dynamic Error Detection and Limitations of Static Analysis""",Analyzing Real-World Humanoid Robots: Identifying Bugs through Dynamic Error Detection and Limitations of Static Analysis,True,0.0909090909090909,190,27,0.1057,0.0909090909090909,0.0869565217391304,0.0869565217391304
+LaMP_5,3B,vllm,k0,,0,111217,"Title: **Midas: A Framework for Efficient and Effective Maintenance of Canned Patterns in Evolving Graph Databases**
+
+This title encapsulates the main focus of",Midas: A Framework for Efficient and Effective Maintenance of Canned Patterns in Evolving Graph Databases,True,0.689655172413793,222,32,0.1057,0.689655172413793,0.5405405405405405,0.5405405405405405
+LaMP_5,3B,vllm,k0,,0,1111213,"Title: ""Expanding Simulation Experiment Documentation with ML-Rules through SESSL Binding""
+
+This title encapsulates the main points of the abstract, highlighting the expansion of",Expanding Simulation Experiment Documentation with ML-Rules through SESSL Binding,True,0.5,154,32,0.1057,0.5,0.2941176470588235,0.2941176470588235
+LaMP_5,3B,vllm,k0,,0,1111358,"Title: ""NitroGen: A Codeless Platform for Rapid Mobile Application Development in the Enterprise""",NitroGen: A Codeless Platform for Rapid Mobile Application Development in the Enterprise,True,0.2105263157894737,164,21,0.1057,0.3157894736842105,0.3,0.2
+LaMP_5,3B,vllm,k0,,0,1111349,"Title: ""Octant Method and Hybrid Isosurface Ray-Tracing for Interactive Visualization of Block-Structured Adaptive Mesh Refinement Data""
+
+This title encapsulates the",Octant Method and Hybrid Isosurface Ray-Tracing for Interactive Visualization of Block-Structured Adaptive Mesh Refinement Data,True,0.6153846153846153,240,32,0.1057,0.6153846153846153,0.5161290322580644,0.5161290322580644
+LaMP_5,3B,vllm,k0,,0,1111411,"Title: Evaluating Incentive Alignment in Ethereum Smart Contract Execution: A Benchmark Study
+
+This title encapsulates the main focus of the paper, which is to",Evaluating Incentive Alignment in Ethereum Smart Contract Execution: A Benchmark Study,True,0.1818181818181818,270,32,0.1057,0.2727272727272727,0.2857142857142857,0.1142857142857143
+LaMP_5,3B,vllm,k0,,0,1111454,Title: **Synthetic Generation of Ride Request Graphs: Characterizing Spatial and Temporal Variability for Ride Pooling Optimization**,Synthetic Generation of Ride Request Graphs: Characterizing Spatial and Temporal Variability for Ride Pooling Optimization,True,0.1481481481481481,189,27,0.1057,0.1481481481481481,0.1428571428571428,0.1428571428571428
+LaMP_5,3B,vllm,k0,,0,111197,"Title: Leveraging UMLS Relational Paths for Enhanced Relation Detection in Electronic Medical Records
+
+This title encapsulates the key points of the abstract, highlighting the use",Leveraging UMLS Relational Paths for Enhanced Relation Detection in Electronic Medical Records,True,0.2222222222222222,221,32,0.1057,0.2222222222222222,0.1290322580645161,0.1290322580645161
+LaMP_5,3B,vllm,k0,,0,1111293,Title: Energy-Efficient Object Detection Algorithm Using Sub-image Filtering,Energy-Efficient Object Detection Algorithm Using Sub-image Filtering,True,0.3636363636363637,218,14,0.1057,0.3636363636363637,0.3478260869565217,0.3478260869565217
+LaMP_5,3B,vllm,k0,,0,111950,"Title: ""Developing and Applying a Comparison Framework for Runtime Monitoring Approaches: A Comprehensive Analysis and Future Directions""",Developing and Applying a Comparison Framework for Runtime Monitoring Approaches: A Comprehensive Analysis and Future Directions,True,0.6086956521739131,213,24,0.1057,0.6086956521739131,0.5833333333333334,0.5833333333333334
+LaMP_5,3B,vllm,k0,,0,1111344,Title: Evaluating and Ranking Computer Science/Computer Engineering Conference Venues: A Novel Approach Based on Paper Impact and Author Affiliations,Evaluating and Ranking Computer Science/Computer Engineering Conference Venues: A Novel Approach Based on Paper Impact and Author Affiliations,True,0.3999999999999999,124,28,0.1057,0.5333333333333333,0.5161290322580645,0.3870967741935483
+LaMP_5,3B,vllm,k0,,0,111691,"Title: ""Event Coordination System (ECS) for Eventually Consistent Distributed Control Plane (DisCon): A Scalable Solution for Network Topology Updates""",Event Coordination System (ECS) for Eventually Consistent Distributed Control Plane (DisCon): A Scalable Solution for Network Topology Updates,True,0.2285714285714285,261,32,0.1057,0.2857142857142857,0.2777777777777777,0.2222222222222222
+LaMP_5,3B,vllm,k0,,0,111689,"Title: ""VoroCrust: A Provably Correct Algorithm for Conforming Polyhedral Voronoi Meshing with Sharp Feature Preservation""
+
+This title encaps",VoroCrust: A Provably Correct Algorithm for Conforming Polyhedral Voronoi Meshing with Sharp Feature Preservation,True,0.3157894736842105,262,32,0.1057,0.3157894736842105,0.2608695652173913,0.2608695652173913
+LaMP_5,3B,vllm,k0,,0,1111098,"Title: Adaptive Boosting for Feature Selection in Data Streams: Enhancing Classification Rates and Resource Efficiency
+
+This title encapsulates the main focus of the paper, which",Adaptive Boosting for Feature Selection in Data Streams: Enhancing Classification Rates and Resource Efficiency,True,0.5,233,32,0.1057,0.5,0.3428571428571428,0.3428571428571428
+LaMP_5,3B,vllm,k0,,0,1111379,Title: **Subgradient Method for Robust Low-Rank Matrix Recovery from Corrupted Measurements**,Subgradient Method for Robust Low-Rank Matrix Recovery from Corrupted Measurements,True,0.5882352941176471,261,20,0.1057,0.5882352941176471,0.5555555555555556,0.5555555555555556
+LaMP_5,3B,vllm,k0,,0,111912,Title: Pandora: Hybrid Human-Machine Methods for Exploring and Understanding Failures in Multi-Component Machine Learning Systems,Pandora: Hybrid Human-Machine Methods for Exploring and Understanding Failures in Multi-Component Machine Learning Systems,True,0.2962962962962963,243,24,0.1057,0.2962962962962963,0.2857142857142857,0.2857142857142857
+LaMP_5,3B,vllm,k0,,0,111349,Title: Fully Automated Segmentation of Intervertebral Discs in 3D Magnetic Resonance Images Using a Landmark-Based Approach Coupled with ,Fully Automated Segmentation of Intervertebral Discs in 3D Magnetic Resonance Images Using a Landmark-Based Approach Coupled with,True,0.2857142857142857,360,32,0.1057,0.4285714285714285,0.4137931034482758,0.2758620689655172
+LaMP_5,3B,vllm,k0,,0,111265,"Title: Diagnosability and Conditional Diagnosability of Hypercubes with Ordinary Faulty Nodes and Broken-Down Nodes
+
+This title encapsulates the",Diagnosability and Conditional Diagnosability of Hypercubes with Ordinary Faulty Nodes and Broken-Down Nodes,True,0.7096774193548386,250,32,0.1057,0.7096774193548386,0.6666666666666667,0.6111111111111113
+LaMP_5,3B,vllm,k0,,0,111167,"Title: Efficient (k, γ)-Truss Indexing and Querying for Uncertain Graphs
+
+This title encapsulates the main focus of the paper,","Efficient (k, γ)-Truss Indexing and Querying for Uncertain Graphs",True,0.6250000000000001,326,32,0.1057,0.6250000000000001,0.3846153846153846,0.3846153846153846
+LaMP_5,3B,vllm,k0,,0,111667,Title: Hierarchical Model Fitting (HMF) Histograms: An Improved Approach for Selectivity Estimation and Approximate Query Answering,Hierarchical Model Fitting (HMF) Histograms: An Improved Approach for Selectivity Estimation and Approximate Query Answering,True,0.0869565217391304,187,29,0.1057,0.0869565217391304,0.0833333333333333,0.0833333333333333
+LaMP_5,3B,vllm,k0,,0,111105,"Title: ""Promoting Gender Equality in Computing: Insights from China's Female Practitioners""
+
+This title encapsulates the main focus of the paper, which is",Promoting Gender Equality in Computing: Insights from China's Female Practitioners,True,0.0909090909090909,318,32,0.1057,0.0909090909090909,0.1176470588235294,0.0588235294117647
+LaMP_5,3B,vllm,k0,,0,1111228,"Title: ""Enhancing Very Fast Decision Tree Efficiency through Local Split-Time Prediction for Real-Time Data Streams""",Enhancing Very Fast Decision Tree Efficiency through Local Split-Time Prediction for Real-Time Data Streams,True,0.5384615384615384,334,22,0.1057,0.5384615384615384,0.5185185185185185,0.5185185185185185
+LaMP_5,3B,vllm,k0,,0,111561,"Title: ""Theoretical Validity of Linear PID Control for Tracking Robotic Manipulators with Compliant Actuators: A Three-Time-Scale Singular Perturbation",Theoretical Validity of Linear PID Control for Tracking Robotic Manipulators with Compliant Actuators: A Three-Time-Scale Singular Perturbation,True,0.3999999999999999,105,32,0.1057,0.5333333333333333,0.5161290322580645,0.3870967741935483
+LaMP_5,3B,vllm,k0,,0,111766,Title: Enhancing Deep Knowledge Tracing with Problem-Level Features for Improved Student Knowledge Modeling,Enhancing Deep Knowledge Tracing with Problem-Level Features for Improved Student Knowledge Modeling,True,0.3,170,18,0.1057,0.4,0.3809523809523809,0.2857142857142857
+LaMP_5,3B,vllm,k0,,0,111388,"Title: ""Navigating Precision Medicine: Expert Bioinformaticians and the Future of Clinical Trials""
+
+This title encapsulates the main themes of the abstract, including",Navigating Precision Medicine: Expert Bioinformaticians and the Future of Clinical Trials,True,0.3529411764705882,265,32,0.1057,0.4705882352941177,0.2857142857142857,0.2142857142857142
+LaMP_5,3B,vllm,k0,,0,1111396,"Title: ""ProPara: A New Dataset and Models for Tracking Entity States in Dynamic Texts""
+
+This title encapsulates the key elements of the abstract: the",ProPara: A New Dataset and Models for Tracking Entity States in Dynamic Texts,True,0.3571428571428571,208,32,0.1057,0.5,0.358974358974359,0.2564102564102564
+LaMP_5,3B,vllm,k0,,0,1111255,"Title: ""Scenario-Based Programming Through Live Sequence Charts: A Pilot Course for High School Students""",Scenario-Based Programming Through Live Sequence Charts: A Pilot Course for High School Students,True,0.3999999999999999,99,20,0.1057,0.3999999999999999,0.3870967741935484,0.3870967741935484
+LaMP_5,3B,vllm,k0,,0,111147,"Title: ""EduCOR Ontology: A Unified Framework for Personalized Learning Path Recommendations in Online Learning Resources""
+
+This title encapsulates the key elements of the",EduCOR Ontology: A Unified Framework for Personalized Learning Path Recommendations in Online Learning Resources,True,0.1818181818181818,251,32,0.1057,0.1818181818181818,0.1290322580645161,0.1290322580645161
+LaMP_5,3B,vllm,k0,,0,1111146,"Title: ""Manifesto for Future Generation Cloud Computing: Addressing Challenges and Exploiting Emerging Trends""
+
+This title encapsulates the essence of the paper, highlighting",Manifesto for Future Generation Cloud Computing: Addressing Challenges and Exploiting Emerging Trends,True,0.48,285,32,0.1057,0.48,0.3999999999999999,0.3999999999999999
+LaMP_5,3B,vllm,k0,,0,1111376,"Title: ""Optimizing Patch Timing in Intrusion-Tolerant Systems: A Stochastic Model and PH Approximation Approach""
+
+This title encapsulates the key",Optimizing Patch Timing in Intrusion-Tolerant Systems: A Stochastic Model and PH Approximation Approach,True,0.2580645161290323,176,32,0.1057,0.2580645161290323,0.2162162162162162,0.2162162162162162
+LaMP_5,3B,vllm,k0,,0,111239,"Title: ADAM pro: A Modular System for Efficient and Progressive Similarity Search in Large Multimedia Collections
+
+This title encapsulates the key aspects of the paper,",ADAM pro: A Modular System for Efficient and Progressive Similarity Search in Large Multimedia Collections,True,0.3478260869565218,295,32,0.1057,0.3478260869565218,0.2424242424242424,0.2424242424242424
+LaMP_5,3B,vllm,k0,,0,111621,"Title: Enhancing Self-Care Problem Classification in Children with Physical Disabilities: A Robust Framework Using FSX with Oversampling Techniques
+
+This title encapsulates the",Enhancing Self-Care Problem Classification in Children with Physical Disabilities: A Robust Framework Using FSX with Oversampling Techniques,True,0.3333333333333333,292,32,0.1057,0.5333333333333333,0.4571428571428571,0.2857142857142857
+LaMP_5,3B,vllm,k0,,0,1111027,Title: **Efficient Indexing and Algorithms for Top-k Entity Association Queries in Digital Traces**,Efficient Indexing and Algorithms for Top-k Entity Association Queries in Digital Traces,True,0.5263157894736842,274,21,0.1057,0.5263157894736842,0.5,0.5
+LaMP_5,3B,vllm,k0,,0,111753,Title: Enhancements to the Karnik-Mendel Algorithm for Efficient Computation of Interval Type-2 Fuzzy Set Centroids,Enhancements to the Karnik-Mendel Algorithm for Efficient Computation of Interval Type-2 Fuzzy Set Centroids,True,0.2758620689655172,103,27,0.1057,0.3448275862068966,0.3333333333333333,0.2666666666666666
+LaMP_5,3B,vllm,k0,,0,1111479,"Title: ""Estimation and Optimization of Cumulative Prospect Theory Value in a Stochastic Framework""
+
+This title encapsulates the main focus of the paper, which is",Estimation and Optimization of Cumulative Prospect Theory Value in a Stochastic Framework,True,0.5,103,32,0.1057,0.8,0.5,0.3125
+LaMP_5,3B,vllm,k0,,0,11187,"Title: ""Whole Word Point Process Model for Noise Robust Speech Recognition in Low Resource Settings""",Whole Word Point Process Model for Noise Robust Speech Recognition in Low Resource Settings,True,0.4615384615384615,232,20,0.1057,0.6153846153846153,0.5925925925925926,0.4444444444444445
+LaMP_5,3B,vllm,k0,,0,111982,Title: Leveraging Negative Relationships in Signed Multiplex Networks: A Mutual Information Approach for Enhanced Link Prediction,Leveraging Negative Relationships in Signed Multiplex Networks: A Mutual Information Approach for Enhanced Link Prediction,True,0.4615384615384615,161,21,0.1057,0.4615384615384615,0.4444444444444444,0.4444444444444444
+LaMP_5,3B,vllm,k0,,0,111862,Title: Minimizing Inter-DC Traffic in Geo-Distributed Big Data Analytics with Predictable Job Completion Time Using Chance-Constrained Optimization,Minimizing Inter-DC Traffic in Geo-Distributed Big Data Analytics with Predictable Job Completion Time Using Chance-Constrained Optimization,True,0.7096774193548387,297,28,0.1057,0.7096774193548387,0.6874999999999999,0.6874999999999999
+LaMP_5,3B,vllm,k0,,0,1111250,"Title: ""Temporal Coincidence Analysis for Unsupervised Learning of Correspondence Relations in Extended Image Sequences""",Temporal Coincidence Analysis for Unsupervised Learning of Correspondence Relations in Extended Image Sequences,True,0.1111111111111111,287,24,0.1057,0.2222222222222222,0.2105263157894736,0.1052631578947368
+LaMP_5,3B,vllm,k0,,0,111174,"Title: Enhancing Developer Satisfaction and Productivity: Implications for Company Success and Customer Satisfaction
+
+This title encapsulates the key themes of the abstract, focusing on",Enhancing Developer Satisfaction and Productivity: Implications for Company Success and Customer Satisfaction,True,0.3478260869565217,84,32,0.1057,0.3478260869565217,0.2857142857142857,0.2285714285714286
+LaMP_5,3B,vllm,k0,,0,111746,"Title: ""Gateway Selection and Seamless Handovers in Virtual Roadside Units for Vehicular Micro Clouds: A Cluster-Based Approach""
+
+This title encapsulates the",Gateway Selection and Seamless Handovers in Virtual Roadside Units for Vehicular Micro Clouds: A Cluster-Based Approach,True,0.2857142857142857,291,32,0.1057,0.5,0.4242424242424242,0.2424242424242424
+LaMP_5,3B,vllm,k0,,0,111267,"Title: ""Ouroboros Praos: A Secure Proof-of-Stake Blockchain Protocol Against Fully-Adaptive Corruption in Semi-Synchronous Networks""",Ouroboros Praos: A Secure Proof-of-Stake Blockchain Protocol Against Fully-Adaptive Corruption in Semi-Synchronous Networks,True,0.5,199,31,0.1057,0.6428571428571428,0.6206896551724137,0.4827586206896552
+LaMP_5,3B,vllm,k0,,0,1111339,"Title: ""A Novel Framework for High-Resolution Simulation and Control of Human Musculoskeletal Systems with Volumetric Muscle Actuators""",A Novel Framework for High-Resolution Simulation and Control of Human Musculoskeletal Systems with Volumetric Muscle Actuators,True,0.3333333333333333,214,29,0.1057,0.3333333333333333,0.32,0.32
+LaMP_5,3B,vllm,k0,,0,111180,"Title: Bridging Semantics and Accessibility: A Proposal for a Comprehensive Requirements Language
+
+This title encapsulates the main focus of the paper, which is to develop",Bridging Semantics and Accessibility: A Proposal for a Comprehensive Requirements Language,True,0.0,198,32,0.1057,0.0,0.0625,0.0625
+LaMP_5,3B,vllm,k0,,0,1111380,Title: Real-Time Spectral Unmixing Using FPGA-Based Maximum Simplex Volume Algorithm with Improved Endmember Extraction Accuracy,Real-Time Spectral Unmixing Using FPGA-Based Maximum Simplex Volume Algorithm with Improved Endmember Extraction Accuracy,True,0.4375,364,24,0.1057,0.4375,0.4242424242424242,0.4242424242424242
+LaMP_5,3B,vllm,k0,,0,111323,"Title: **Efficient Ciphertext-Policy Attribute-Based Encryption for Resource-Constrained Devices Using Offline/Online Key Generation and Verifiable Outsourced Decryption**
+
+This",Efficient Ciphertext-Policy Attribute-Based Encryption for Resource-Constrained Devices Using Offline/Online Key Generation and Verifiable Outsourced Decryption,True,0.4285714285714285,327,32,0.1057,0.5714285714285714,0.5333333333333333,0.4
+LaMP_5,3B,vllm,k0,,0,1111191,"Title: KroMFac: Detecting Overlapping Community Structures in Incomplete Social Networks Using Kronecker Graphs and Regularized Nonnegative Matrix Factorization
+
+",KroMFac: Detecting Overlapping Community Structures in Incomplete Social Networks Using Kronecker Graphs and Regularized Nonnegative Matrix Factorization,True,0.3333333333333333,285,32,0.1057,0.3333333333333333,0.32,0.32
+LaMP_5,3B,vllm,k0,,0,111642,Title: Tight Bounds on One-Counter Automata and Paths Lengths,Tight Bounds on One-Counter Automata and Paths Lengths,True,0.2666666666666666,120,15,0.1057,0.4,0.3749999999999999,0.25
+LaMP_5,3B,vllm,k0,,0,111230,Title: Enhancing Personalized Cancer Diagnosis with Multi-View Learning: A Random Forest Dynamic Weighted Voting Approach,Enhancing Personalized Cancer Diagnosis with Multi-View Learning: A Random Forest Dynamic Weighted Voting Approach,True,0.25,204,23,0.1057,0.4166666666666667,0.3999999999999999,0.24
+LaMP_5,3B,vllm,k0,,0,1111111,Title: Completeness of Kozen-Park Axiomatization for Flat Coalgebraic Fixpoint Logics,Completeness of Kozen-Park Axiomatization for Flat Coalgebraic Fixpoint Logics,True,0.7499999999999999,234,23,0.1061,0.7499999999999999,0.7058823529411764,0.7058823529411764
+LaMP_5,3B,vllm,k0,,0,111883,Title: Intra-Parallelization: Enhancing Efficiency in Replicated Processes for Fault Tolerance in Extreme Scale Supercomputers,Intra-Parallelization: Enhancing Efficiency in Replicated Processes for Fault Tolerance in Extreme Scale Supercomputers,True,0.0833333333333333,143,26,0.1061,0.0833333333333333,0.08,0.08
+LaMP_5,3B,vllm,k0,,0,111921,"Title: "" shortcode Graph Insights: Proving the 2 to 2 Games Conjecture with Imperfect Completeness via Inverse Shortcode Hypothesis",shortcode Graph Insights: Proving the 2 to 2 Games Conjecture with Imperfect Completeness via Inverse Shortcode Hypothesis,True,0.4827586206896552,283,32,0.1061,0.4827586206896552,0.4666666666666666,0.4666666666666666
+LaMP_5,3B,vllm,k0,,0,1111219,"Title: ""Efficient DRAM-based Processing-in-Memory Architecture with Enhanced Performance and Area Efficiency""",Efficient DRAM-based Processing-in-Memory Architecture with Enhanced Performance and Area Efficiency,True,0.380952380952381,185,21,0.1061,0.380952380952381,0.3636363636363636,0.3636363636363636
+LaMP_5,3B,vllm,k0,,0,11180,"Title: **Expanding and Contracting DL-Lite Knowledge Bases: A Novel Approach to Knowledge Evolution**
+
+This title encapsulates the main focus of the paper",Expanding and Contracting DL-Lite Knowledge Bases: A Novel Approach to Knowledge Evolution,True,0.4545454545454546,370,32,0.1061,0.4545454545454546,0.375,0.3125
+LaMP_5,3B,vllm,k0,,0,111308,"Title: ""Improving Computational Complexity for Robust Single-Facility Location Problems with Linearly Varying Node Weights""
+
+This title encapsulates the main",Improving Computational Complexity for Robust Single-Facility Location Problems with Linearly Varying Node Weights,True,0.3333333333333333,230,32,0.1061,0.3333333333333333,0.3333333333333332,0.2777777777777778
+LaMP_5,3B,vllm,k0,,0,1115,"Title: ""Predicting Multi-Social Network Posting Decisions: An Affordance-Based Machine Learning Approach""",Predicting Multi-Social Network Posting Decisions: An Affordance-Based Machine Learning Approach,True,0.1481481481481481,185,23,0.1061,0.2962962962962963,0.2857142857142857,0.1428571428571428
+LaMP_5,3B,vllm,k0,,0,111222,"Title: ""Sub-Phonetic Articulatory Features in Pronunciation Models: A Review and Evaluation Framework""
+
+This title encapsulates the main focus of the",Sub-Phonetic Articulatory Features in Pronunciation Models: A Review and Evaluation Framework,True,0.2352941176470588,64,32,0.1061,0.2352941176470588,0.1538461538461538,0.1538461538461538
+LaMP_5,3B,vllm,k0,,0,111261,Title: Space Transformation Pixel Defender: Mitigating ℓ0-Norm Adversarial Examples Through Latent Space Separation,Space Transformation Pixel Defender: Mitigating ℓ0-Norm Adversarial Examples Through Latent Space Separation,True,0.2727272727272727,312,26,0.1061,0.3636363636363637,0.3478260869565217,0.2608695652173913
+LaMP_5,3B,vllm,k0,,0,1111431,"Title: ""Optimizing Public Sector Data Impact: A Decision-Support Tool Based on Open Source Software Reuse Indicators""
+
+This title encapsulates the main",Optimizing Public Sector Data Impact: A Decision-Support Tool Based on Open Source Software Reuse Indicators,True,0.4444444444444444,196,32,0.1061,0.4444444444444444,0.3636363636363636,0.3636363636363636
+LaMP_5,3B,vllm,k0,,0,11134,"Title: ""Embryonic Hardware-Based Self-Healing: Reducing Area Overhead Through Time-Multiplexed Spares""",Embryonic Hardware-Based Self-Healing: Reducing Area Overhead Through Time-Multiplexed Spares,True,0.1739130434782608,230,28,0.1061,0.4347826086956521,0.4166666666666666,0.1666666666666666
+LaMP_5,3B,vllm,k0,,0,111704,Title: Adaptive Estimated Inverse Output-Feedback Quantized Control for Piezoelectric Positioning Stages,Adaptive Estimated Inverse Output-Feedback Quantized Control for Piezoelectric Positioning Stages,True,0.9090909090909092,240,22,0.1061,0.9090909090909092,0.8695652173913043,0.8695652173913043
+LaMP_5,3B,vllm,k0,,0,111249,"Title: Discovering Boundary Classes and Complexity Dichotomy for Upper Dominating Sets in Graphs
+
+This title encapsulates the main contributions of the paper: the discovery",Discovering Boundary Classes and Complexity Dichotomy for Upper Dominating Sets in Graphs,True,0.1,146,32,0.1061,0.3,0.1875,0.0625
+LaMP_5,3B,vllm,k0,,0,1111105,"Title: ""Fast Dictionary Learning with Multi-Layer Sparse Structures for Efficient Manipulation and Applications""
+
+This title encapsulates the key aspects of the paper, including the",Fast Dictionary Learning with Multi-Layer Sparse Structures for Efficient Manipulation and Applications,True,0.1,142,32,0.1061,0.1,0.125,0.0625
+LaMP_5,3B,vllm,k0,,0,1111488,"Title: ""Soft Computing as a Paradigm Shift in Privacy Preserving for Knowledge Discovery and Data Mining in Big Data Environments""
+
+This title encapsulates the main",Soft Computing as a Paradigm Shift in Privacy Preserving for Knowledge Discovery and Data Mining in Big Data Environments,True,0.2580645161290323,233,32,0.1061,0.3870967741935484,0.3243243243243243,0.2162162162162162
+LaMP_5,3B,vllm,k0,,0,111542,"Title: ""Process-Based Service MatchMaker (PBMM): Enhancing Semantic Service Matching for Dependable Industrial Systems""",Process-Based Service MatchMaker (PBMM): Enhancing Semantic Service Matching for Dependable Industrial Systems,True,0.48,161,24,0.1061,0.48,0.4615384615384615,0.4615384615384615
+LaMP_5,3B,vllm,k0,,0,111948,Title: Semantic Representation and Scalable Reasoning for Effective Cloud Access Control Policies,Semantic Representation and Scalable Reasoning for Effective Cloud Access Control Policies,True,0.16,273,16,0.1061,0.2399999999999999,0.2307692307692307,0.1538461538461538
+LaMP_5,3B,vllm,k0,,0,111709,"Title: Analyzing MAC Throughput in CSMA Networks: Optimal Carrier Sense Range and Distributed Algorithm Design
+
+This title encapsulates the main focus of the paper",Analyzing MAC Throughput in CSMA Networks: Optimal Carrier Sense Range and Distributed Algorithm Design,True,0.2857142857142857,258,32,0.1061,0.4761904761904762,0.3225806451612903,0.1935483870967741
+LaMP_5,3B,vllm,k0,,0,111802,"Title: ""Navigating Social Media Rumours: Long-Standing and Emerging Rumours in the Digital Age""
+
+This title encapsulates the main focus of the paper",Navigating Social Media Rumours: Long-Standing and Emerging Rumours in the Digital Age,True,0.2608695652173913,288,32,0.1061,0.4347826086956522,0.3636363636363636,0.1818181818181818
+LaMP_5,3B,vllm,k0,,0,111182,Title: An Adaptive FPGA Implementation of the Ink Drop Spread Operator for Efficient Active Learning Algorithms,An Adaptive FPGA Implementation of the Ink Drop Spread Operator for Efficient Active Learning Algorithms,True,0.2702702702702702,327,18,0.1061,0.3243243243243243,0.3157894736842105,0.2631578947368421
+LaMP_5,3B,vllm,k0,,0,11171,"Title: ""Localization Accuracy in Narrowband Communication Signals with Fading Channels: Cramer-Rao Bounds and Maximum Likelihood Estimation""
+
+This title encapsulates the",Localization Accuracy in Narrowband Communication Signals with Fading Channels: Cramer-Rao Bounds and Maximum Likelihood Estimation,True,0.1379310344827586,160,32,0.1061,0.2758620689655172,0.2941176470588235,0.1176470588235294
+LaMP_5,3B,vllm,k0,,0,111195,"Title: ""Digital Coaching as a Key Driver in Knowledge Mobilization for Digitalisation and Decision Analytics""
+
+This title encapsulates the main points of the abstract, highlighting",Digital Coaching as a Key Driver in Knowledge Mobilization for Digitalisation and Decision Analytics,True,0.2105263157894736,218,32,0.1061,0.4210526315789473,0.2666666666666666,0.1333333333333333
+LaMP_5,3B,vllm,k0,,0,111430,"Title: ""CAP-W: Congestion-Aware Platform for Enhancing Wireless-Based NoC in MCSoC Architectures""",CAP-W: Congestion-Aware Platform for Enhancing Wireless-Based NoC in MCSoC Architectures,True,0.6428571428571429,281,26,0.1061,0.6428571428571429,0.6206896551724138,0.6206896551724138
+LaMP_5,3B,vllm,k0,,0,111841,Title: Enhancing Differential Evolution Convergence Through Subset-to-Subset Selection,Enhancing Differential Evolution Convergence Through Subset-to-Subset Selection,True,0.5714285714285715,162,15,0.1061,0.5714285714285715,0.5454545454545454,0.5454545454545454
+LaMP_5,3B,vllm,k0,,0,111405,"Title: Comparative Analysis of TF RFI Mitigation Techniques for Microwave Radiometry: Performance Evaluation and Multiresolution Fourier Transform Advantages
+
+This title encapsulates the",Comparative Analysis of TF RFI Mitigation Techniques for Microwave Radiometry: Performance Evaluation and Multiresolution Fourier Transform Advantages,True,0.4285714285714285,342,32,0.1061,0.5,0.4242424242424242,0.3636363636363636
+LaMP_5,3B,vllm,k0,,0,1111194,"Title: ""Ontology Research: A Foundation for Innovating Enterprise Systems""",Ontology Research: A Foundation for Innovating Enterprise Systems,True,0.0,78,16,0.1061,0.0,0.0,0.0
+LaMP_5,3B,vllm,k0,,0,111839,"Title: ""Capsules for Pose Estimation and Improved Robustness in Capsule Networks: A Logistic Approach""
+
+This title encapsulates the key aspects of the",Capsules for Pose Estimation and Improved Robustness in Capsule Networks: A Logistic Approach,True,0.1111111111111111,293,32,0.1061,0.1111111111111111,0.074074074074074,0.074074074074074
+LaMP_5,3B,vllm,k0,,0,111545,"Title: ""Deploying and Learning from Two SDN Controllers and a Custom System: Insights from Cornell University's Production Network""
+
+This title encapsulates the main focus",Deploying and Learning from Two SDN Controllers and a Custom System: Insights from Cornell University's Production Network,True,0.1481481481481481,164,32,0.1061,0.1481481481481481,0.1176470588235294,0.1176470588235294
+LaMP_5,3B,vllm,k0,,0,1111235,"Title: ""Space-Efficient Recurrent Neural Language Models via Random Parameter Sharing""",Space-Efficient Recurrent Neural Language Models via Random Parameter Sharing,True,0.4444444444444445,166,18,0.1061,0.4444444444444445,0.4210526315789474,0.4210526315789474
+LaMP_5,3B,vllm,k0,,0,1111217,"Title: ""A CMOS Operational Transconductance Amplifier for Sub-1-V Supply Applications with Enhanced Common-Mode Voltage Control""
+
+This title encapsulates the",A CMOS Operational Transconductance Amplifier for Sub-1-V Supply Applications with Enhanced Common-Mode Voltage Control,True,0.1111111111111111,109,32,0.1061,0.1666666666666666,0.1463414634146341,0.0975609756097561
+LaMP_5,3B,vllm,k0,,0,111850,"Title: **Efficient Volumetric Media Streaming System: 3D Tiles, Window-Based Buffering, and Optimal Rate-Utility Allocation**
+
+This title","Efficient Volumetric Media Streaming System: 3D Tiles, Window-Based Buffering, and Optimal Rate-Utility Allocation",True,0.16,306,32,0.1061,0.4,0.3571428571428571,0.1428571428571428
+LaMP_5,3B,vllm,k0,,0,111683,"Title: Compositional Symbolic Abstraction Using Disturbance Bisimulation for Controller Synthesis in Networked Control Systems
+
+This title encapsulates the key aspects",Compositional Symbolic Abstraction Using Disturbance Bisimulation for Controller Synthesis in Networked Control Systems,True,0.2105263157894736,288,32,0.1061,0.2105263157894736,0.1538461538461538,0.1538461538461538
+LaMP_5,3B,vllm,k0,,0,111827,"Title: ""Design Procedure for Feedforward Filters to Enhance Tracking Performance in Closed-Loop Systems via Frequency-Shaping""",Design Procedure for Feedforward Filters to Enhance Tracking Performance in Closed-Loop Systems via Frequency-Shaping,True,0.3448275862068966,169,25,0.1061,0.4137931034482758,0.4000000000000001,0.3333333333333333
+LaMP_5,3B,vllm,k0,,0,111723,Title: **Partial-Softmax Loss Based Deep Hashing for Efficient Label Information Preservation**,Partial-Softmax Loss Based Deep Hashing for Efficient Label Information Preservation,True,0.7058823529411764,261,19,0.1061,0.7058823529411764,0.6666666666666666,0.6666666666666666
+LaMP_5,3B,vllm,k0,,0,111109,"Title: ""Threshold-Based Access Scheme and Multi-Antenna Technique for Evaluating Reliability, Security, and Secrecy Energy Efficiency in Mobile Sink Networks""
+
+","Threshold-Based Access Scheme and Multi-Antenna Technique for Evaluating Reliability, Security, and Secrecy Energy Efficiency in Mobile Sink Networks",True,0.3333333333333333,232,32,0.1061,0.4,0.3870967741935483,0.3225806451612903
+LaMP_5,3B,vllm,k0,,0,1111424,"Title: ""XFER: Leveraging FPGA Clusters for Super-Linear Speedup in Real-Time Deep Neural Network Inference""",XFER: Leveraging FPGA Clusters for Super-Linear Speedup in Real-Time Deep Neural Network Inference,True,0.3225806451612903,277,27,0.1061,0.3870967741935484,0.375,0.3125
+LaMP_5,3B,vllm,k0,,0,1111115,"Title: ""Reproducible Testing Framework for Peer-to-Peer Mobile Applications: Enhancing Quality and Optimization of Nearby Device Communications""",Reproducible Testing Framework for Peer-to-Peer Mobile Applications: Enhancing Quality and Optimization of Nearby Device Communications,True,0.3846153846153846,241,27,0.1061,0.4615384615384615,0.4444444444444444,0.3703703703703704
+LaMP_5,3B,vllm,k0,,0,111372,"Title: ""Enhancing Single-Image Super-Resolution through Novel Texture Synthesis for Improved Texture Quality""
+
+This title encapsulates the main focus of the paper,",Enhancing Single-Image Super-Resolution through Novel Texture Synthesis for Improved Texture Quality,True,0.3636363636363637,232,32,0.1061,0.5454545454545455,0.375,0.25
+LaMP_5,3B,vllm,k0,,0,111392,"Title: Efficient Influence Maximization in Signed Networks Using Independent Cascade Propagation
+
+This title encapsulates the key aspects of the paper: the focus on influence maximization",Efficient Influence Maximization in Signed Networks Using Independent Cascade Propagation,True,0.631578947368421,227,32,0.1061,0.631578947368421,0.4117647058823529,0.3529411764705882
+LaMP_5,3B,vllm,k0,,0,111107,"Title: ""Dynamic Power-Cell Allocation and Dual-Path VCO for High-Efficiency Switched-Capacitor Converter in Application Processors""",Dynamic Power-Cell Allocation and Dual-Path VCO for High-Efficiency Switched-Capacitor Converter in Application Processors,True,0.4000000000000001,138,32,0.1061,0.5333333333333333,0.5161290322580646,0.3870967741935484
+LaMP_5,3B,vllm,k0,,0,111489,"Title: **Automated Goal Revision for Resolving Obstructions in Under-Specified Requirements Using Learning-Based Methods**
+
+This title encapsulates the key elements of the paper",Automated Goal Revision for Resolving Obstructions in Under-Specified Requirements Using Learning-Based Methods,True,0.2,258,32,0.1061,0.2,0.2,0.1333333333333333
+LaMP_5,3B,vllm,k0,,0,111627,Title: Analytical Solution of Hyperbolic PDE and Boundary Control of Reaction-Diffusion Systems Using Volterra Transformation and Successive Approximations,Analytical Solution of Hyperbolic PDE and Boundary Control of Reaction-Diffusion Systems Using Volterra Transformation and Successive Approximations,True,0.3448275862068966,173,30,0.1061,0.3448275862068966,0.3333333333333333,0.3333333333333333
+LaMP_5,3B,vllm,k0,,0,111464,"Title: ""Addressing Complex Design Challenges in Concurrent Engineering: A Multi-Disciplinary Approach""
+
+This title encapsulates the main focus of the paper, which is",Addressing Complex Design Challenges in Concurrent Engineering: A Multi-Disciplinary Approach,True,0.2857142857142856,102,32,0.1061,0.380952380952381,0.2424242424242424,0.1818181818181818
+LaMP_5,3B,vllm,k0,,0,111720,"Title: Enhancing RDF Query Processing with Dynamic Task Scheduling and Hierarchical Memory Interfaces
+
+This title encapsulates the key contributions of the paper, highlighting the use",Enhancing RDF Query Processing with Dynamic Task Scheduling and Hierarchical Memory Interfaces,True,0.0,330,32,0.1061,0.0,0.0588235294117647,0.0588235294117647
+LaMP_5,3B,vllm,k0,,0,1111360,Title: Transform-Aware Attentive Tracking via Spatial Transform Network for End-to-End Learning,Transform-Aware Attentive Tracking via Spatial Transform Network for End-to-End Learning,True,0.4761904761904762,238,20,0.1061,0.6666666666666667,0.6363636363636364,0.4545454545454545
+LaMP_5,3B,vllm,k0,,0,111452,"Title: ""Eliminating Priority Flow Control: An Improved RoCE NIC Design for Enhanced RDMA Performance""",Eliminating Priority Flow Control: An Improved RoCE NIC Design for Enhanced RDMA Performance,True,0.2222222222222222,299,22,0.1061,0.2222222222222222,0.2105263157894736,0.2105263157894736
+LaMP_5,3B,vllm,k0,,0,111798,"Title: A Comprehensive Review of Digital Straightness: Connections to Geometry, Words, and Number Theory","A Comprehensive Review of Digital Straightness: Connections to Geometry, Words, and Number Theory",True,0.2352941176470588,132,20,0.1061,0.4705882352941176,0.4444444444444445,0.2222222222222222
+LaMP_5,3B,vllm,k0,,0,111809,"Title: ""Using Affordances to Model Reputation Emergence in Socio-Cognitive Technical Systems: A WIT Framework Approach for Second Order Emergent Social Phen",Using Affordances to Model Reputation Emergence in Socio-Cognitive Technical Systems: A WIT Framework Approach for Second Order Emergent Social Phen,True,0.303030303030303,207,32,0.1061,0.4242424242424242,0.4117647058823529,0.2941176470588235
+LaMP_5,3B,vllm,k0,,0,111470,"Title: ""Breaking the ASASA Construction: Algebraic Attacks and LPN-Based Key Recovery""
+
+This title encapsulates the main contributions of the paper, highlighting the",Breaking the ASASA Construction: Algebraic Attacks and LPN-Based Key Recovery,True,0.25,293,32,0.1061,0.5000000000000001,0.2857142857142857,0.1428571428571428
+LaMP_5,3B,vllm,k0,,0,111127,"Title: ""Emerging Techniques in ΔΣ Modulators: Advancing Performance and Envisioning New Generations of Data Converters""",Emerging Techniques in ΔΣ Modulators: Advancing Performance and Envisioning New Generations of Data Converters,True,0.0952380952380952,105,28,0.1061,0.1904761904761905,0.1818181818181818,0.0909090909090909
+LaMP_5,3B,vllm,k0,,0,111952,Title: Novel Sequence Pattern Structure for Efficient Rare Closed Subsequence Mining,Novel Sequence Pattern Structure for Efficient Rare Closed Subsequence Mining,True,0.2222222222222222,179,14,0.1018,0.4444444444444445,0.4210526315789474,0.2105263157894737
+LaMP_5,3B,vllm,k0,,0,1111041,"Title: ""High-Detail Human Avatars from Monocular Video: A Comprehensive Refinement Approach""",High-Detail Human Avatars from Monocular Video: A Comprehensive Refinement Approach,True,0.5882352941176471,174,21,0.1018,0.5882352941176471,0.5555555555555556,0.5555555555555556
+LaMP_5,3B,vllm,k0,,0,1111442,"Title: Bridging the Gap: Novel Test Criteria and Algorithmic Generation for Deep Neural Networks Testing
+
+This title encapsulates the main focus of the paper, which",Bridging the Gap: Novel Test Criteria and Algorithmic Generation for Deep Neural Networks Testing,True,0.3333333333333333,279,32,0.1018,0.4444444444444445,0.2758620689655173,0.2068965517241379
+LaMP_5,3B,vllm,k0,,0,1111471,"Title: Probabilistic Timing Analysis Compatible Wormhole NoC Design for Improved Real-Time Performance Guarantees
+
+This title encapsulates the key points of the abstract",Probabilistic Timing Analysis Compatible Wormhole NoC Design for Improved Real-Time Performance Guarantees,True,0.2,237,32,0.1018,0.3,0.2,0.1333333333333333
+LaMP_5,3B,vllm,k0,,0,11156,"Title: ""Efficient Structure-Preserving Signatures with Tight Security Reduction: Smaller Sigs and Keys, Lower Security Loss""","Efficient Structure-Preserving Signatures with Tight Security Reduction: Smaller Sigs and Keys, Lower Security Loss",True,0.3478260869565218,296,28,0.1018,0.3478260869565218,0.3333333333333333,0.3333333333333333
+LaMP_5,3B,vllm,k0,,0,11148,"Title: **Unified Depth-Based 3D Facial Pose Tracking and Adaptive Morphable Modeling with Ray Visibility Constraint**
+
+This title encapsulates the key aspects of the paper",Unified Depth-Based 3D Facial Pose Tracking and Adaptive Morphable Modeling with Ray Visibility Constraint,True,0.4615384615384615,215,32,0.1018,0.5384615384615385,0.3888888888888889,0.3333333333333333
+LaMP_5,3B,vllm,k0,,0,1111133,"Title: ""Validation and Performance Analysis of a Slim Fly Network Model at Exascale Scale""
+
+This title encapsulates the key points of the abstract, highlighting the",Validation and Performance Analysis of a Slim Fly Network Model at Exascale Scale,True,0.1666666666666666,327,32,0.1018,0.2499999999999999,0.1666666666666666,0.1111111111111111
+LaMP_5,3B,vllm,k0,,0,1111273,"Title: Dictionary-Based Learning Method for Objective Evaluation of Virtual Traffic Flow Realism and Simulation Effectiveness
+
+This title encapsulates the main focus of the paper, which",Dictionary-Based Learning Method for Objective Evaluation of Virtual Traffic Flow Realism and Simulation Effectiveness,True,0.4545454545454545,266,32,0.1018,0.4545454545454545,0.303030303030303,0.303030303030303
+LaMP_5,3B,vllm,k0,,0,1111061,"Title: ""Reset Control Approach for Improving Transient Performance of PID-Controlled Motion Systems with Unknown Static Friction""",Reset Control Approach for Improving Transient Performance of PID-Controlled Motion Systems with Unknown Static Friction,True,0.6428571428571429,152,25,0.1018,0.7142857142857143,0.6896551724137931,0.6206896551724139
+LaMP_5,3B,vllm,k0,,0,1111046,"Title: ""Formalizing Delta Modifications for Safe and Isolated Composition of Rewriting Rules in Automated Maintenance""",Formalizing Delta Modifications for Safe and Isolated Composition of Rewriting Rules in Automated Maintenance,True,0.2142857142857142,209,23,0.1018,0.2142857142857142,0.2068965517241379,0.2068965517241379
+LaMP_5,3B,vllm,k0,,0,1111050,Title: Necessary and Sufficient Stabilization Conditions and Optimal Linear Quadratic Control for Infinite Horizon Discrete-Time Mean-Field Systems,Necessary and Sufficient Stabilization Conditions and Optimal Linear Quadratic Control for Infinite Horizon Discrete-Time Mean-Field Systems,True,0.5714285714285714,101,28,0.1018,0.6428571428571429,0.6206896551724138,0.5517241379310345
+LaMP_5,3B,vllm,k0,,0,111235,"Title: ""Sinusoidal Features for Handwriting Recognition: Modeling Acceleration and Position Information""",Sinusoidal Features for Handwriting Recognition: Modeling Acceleration and Position Information,True,0.25,66,20,0.1018,0.3749999999999999,0.3529411764705882,0.2352941176470588
+LaMP_5,3B,vllm,k0,,0,1111201,"Title: Singularity-Free Reference Generation for Incremental Control on SE(3) with Applications to Complex Maneuvers
+
+This title encapsulates the main focus of",Singularity-Free Reference Generation for Incremental Control on SE(3) with Applications to Complex Maneuvers,True,0.5384615384615385,129,32,0.1018,0.6153846153846153,0.4705882352941176,0.411764705882353
+LaMP_5,3B,vllm,k0,,0,1111355,"Title: Leveraging Data Mining Techniques to Overcome Shortcomings in Clinical Data Analysis: Case Studies in Regression and Hypothesis Testing
+
+This title encapsulates the",Leveraging Data Mining Techniques to Overcome Shortcomings in Clinical Data Analysis: Case Studies in Regression and Hypothesis Testing,True,0.2307692307692307,159,32,0.1018,0.3846153846153846,0.3225806451612903,0.1935483870967741
+LaMP_5,3B,vllm,k0,,0,111551,Title: **Intelligent Flexible Network Solution (IFNS) for Ultrareliable Low-Latency Communication (uRLLC) via Stochastic Network Calcul,Intelligent Flexible Network Solution (IFNS) for Ultrareliable Low-Latency Communication (uRLLC) via Stochastic Network Calcul,True,0.3333333333333333,333,32,0.1018,0.3333333333333333,0.32,0.32
+LaMP_5,3B,vllm,k0,,0,111459,"Title: Online Voter Control in Sequential Elections: Complexity and Hardness Results
+
+This title encapsulates the main focus of the paper, which is the study of online",Online Voter Control in Sequential Elections: Complexity and Hardness Results,True,0.631578947368421,310,32,0.1018,0.7368421052631577,0.5142857142857142,0.3428571428571429
+LaMP_5,3B,vllm,k0,,0,111273,Title: Graph Neural Networks for Joint Object Detection and Data Association in Multi-Object Tracking,Graph Neural Networks for Joint Object Detection and Data Association in Multi-Object Tracking,True,0.56,238,18,0.1018,0.8,0.7692307692307692,0.5384615384615385
+LaMP_5,3B,vllm,k0,,0,111933,"Title: ""Enhancing Wireless Security in Multiuser Wiretap Networks via User Scheduling and Artificial Noise Generation""",Enhancing Wireless Security in Multiuser Wiretap Networks via User Scheduling and Artificial Noise Generation,True,0.1666666666666666,181,23,0.1018,0.4166666666666666,0.4,0.16
+LaMP_5,3B,vllm,k0,,0,111813,Title: COSK: Efficient Processing of Continuous Top-k Spatial Keyword Queries in Directed and Dynamic Road Networks,COSK: Efficient Processing of Continuous Top-k Spatial Keyword Queries in Directed and Dynamic Road Networks,True,0.9032258064516128,261,21,0.1018,0.9032258064516128,0.8749999999999999,0.8749999999999999
+LaMP_5,3B,vllm,k0,,0,111324,"Title: ""Two-Phase Algorithm of Checkpointing for Ad hoc Networks (2PACA): A Hybrid Approach for Fault Tolerance in Flat MANETs",Two-Phase Algorithm of Checkpointing for Ad hoc Networks (2PACA): A Hybrid Approach for Fault Tolerance in Flat MANETs,True,0.3225806451612903,204,32,0.1018,0.4516129032258065,0.4375,0.3125
+LaMP_5,3B,vllm,k0,,0,111522,"Title: ""Personalized Therapeutic Games for Chronic Disease Management: A Lifestyle and Dietary Habit Customization Approach""
+
+This title encapsulates the key elements of the abstract",Personalized Therapeutic Games for Chronic Disease Management: A Lifestyle and Dietary Habit Customization Approach,True,0.1818181818181818,214,32,0.1018,0.2727272727272727,0.3125,0.25
+LaMP_5,3B,vllm,k0,,0,11112,Title: Exploring Developer Familiarity and Adoption of Source Code Transformation Languages in Refactoring Tasks: A Survey-Based Study,Exploring Developer Familiarity and Adoption of Source Code Transformation Languages in Refactoring Tasks: A Survey-Based Study,True,0.3703703703703703,210,25,0.1018,0.5185185185185185,0.5,0.3571428571428571
+LaMP_5,3B,vllm,k0,,0,111229,"Title: ""Developing the Tactical Heterogeneous Ontology Representation (THOR): A Military Ontology for CBMEN""
+
+This title encapsulates the key",Developing the Tactical Heterogeneous Ontology Representation (THOR): A Military Ontology for CBMEN,True,0.1904761904761905,155,32,0.1018,0.380952380952381,0.2962962962962963,0.2222222222222222
+LaMP_5,3B,vllm,k0,,0,1111333,Title: Efficient and Adaptive Puncturable Identity-Based Proxy Re-Encryption Scheme for Asynchronous Group Messaging Systems,Efficient and Adaptive Puncturable Identity-Based Proxy Re-Encryption Scheme for Asynchronous Group Messaging Systems,True,0.5806451612903225,246,22,0.1018,0.5806451612903225,0.5625,0.5625
+LaMP_5,3B,vllm,k0,,0,1111474,Title: A Systematic Methodology for Design and Worst-Case Accuracy Analysis of Approximate Array Multipliers,A Systematic Methodology for Design and Worst-Case Accuracy Analysis of Approximate Array Multipliers,True,0.9285714285714286,131,22,0.1018,0.9285714285714286,0.896551724137931,0.896551724137931
+LaMP_5,3B,vllm,k0,,0,1111175,"Title: Extending Sequence Reconstruction in DNA Storage Channels: A Combinatorial Approach to Multi-Channel Error Correction
+
+This title encapsulates the main focus of the",Extending Sequence Reconstruction in DNA Storage Channels: A Combinatorial Approach to Multi-Channel Error Correction,True,0.1818181818181818,106,32,0.1018,0.1818181818181818,0.1935483870967741,0.1290322580645161
+LaMP_5,3B,vllm,k0,,0,1111292,"Title: ""Public Actions Simplify Verification: Complexity of Strategic and Epistemic Specifications in Synchronous Multi-Agent Systems with Imperfect Information""",Public Actions Simplify Verification: Complexity of Strategic and Epistemic Specifications in Synchronous Multi-Agent Systems with Imperfect Information,True,0.5517241379310345,121,29,0.1018,0.7586206896551725,0.7333333333333334,0.5333333333333333
+LaMP_5,3B,vllm,k0,,0,111863,"Title: ""High-Order Graph Matching via Ant Colony Optimization with Enhanced Initialization and Updating Rules""",High-Order Graph Matching via Ant Colony Optimization with Enhanced Initialization and Updating Rules,True,0.6086956521739131,151,20,0.1018,0.6086956521739131,0.5833333333333334,0.5833333333333334
+LaMP_5,3B,vllm,k0,,0,111419,"Title: ""Edge-Preserving Image Denoising via Low- and High-Frequency Separation with Nonlocal Self-Similarity Learning""",Edge-Preserving Image Denoising via Low- and High-Frequency Separation with Nonlocal Self-Similarity Learning,True,0.2,155,30,0.1018,0.2,0.1904761904761904,0.1904761904761904
+LaMP_5,3B,vllm,k0,,0,1111460,Title: Gini Index-Based Feature Selection for Sentiment Classification in Large Movie Review Datasets Using Support Vector Machines,Gini Index-Based Feature Selection for Sentiment Classification in Large Movie Review Datasets Using Support Vector Machines,True,0.3333333333333333,167,23,0.1018,0.5555555555555555,0.5405405405405405,0.3243243243243243
+LaMP_5,3B,vllm,k0,,0,111884,Title: Enhancing Visual Attention Prediction in Cloud Gaming: Incorporating Game States Improves Accuracy by 17.4%,Enhancing Visual Attention Prediction in Cloud Gaming: Incorporating Game States Improves Accuracy by 17.4%,True,0.25,222,26,0.1018,0.3333333333333333,0.32,0.24
+LaMP_5,3B,vllm,k0,,0,1111392,"Title: ""Semantic Reconstruction of Rational Closure in Propositional Logic and Description Logics""
+
+This title encapsulates the main focus of the paper, which is the semantic",Semantic Reconstruction of Rational Closure in Propositional Logic and Description Logics,True,0.7272727272727273,213,32,0.1018,0.7272727272727273,0.4444444444444444,0.4444444444444444
+LaMP_5,3B,vllm,k0,,0,11130,"Title: ""Analyzing Cognitive Load Through Eye Movements: A User Study on Visual Search Tasks""
+
+This title encapsulates the main focus of the study, which",Analyzing Cognitive Load Through Eye Movements: A User Study on Visual Search Tasks,True,0.2608695652173913,186,32,0.1018,0.4347826086956522,0.2941176470588235,0.1764705882352941
+LaMP_5,3B,vllm,k0,,0,1111455,"Title: ""Real-Time Catadioptric Stereo Tracking Using a Single Ultrafast Mirror-Drive Pan-Tilt Active Vision System""",Real-Time Catadioptric Stereo Tracking Using a Single Ultrafast Mirror-Drive Pan-Tilt Active Vision System,True,0.1666666666666666,298,28,0.1018,0.3333333333333333,0.3199999999999999,0.1599999999999999
+LaMP_5,3B,vllm,k0,,0,111783,"Title: ""Power-Efficient On-Chip Framebuffer Cache Using Compressed Image Data Management""",Power-Efficient On-Chip Framebuffer Cache Using Compressed Image Data Management,True,0.380952380952381,193,21,0.1018,0.5714285714285713,0.5454545454545454,0.3636363636363636
+LaMP_5,3B,vllm,k0,,0,111245,Title: Enhancing Cloud Availability Measurement Accuracy through Bootstrap Averaging: Assessing Compliance with SLAs,Enhancing Cloud Availability Measurement Accuracy through Bootstrap Averaging: Assessing Compliance with SLAs,True,0.1,161,21,0.1018,0.2,0.1904761904761905,0.0952380952380952
+LaMP_5,3B,vllm,k0,,0,111685,"Title: ""Novel Multi-Stage Decision-Making Policy for Energy Harvesting in RFEH-enabled Wireless Sensor Networks""
+
+This title encapsulates the key elements",Novel Multi-Stage Decision-Making Policy for Energy Harvesting in RFEH-enabled Wireless Sensor Networks,True,0.5625,309,32,0.1018,0.5625,0.4615384615384615,0.4615384615384615
+LaMP_5,3B,vllm,k0,,0,111653,"Title: Alternative L-Fuzzy Mathematical Morphology Framework: Adjoint Triples, Representation Theorem, and Transformation Invariance","Alternative L-Fuzzy Mathematical Morphology Framework: Adjoint Triples, Representation Theorem, and Transformation Invariance",True,0.5454545454545455,179,26,0.1018,0.5454545454545455,0.5217391304347826,0.5217391304347826
+LaMP_5,3B,vllm,k0,,0,111546,Title: FPGA-Accelerated In-Memory Group-By Hash Aggregation: Leveraging Hardware Multithreading and CAM Synchronization to Mitigate Memory Wall,FPGA-Accelerated In-Memory Group-By Hash Aggregation: Leveraging Hardware Multithreading and CAM Synchronization to Mitigate Memory Wall,True,0.3846153846153846,264,32,0.1018,0.3846153846153846,0.3703703703703703,0.3703703703703703
+LaMP_5,3B,vllm,k0,,0,1111118,"Title: ""Navigating Digital Security Challenges: Insights from the International Committee of the Red Cross""
+
+This title encapsulates the main focus of the paper, which is",Navigating Digital Security Challenges: Insights from the International Committee of the Red Cross,True,0.1739130434782608,338,32,0.1018,0.2608695652173913,0.1714285714285714,0.1142857142857142
+LaMP_5,3B,vllm,k0,,0,111281,"Title: ""Queueing Network Models for Performance Analysis of IoT Applications with Variable Quality of Service""
+
+This title encapsulates the main focus of the paper, which is",Queueing Network Models for Performance Analysis of IoT Applications with Variable Quality of Service,True,0.6666666666666666,230,32,0.1018,0.6666666666666666,0.4444444444444444,0.4444444444444444
+LaMP_5,3B,vllm,k0,,0,1111123,"Title: **Automated Policy Analysis of XACML Using Answer Set Programming**
+
+This title encapsulates the key aspects of the paper: the use of Answer Set",Automated Policy Analysis of XACML Using Answer Set Programming,True,0.6250000000000001,245,32,0.1018,0.6250000000000001,0.3225806451612903,0.3225806451612903
+LaMP_5,3B,vllm,k0,,0,1111373,Title: QASEC: A Secure and Efficient Scheme for Quality of Service in Mobile Ad hoc Networks,QASEC: A Secure and Efficient Scheme for Quality of Service in Mobile Ad hoc Networks,True,0.6153846153846153,271,21,0.1018,0.6153846153846153,0.5925925925925926,0.5925925925925926
+LaMP_5,3B,vllm,k0,,0,111318,"Title: ""Optimal Classification Trees via Dynamic Programming: A Scalable Approach with Practical Applications""
+
+This title encapsulates the key aspects of the paper: the focus",Optimal Classification Trees via Dynamic Programming: A Scalable Approach with Practical Applications,True,0.4761904761904762,261,32,0.1018,0.4761904761904762,0.303030303030303,0.303030303030303
+LaMP_5,3B,vllm,k0,,0,111508,"Title: ""Finite-State Markovian Model for Long-Term Shadowing Variations in Wireless Channels: Theory and Validation""
+
+This title encapsulates the key aspects",Finite-State Markovian Model for Long-Term Shadowing Variations in Wireless Channels: Theory and Validation,True,0.3846153846153846,279,32,0.1018,0.3846153846153846,0.303030303030303,0.303030303030303
+LaMP_5,3B,vllm,k0,,0,111416,"Title: ""Knapp: Leveraging Xeon Phi's Low-Level Threading for High-Performance Network Packet Processing""",Knapp: Leveraging Xeon Phi's Low-Level Threading for High-Performance Network Packet Processing,True,0.2727272727272727,187,25,0.1018,0.3636363636363636,0.3478260869565218,0.2608695652173913
+LaMP_5,3B,vllm,k0,,0,111495,Title: **Programming Agents to Represent Us: Promoting Fairer Decisions in Social Settings**,Programming Agents to Represent Us: Promoting Fairer Decisions in Social Settings,True,0.1052631578947368,268,20,0.1018,0.3157894736842105,0.3,0.1
+LaMP_5,3B,vllm,k0,,0,11192,"Title: ""Enhancing Visual SLAM with Landmarks-Based Stochastic Mapping Using Extended Kalman Filtering: A Comparative Study on Different Landmark Representations""
+
+This",Enhancing Visual SLAM with Landmarks-Based Stochastic Mapping Using Extended Kalman Filtering: A Comparative Study on Different Landmark Representations,True,0.16,186,32,0.1018,0.2399999999999999,0.2222222222222222,0.1481481481481481
+LaMP_5,3B,vllm,k0,,0,111189,"Title: ""Characterizing Channel Simulations: Achievability, Infeasibility, and the Role of Rényi Capacity""
+
+This title encapsulates the main","Characterizing Channel Simulations: Achievability, Infeasibility, and the Role of Rényi Capacity",True,0.1052631578947368,186,32,0.1018,0.2105263157894737,0.16,0.08
+LaMP_5,3B,vllm,k0,,0,1111426,"Title: ""Enhancing Privacy in Wireless Cellular Networks for Secure E-Healthcare Monitoring: A Privacy-Enhanced Scheme for WBAN and Cellular Communication""
+
+This",Enhancing Privacy in Wireless Cellular Networks for Secure E-Healthcare Monitoring: A Privacy-Enhanced Scheme for WBAN and Cellular Communication,True,0.1428571428571428,188,32,0.1018,0.1428571428571428,0.1333333333333333,0.1333333333333333
+LaMP_5,3B,vllm,k0,,0,111994,"Title: Structure-Based Low-Rank Modeling with Graph Nuclear Norm Regularization for Nonlocal Image Representation
+
+This title encapsulates the key contributions of the paper, highlighting",Structure-Based Low-Rank Modeling with Graph Nuclear Norm Regularization for Nonlocal Image Representation,True,0.7407407407407408,228,32,0.1083,0.7407407407407408,0.5263157894736842,0.5263157894736842
+LaMP_5,3B,vllm,k0,,0,111572,Title: **CFAA: Collaborative Filtering with Attribution Alignment for Review-based Non-overlapped Recommendation**,CFAA: Collaborative Filtering with Attribution Alignment for Review-based Non-overlapped Recommendation,True,0.8799999999999999,311,23,0.1083,0.8799999999999999,0.8461538461538461,0.8461538461538461
+LaMP_5,3B,vllm,k0,,0,111153,Title: Enhancing Information Retrieval Methods for Traceability in Software Product Line Engineering,Enhancing Information Retrieval Methods for Traceability in Software Product Line Engineering,True,0.3333333333333333,84,17,0.1083,0.3333333333333333,0.32,0.32
+LaMP_5,3B,vllm,k0,,0,1111000,"Title: ""End-to-End GAN Framework for Supervised Synthesis of Electron Microscope Images with Dense Annotations""
+
+This title encapsulates the key aspects of",End-to-End GAN Framework for Supervised Synthesis of Electron Microscope Images with Dense Annotations,True,0.1666666666666666,225,32,0.1083,0.25,0.1875,0.125
+LaMP_5,3B,vllm,k0,,0,111708,"Title: Scalability and Efficiency Improvements for HyperPlay-II in Imperfect-Information Games
+
+This title encapsulates the main focus of the paper, which is",Scalability and Efficiency Improvements for HyperPlay-II in Imperfect-Information Games,True,0.4761904761904761,174,32,0.1083,0.5714285714285713,0.5454545454545454,0.303030303030303
+LaMP_5,3B,vllm,k0,,0,111299,"Title: ""Multi-Template Framework for Quantitative MRI Analysis of Perirhinal Cortex Variants in Alzheimer's Disease and Mild Cognitive Impairment""",Multi-Template Framework for Quantitative MRI Analysis of Perirhinal Cortex Variants in Alzheimer's Disease and Mild Cognitive Impairment,True,0.4117647058823529,106,32,0.1083,0.5294117647058824,0.5142857142857143,0.4
+LaMP_5,3B,vllm,k0,,0,111668,"Title: ""Efficient Pole Detection and Classification from Urban Point Clouds Using Localization, Segmentation, and SVM Classification""
+
+This title encapsulates the main focus of","Efficient Pole Detection and Classification from Urban Point Clouds Using Localization, Segmentation, and SVM Classification",True,0.64,208,32,0.1083,0.64,0.4848484848484848,0.4848484848484848
+LaMP_5,3B,vllm,k0,,0,111467,Title: Lightweight Neural Network Approximation for Efficient Nearest Neighbor Cost Estimation in Asymptotically Optimal Path Planning,Lightweight Neural Network Approximation for Efficient Nearest Neighbor Cost Estimation in Asymptotically Optimal Path Planning,True,0.1935483870967742,249,26,0.1083,0.2580645161290323,0.25,0.1875
+LaMP_5,3B,vllm,k0,,0,11120,"Title: **Fashion IQ Dataset and Transformer-Based User Simulator for Enhanced Conversational Image Retrieval in Retail**
+
+This title encapsulates the key elements of the paper:",Fashion IQ Dataset and Transformer-Based User Simulator for Enhanced Conversational Image Retrieval in Retail,True,0.2222222222222222,198,32,0.1083,0.2222222222222222,0.1621621621621621,0.1621621621621621
+LaMP_5,3B,vllm,k0,,0,111432,"Title: ""3-D Block-Based Prediction and Transform Coding for Efficient Compression of Point Cloud Attributes""",3-D Block-Based Prediction and Transform Coding for Efficient Compression of Point Cloud Attributes,True,0.2857142857142857,209,20,0.1083,0.5,0.4827586206896552,0.2758620689655172
+LaMP_5,3B,vllm,k0,,0,111986,"Title: ""Analyzing Data Partitioning for Single-Round Multiway Joins in Big Data Systems""
+
+This title encapsulates the main focus of the paper,",Analyzing Data Partitioning for Single-Round Multiway Joins in Big Data Systems,True,0.5384615384615384,217,32,0.1083,0.5384615384615384,0.3888888888888889,0.3888888888888889
+LaMP_5,3B,vllm,k0,,0,111315,"Title: ""Integrating User Preferences for Optimal Conference Scheduling: A Case Study in AAMAS 2015 and WI-IAT ",Integrating User Preferences for Optimal Conference Scheduling: A Case Study in AAMAS 2015 and WI-IAT,True,0.2307692307692307,261,32,0.1083,0.3076923076923077,0.2962962962962963,0.2222222222222222
+LaMP_5,3B,vllm,k0,,0,1111498,"Title: ""Optimizing Algorithm Selection for Computing All Reducts: A Comparative Study Across Rough Set and Testor Theories""
+
+This title encapsulates the",Optimizing Algorithm Selection for Computing All Reducts: A Comparative Study Across Rough Set and Testor Theories,True,0.2068965517241379,106,32,0.1083,0.2758620689655172,0.2352941176470588,0.1764705882352941
+LaMP_5,3B,vllm,k0,,0,1111182,"Title: ""Enhancing Safety in Critical Environments: A Comparative Study of Form-Factor and Performance in Optical See-Through Head-Mounted Displays""
+
+This",Enhancing Safety in Critical Environments: A Comparative Study of Form-Factor and Performance in Optical See-Through Head-Mounted Displays,True,0.4,116,32,0.1083,0.4,0.3783783783783784,0.3783783783783784
+LaMP_5,3B,vllm,k0,,0,111923,"Title: Adversarial Generative Nets: Training Generators to Create Robust, Inconspicuous, and Scalable Adversarial Examples
+
+This","Adversarial Generative Nets: Training Generators to Create Robust, Inconspicuous, and Scalable Adversarial Examples",True,0.1904761904761905,226,32,0.1083,0.1904761904761905,0.1739130434782609,0.1739130434782609
+LaMP_5,3B,vllm,k0,,0,111625,"Title: ""Exact Algorithms for Euclidean TSP in R<sup>d</sup>: Breaking the n<sup>1-1/d</sup> Barrier",Exact Algorithms for Euclidean TSP in R<sup>d</sup>: Breaking the n<sup>1-1/d</sup> Barrier,True,0.2962962962962963,497,32,0.1083,0.2962962962962963,0.2857142857142857,0.2857142857142857
+LaMP_5,3B,vllm,k0,,0,111998,Title: Vector Quantization-Based Methods for Efficient Data Selection in Hand-Eye Calibration,Vector Quantization-Based Methods for Efficient Data Selection in Hand-Eye Calibration,True,0.4545454545454545,177,17,0.1083,0.7272727272727272,0.6956521739130435,0.4347826086956522
+LaMP_5,3B,vllm,k0,,0,1111283,"Title: Optimal and Heuristic Precoder Design for Multiuser Massive MIMO Channels with Geometric Sparsity
+
+This title encapsulates the key aspects of the",Optimal and Heuristic Precoder Design for Multiuser Massive MIMO Channels with Geometric Sparsity,True,0.2222222222222222,399,32,0.1083,0.2222222222222222,0.1666666666666666,0.1666666666666666
+LaMP_5,3B,vllm,k0,,0,111643,"Title: Automated 3-D Ice Sheet Geometry Reconstruction Using Radar Sounder and Altimeter Data
+
+This title encapsulates the key elements of the abstract, highlighting",Automated 3-D Ice Sheet Geometry Reconstruction Using Radar Sounder and Altimeter Data,True,0.4666666666666667,107,32,0.1083,0.5333333333333333,0.4390243902439025,0.3414634146341463
+LaMP_5,3B,vllm,k0,,0,1111139,"Title: Explaining Bayesian Network Classifiers Using Tractable Decision Functions: Naive and Latent-Tree Approaches Compiled into Ordered Decision Diagrams
+
+This",Explaining Bayesian Network Classifiers Using Tractable Decision Functions: Naive and Latent-Tree Approaches Compiled into Ordered Decision Diagrams,True,0.3076923076923076,178,32,0.1083,0.3076923076923076,0.2857142857142857,0.2857142857142857
+LaMP_5,3B,vllm,k0,,0,1111011,"Title: ""Uncertainty Bellman Equation for Optimal Exploration in Reinforcement Learning: A Variance-Driven Approach""
+
+This title encapsulates the key concepts discussed",Uncertainty Bellman Equation for Optimal Exploration in Reinforcement Learning: A Variance-Driven Approach,True,0.4210526315789473,224,32,0.1083,0.4210526315789473,0.3703703703703703,0.2962962962962963
+LaMP_5,3B,vllm,k0,,0,1111140,"Title: ""Energy Savings through Adaptive Comfort Optimization in Public Buildings: A Multi-Agent System Approach with Agreement Technologies""
+
+This title encapsulates the key elements of the paper",Energy Savings through Adaptive Comfort Optimization in Public Buildings: A Multi-Agent System Approach with Agreement Technologies,True,0.1666666666666666,228,32,0.1083,0.3333333333333333,0.2352941176470588,0.1176470588235294
+LaMP_5,3B,vllm,k0,,0,1111267,Title: A Principled Generative Approach to Constrained Clustering via Semi-Supervised Learning with Pairwise User Relations,A Principled Generative Approach to Constrained Clustering via Semi-Supervised Learning with Pairwise User Relations,True,0.2727272727272727,256,25,0.1083,0.5454545454545455,0.5217391304347825,0.2608695652173912
+LaMP_5,3B,vllm,k0,,0,111890,Title: **Heartbeat Scheduler: A Provable Approach to Efficient Parallel Execution Without Manual Tuning**,Heartbeat Scheduler: A Provable Approach to Efficient Parallel Execution Without Manual Tuning,True,0.2105263157894737,250,21,0.1083,0.2105263157894737,0.2,0.2
+LaMP_5,3B,vllm,k0,,0,1111414,"Title: ""Robotic Learning through Natural Language Interaction: Integrating Semantic and Episodic Memory for Collaborative Furniture Assembly""",Robotic Learning through Natural Language Interaction: Integrating Semantic and Episodic Memory for Collaborative Furniture Assembly,True,0.1,144,26,0.1083,0.1,0.0952380952380952,0.0952380952380952
+LaMP_5,3B,vllm,k0,,0,1111075,"Title: ""MOToR: Multimodal Trip Rebalancing for Smart Cities Using OpenTripPlanner and Dynamic Bike Station Data""",MOToR: Multimodal Trip Rebalancing for Smart Cities Using OpenTripPlanner and Dynamic Bike Station Data,True,0.1052631578947368,279,29,0.1083,0.1052631578947368,0.1,0.1
+LaMP_5,3B,vllm,k0,,0,1111462,Title: Enhancing Air Quality Estimation for Urban and Non-Urban Areas through Transfer Regression and Semi-Supervised Learning,Enhancing Air Quality Estimation for Urban and Non-Urban Areas through Transfer Regression and Semi-Supervised Learning,True,0.4516129032258064,92,26,0.1083,0.5161290322580646,0.5,0.4375
+LaMP_5,3B,vllm,k0,,0,1111421,"Title: Optimizing UAV Trajectories and Stops for Efficient Communication in Bandwidth-Hungry Applications
+
+This title encapsulates the main focus of the paper, which",Optimizing UAV Trajectories and Stops for Efficient Communication in Bandwidth-Hungry Applications,True,0.1,309,32,0.1083,0.2,0.1290322580645161,0.064516129032258
+LaMP_5,3B,vllm,k0,,0,111445,"Title: ""Bi-Directional Embedding of Hypersequent Calculi and 2-Systems: Expanding Expressive Power and Recovering Locality Benefits""",Bi-Directional Embedding of Hypersequent Calculi and 2-Systems: Expanding Expressive Power and Recovering Locality Benefits,True,0.25,109,32,0.1083,0.3333333333333333,0.3199999999999999,0.24
+LaMP_5,3B,vllm,k0,,0,1111403,Title: Market-Based Data Allocation (MBA): Enhancing Query Load Balance in Cloud Database Systems,Market-Based Data Allocation (MBA): Enhancing Query Load Balance in Cloud Database Systems,True,0.4444444444444445,175,20,0.1083,0.5185185185185186,0.5,0.4285714285714285
+LaMP_5,3B,vllm,k0,,0,1111259,Title: **Weight-Shared Multi-Stage Network (WSMS-Net): Enhancing Deep CNNs with Robustness to Scale Transformations**,Weight-Shared Multi-Stage Network (WSMS-Net): Enhancing Deep CNNs with Robustness to Scale Transformations,True,0.5,230,31,0.1083,0.5,0.4827586206896552,0.4827586206896552
+LaMP_5,3B,vllm,k0,,0,11150,"Title: ""Semantic Detection and Analysis of OCCI and REST (Anti)Patterns in Cloud RESTful APIs""
+
+This title encapsulates the main focus of the paper",Semantic Detection and Analysis of OCCI and REST (Anti)Patterns in Cloud RESTful APIs,True,0.4545454545454545,149,32,0.1083,0.5454545454545454,0.375,0.3125
+LaMP_5,3B,vllm,k0,,0,111227,"Title: Evaluating Automated Feature Selection vs. Manual Lists for Predicting Competitor Relationships on Business Webpages
+
+This title encapsulates the main focus of the paper",Evaluating Automated Feature Selection vs. Manual Lists for Predicting Competitor Relationships on Business Webpages,True,0.4545454545454545,217,32,0.1083,0.5454545454545454,0.375,0.3125
+LaMP_5,3B,vllm,k0,,0,111184,"Title: ""Enhancing Security in Edge Computing Architectures: Mitigating Risks Posed by IoT Devices""",Enhancing Security in Edge Computing Architectures: Mitigating Risks Posed by IoT Devices,True,0.0952380952380952,102,24,0.1083,0.0952380952380952,0.0909090909090909,0.0909090909090909
+LaMP_5,3B,vllm,k0,,0,111484,Title: Locality-Aware Load Sharing for Maintaining Low Latency in Edge Cloud for Mobile Applications,Locality-Aware Load Sharing for Maintaining Low Latency in Edge Cloud for Mobile Applications,True,0.5454545454545454,301,21,0.1083,0.6363636363636364,0.608695652173913,0.5217391304347827
+LaMP_5,3B,vllm,k0,,0,1111354,"Title: ""Formal Semantics for Process Networks with Streaming, Reactive Control, and Real-Time Task Parallelism on Multi-Core Systems""
+
+This title encapsulates the","Formal Semantics for Process Networks with Streaming, Reactive Control, and Real-Time Task Parallelism on Multi-Core Systems",True,0.2666666666666666,226,32,0.1083,0.4666666666666666,0.4,0.2285714285714285
+LaMP_5,3B,vllm,k0,,0,111412,Title: Bridging Cognitive Complexity: A Robotic Framework for Real-World Spatial Memory Models,Bridging Cognitive Complexity: A Robotic Framework for Real-World Spatial Memory Models,True,0.3478260869565217,99,19,0.1083,0.4347826086956521,0.4166666666666666,0.3333333333333333
+LaMP_5,3B,vllm,k0,,0,1111072,"Title: ""Optimizing Overlay Topologies for Cooperative Video Streaming in Pervasive Networks: A Cross-Layer Approach""
+
+This title encapsulates the key elements",Optimizing Overlay Topologies for Cooperative Video Streaming in Pervasive Networks: A Cross-Layer Approach,True,0.1904761904761904,246,32,0.1083,0.2857142857142857,0.2142857142857142,0.1428571428571428
+LaMP_5,3B,vllm,k0,,0,111126,"Title: ""Real-Time Monitoring and Predictive Visualization Platform for Wave Energy Conversion: A Digital Twin Approach""
+
+This title encapsulates the key elements of the paper,",Real-Time Monitoring and Predictive Visualization Platform for Wave Energy Conversion: A Digital Twin Approach,True,0.16,126,32,0.1083,0.24,0.2285714285714285,0.1142857142857142
+LaMP_5,3B,vllm,k0,,0,111536,Title: Proximal Gradient Temporal Difference Learning: Accelerated Methods and Finite-Sample Analysis for Stochastic Reinforcement Learning,Proximal Gradient Temporal Difference Learning: Accelerated Methods and Finite-Sample Analysis for Stochastic Reinforcement Learning,True,0.4761904761904761,225,26,0.1083,0.4761904761904761,0.4545454545454545,0.4545454545454545
+LaMP_5,3B,vllm,k0,,0,111355,"Title: Integrating Multi-Omics Data via Transfer-Learning Cox Proportional Hazards Network for Accurate Bladder Cancer Prognosis Prediction
+
+This",Integrating Multi-Omics Data via Transfer-Learning Cox Proportional Hazards Network for Accurate Bladder Cancer Prognosis Prediction,True,0.5714285714285715,491,32,0.1083,0.7428571428571428,0.7027027027027027,0.5405405405405405
+LaMP_5,3B,vllm,k0,,0,1111009,"Title: ""Temporal Dynamics of News Story URIs on Google: Retrievability and Probability Analysis Over Seven Months""
+
+This title encapsulates the main focus of",Temporal Dynamics of News Story URIs on Google: Retrievability and Probability Analysis Over Seven Months,True,0.0,542,32,0.1083,0.0,0.0,0.0
+LaMP_5,3B,vllm,k0,,0,111960,Title: **Real-Time Human-Robot Interaction Interface Using Motion Intention and Direction Prediction for Enhanced Safety in Industry 4.0**,Real-Time Human-Robot Interaction Interface Using Motion Intention and Direction Prediction for Enhanced Safety in Industry 4.0,True,0.2666666666666666,221,28,0.1083,0.3999999999999999,0.3870967741935483,0.2580645161290322
+LaMP_5,3B,vllm,k0,,0,111872,"Title: **Predictive Refresh Policy for Cost Savings and Revenue Optimization in Search Advertising Caches**
+
+This title encapsulates the key points of the paper: the predictive",Predictive Refresh Policy for Cost Savings and Revenue Optimization in Search Advertising Caches,True,0.2608695652173913,292,32,0.1083,0.3478260869565217,0.2285714285714285,0.1714285714285714
+LaMP_5,3B,vllm,k0,,0,1111417,Title: Dual-Factor Generation Model for Conversations: Integrating Responder State to Enhance Response Quality and Control,Dual-Factor Generation Model for Conversations: Integrating Responder State to Enhance Response Quality and Control,True,0.4761904761904761,297,24,0.1083,0.4761904761904761,0.4545454545454545,0.4545454545454545
+LaMP_5,3B,vllm,k0,,0,111134,"Title: ""DEEP ENERGY ESTIMATION NETWORK (DEEN): A Scalable Hierarchical Framework for Score and Density Estimation via Score Matching""
+
+This title encaps",DEEP ENERGY ESTIMATION NETWORK (DEEN): A Scalable Hierarchical Framework for Score and Density Estimation via Score Matching,True,0.1904761904761904,207,32,0.1083,0.1904761904761904,0.16,0.16
+LaMP_5,3B,vllm,k0,,0,111713,"Title: Dual-Attention Guided End-to-End Deep Neural Network for Ghost-Free High Dynamic Range Image Fusion
+
+This title encapsulates the key aspects of the",Dual-Attention Guided End-to-End Deep Neural Network for Ghost-Free High Dynamic Range Image Fusion,True,0.7142857142857143,347,32,0.1083,0.7142857142857143,0.5405405405405405,0.5405405405405405
+LaMP_5,3B,vllm,k0,,0,1111348,"Title: ""First Non-Trivial Approximate Nearest Neighbor Search in $\ell_p$ for $2 < p < \infty$""
+
+This title encaps",First Non-Trivial Approximate Nearest Neighbor Search in $\ell_p$ for $2 < p < \infty$,True,0.6666666666666666,108,32,0.1083,0.7407407407407408,0.6451612903225806,0.5806451612903226
+LaMP_5,3B,vllm,k0,,0,111920,"Title: Comparative Analysis of Reconfigurable Gate (RG) Implementation Styles for Enhanced Switching Devices: Performance, Area, and Power Efficiency
+
+This title encapsulates","Comparative Analysis of Reconfigurable Gate (RG) Implementation Styles for Enhanced Switching Devices: Performance, Area, and Power Efficiency",True,0.2962962962962963,262,32,0.1083,0.3703703703703703,0.3225806451612903,0.2580645161290322
+LaMP_5,3B,vllm,k0,,0,111558,"Title: Energy Retest Umpire (ERU): Automating Feedback for Energy Testing in Mobile Application Evolution
+
+This title encapsulates the main focus of the",Energy Retest Umpire (ERU): Automating Feedback for Energy Testing in Mobile Application Evolution,True,0.1428571428571428,358,32,0.1083,0.2857142857142857,0.2162162162162162,0.1081081081081081
+LaMP_5,3B,vllm,k0,,0,1111036,"Title: ""Secrecy Performance Analysis of Multi-Antenna Small-Cell Networks with Artificial Noise Aided Transmission and Zero-Forcing Beamforming""
+
+This",Secrecy Performance Analysis of Multi-Antenna Small-Cell Networks with Artificial Noise Aided Transmission and Zero-Forcing Beamforming,True,0.3333333333333333,297,32,0.1138,0.5333333333333333,0.5,0.3125
+LaMP_5,3B,vllm,k0,,0,111293,Title: **IT-Enabled Resource-Interdependent Capabilities: Realizing Operational Agility in a Multisided Online Retailing Platform**,IT-Enabled Resource-Interdependent Capabilities: Realizing Operational Agility in a Multisided Online Retailing Platform,True,0.2222222222222222,272,28,0.1138,0.5185185185185186,0.5,0.2142857142857142
+LaMP_5,3B,vllm,k0,,0,111241,Title: Optimal Convergecast Capacity in Sensor Networks: Achieving Ω(1/log* Δ) with Minimum Spanning Tree and Power Control,Optimal Convergecast Capacity in Sensor Networks: Achieving Ω(1/log* Δ) with Minimum Spanning Tree and Power Control,True,0.0,331,32,0.1138,0.0,0.0,0.0
+LaMP_5,3B,vllm,k0,,0,111671,"Title: ""Novel Goal-Driven Distributed Processing for Collaborative Personal Monitoring Infrastructure""",Novel Goal-Driven Distributed Processing for Collaborative Personal Monitoring Infrastructure,True,0.2105263157894737,85,18,0.1138,0.2105263157894737,0.1999999999999999,0.1999999999999999
+LaMP_5,3B,vllm,k0,,0,1111408,"Title: ""Dark Shadows: User-Level Shadow Processes for Simplified Virtualization Prototyping""",Dark Shadows: User-Level Shadow Processes for Simplified Virtualization Prototyping,True,0.4210526315789474,185,19,0.1138,0.4210526315789474,0.3999999999999999,0.3999999999999999
+LaMP_5,3B,vllm,k0,,0,111694,"Title: ""A General Skeleton Library for Efficient Parallelization of Divide-and-Conquer Problems on Hybrid Distributed-Shared Memory Systems""",A General Skeleton Library for Efficient Parallelization of Divide-and-Conquer Problems on Hybrid Distributed-Shared Memory Systems,True,0.3870967741935484,227,26,0.1138,0.4516129032258064,0.4375,0.3749999999999999
+LaMP_5,3B,vllm,k0,,0,111760,Title: Natural Color Visualization of Hyperspectral Images Using Moving Least Squares Interpolation,Natural Color Visualization of Hyperspectral Images Using Moving Least Squares Interpolation,True,0.8421052631578948,257,18,0.1138,0.8421052631578948,0.8,0.8
+LaMP_5,3B,vllm,k0,,0,111212,"Title: ""An In-Depth Analysis of Multiple Object Tracking Benchmarks: A 50-Tracker Study from Late 2014 to Present""",An In-Depth Analysis of Multiple Object Tracking Benchmarks: A 50-Tracker Study from Late 2014 to Present,True,0.3636363636363636,179,32,0.1138,0.4242424242424242,0.4117647058823529,0.3529411764705882
+LaMP_5,3B,vllm,k0,,0,111806,Title: Decentralized Monitoring of Linear Temporal Logic Formulas Using Tableau Construction,Decentralized Monitoring of Linear Temporal Logic Formulas Using Tableau Construction,True,0.4444444444444445,237,18,0.1138,0.4444444444444445,0.4210526315789474,0.4210526315789474
+LaMP_5,3B,vllm,k0,,0,111930,Title: Fuzzy Set Theory-Based Speckle De-Noising Technique for Ultrasound Images: A Novel Approach to Enhance Image Quality and Segmentation Accuracy,Fuzzy Set Theory-Based Speckle De-Noising Technique for Ultrasound Images: A Novel Approach to Enhance Image Quality and Segmentation Accuracy,True,0.2777777777777778,436,32,0.1138,0.3888888888888889,0.3783783783783784,0.2702702702702702
+LaMP_5,3B,vllm,k0,,0,111681,"Title: ""Hybrid Peer-to-Peer Live Video System for Massively Multiplayer Online Games: Multi-Level Multi-Overlay Architecture with Rateless Codes and Dynamic",Hybrid Peer-to-Peer Live Video System for Massively Multiplayer Online Games: Multi-Level Multi-Overlay Architecture with Rateless Codes and Dynamic,True,0.5555555555555556,160,32,0.1138,0.7222222222222223,0.7027027027027025,0.5405405405405405
+LaMP_5,3B,vllm,k0,,0,111647,"Title: Optimal Sample Weights for Hemispherical Quadrature: Advancing Shading Integral Integration Efficiency
+
+This title encapsulates the main focus of the paper",Optimal Sample Weights for Hemispherical Quadrature: Advancing Shading Integral Integration Efficiency,True,0.6666666666666665,306,32,0.1138,0.6666666666666665,0.4285714285714285,0.4285714285714285
+LaMP_5,3B,vllm,k0,,0,111439,"Title: **Back Propagation Rules for Enhancing SysML/KAOS-B System Specifications: A Structural Preservation Approach**
+
+This title encapsulates the key points of",Back Propagation Rules for Enhancing SysML/KAOS-B System Specifications: A Structural Preservation Approach,True,0.25,329,32,0.1138,0.4166666666666666,0.3125,0.1874999999999999
+LaMP_5,3B,vllm,k0,,0,1111301,"Title: ""Efficient Read Compression for Next-Generation Sequencing Data with Order-Preserving Properties""
+
+This title encapsulates the key aspects of the paper:",Efficient Read Compression for Next-Generation Sequencing Data with Order-Preserving Properties,True,0.1666666666666666,239,32,0.1138,0.1666666666666666,0.1764705882352941,0.1176470588235294
+LaMP_5,3B,vllm,k0,,0,111962,"Title: ""Enhancing Portfolio Selection with Fuzzy Set Theory: Addressing Nonstatistical Uncertainties and Risk Assessments in Security Returns""
+
+This title encaps",Enhancing Portfolio Selection with Fuzzy Set Theory: Addressing Nonstatistical Uncertainties and Risk Assessments in Security Returns,True,0.3571428571428571,98,32,0.1138,0.3571428571428571,0.3125,0.3125
+LaMP_5,3B,vllm,k0,,0,111381,"Title: Novel Methods for Summarizing and Analyzing Radical Online Communities: A Case Study on Syrian Revolution and Crimean Conflict
+
+This title encapsulates the main",Novel Methods for Summarizing and Analyzing Radical Online Communities: A Case Study on Syrian Revolution and Crimean Conflict,True,0.125,192,32,0.1138,0.1875,0.1578947368421052,0.1052631578947368
+LaMP_5,3B,vllm,k0,,0,111779,"Title: ""Enhancing Spine X-Ray Classification Accuracy through Customized CNN Models and Fine-Tuning DenseNet with ROI Extraction""",Enhancing Spine X-Ray Classification Accuracy through Customized CNN Models and Fine-Tuning DenseNet with ROI Extraction,True,0.2222222222222222,209,27,0.1138,0.2222222222222222,0.2142857142857142,0.2142857142857142
+LaMP_5,3B,vllm,k0,,0,111630,"Title: ""Vacuum: A Novel Approach for Secure and Efficient Data Deletion in Android-Based Embedded Devices""",Vacuum: A Novel Approach for Secure and Efficient Data Deletion in Android-Based Embedded Devices,True,0.2857142857142857,216,23,0.1138,0.5,0.4827586206896552,0.2758620689655172
+LaMP_5,3B,vllm,k0,,0,111903,"Title: ""Ten Years Later: Assessing the Impact of Artifact Evaluation on Experimental Computer Science Practices""
+
+This title encapsulates the main focus of the paper, which",Ten Years Later: Assessing the Impact of Artifact Evaluation on Experimental Computer Science Practices,True,0.1904761904761904,222,32,0.1138,0.1904761904761904,0.125,0.125
+LaMP_5,3B,vllm,k0,,0,111503,"Title: **Principles and Dilemmas in Mining Collocated Collaboration Data: A Data Science Approach**
+
+This title encapsulates the main focus of the paper",Principles and Dilemmas in Mining Collocated Collaboration Data: A Data Science Approach,True,0.4347826086956521,260,32,0.1138,0.6086956521739131,0.4242424242424242,0.303030303030303
+LaMP_5,3B,vllm,k0,,0,111614,"Title: ""Exploring the Internet of Tangibles: A Studio to Investigate and Design Richer IoT Interactions""
+
+This title encapsulates the main focus of",Exploring the Internet of Tangibles: A Studio to Investigate and Design Richer IoT Interactions,True,0.2727272727272727,192,32,0.1138,0.4545454545454545,0.3333333333333333,0.2666666666666666
+LaMP_5,3B,vllm,k0,,0,1111094,"Title: ""In-Game Social Capital and Well-Being: Insights from a Survey of Online Players""",In-Game Social Capital and Well-Being: Insights from a Survey of Online Players,True,0.4827586206896552,228,22,0.1138,0.5517241379310344,0.5333333333333333,0.4666666666666667
+LaMP_5,3B,vllm,k0,,0,111102,"Title: ""Triplex-ST: A Distantly Supervised System for Extracting Spatio-Temporal Information from Textual Resources Using YAGO Triples""",Triplex-ST: A Distantly Supervised System for Extracting Spatio-Temporal Information from Textual Resources Using YAGO Triples,True,0.6428571428571428,119,32,0.1138,0.6428571428571428,0.6206896551724137,0.6206896551724137
+LaMP_5,3B,vllm,k0,,0,111379,"Title: ""Advancing Neuromorphic Engineering: Large-Scale Emulators and Their Applications""
+
+This title encapsulates the main focus of the paper, which discusses",Advancing Neuromorphic Engineering: Large-Scale Emulators and Their Applications,True,0.1904761904761905,414,32,0.1138,0.2857142857142857,0.2424242424242424,0.1818181818181818
+LaMP_5,3B,vllm,k0,,0,111633,"Title: ""Novel Goal-Driven Distributed Processing for Collaborative Personal Monitoring Infrastructure""",Novel Goal-Driven Distributed Processing for Collaborative Personal Monitoring Infrastructure,True,0.2105263157894737,85,18,0.1138,0.2105263157894737,0.1999999999999999,0.1999999999999999
+LaMP_5,3B,vllm,k0,,0,111274,Title: **Compressive Sensing-Based MST-MA-GSP Algorithm for Efficient and Accurate Data Gathering in Wireless Sensor Networks**,Compressive Sensing-Based MST-MA-GSP Algorithm for Efficient and Accurate Data Gathering in Wireless Sensor Networks,True,0.4285714285714285,221,27,0.1138,0.5714285714285714,0.5517241379310345,0.4137931034482758
+LaMP_5,3B,vllm,k0,,0,111327,"Title: ""Model Predictive Control with Belief State Optimization for Partially Observed Discrete Variables""",Model Predictive Control with Belief State Optimization for Partially Observed Discrete Variables,True,0.2608695652173913,200,22,0.1138,0.2608695652173913,0.2499999999999999,0.2499999999999999
+LaMP_5,3B,vllm,k0,,0,1111269,"Title: **Adaptive Bumble Bees Mating Optimization Algorithm: Solving Multicast Routing, Hierarchical Flowshop Scheduling, and Probabilistic Travel","Adaptive Bumble Bees Mating Optimization Algorithm: Solving Multicast Routing, Hierarchical Flowshop Scheduling, and Probabilistic Travel",True,0.5454545454545455,404,32,0.1138,0.5454545454545455,0.5217391304347825,0.5217391304347825
+LaMP_5,3B,vllm,k0,,0,111294,"Title: ""Novel Feature Selection for Enhancing Facial Expression Recognition in Human-Computer Interaction Systems""
+
+This title encapsulates the main focus of the paper, which",Novel Feature Selection for Enhancing Facial Expression Recognition in Human-Computer Interaction Systems,True,0.2608695652173913,99,32,0.1138,0.3478260869565217,0.2352941176470588,0.1764705882352941
+LaMP_5,3B,vllm,k0,,0,111373,"Title: ""Development of a Low-Power Voltage Reference Circuit Using PTAT Current for Industrial Temperature Range Applications""
+
+This title encapsulates the key aspects of the paper",Development of a Low-Power Voltage Reference Circuit Using PTAT Current for Industrial Temperature Range Applications,True,0.2580645161290323,318,32,0.1138,0.2580645161290323,0.1951219512195122,0.1951219512195122
+LaMP_5,3B,vllm,k0,,0,1111054,Title: Spectral Invariant Operations for Generating Ternary Bent Functions Through Permutations,Spectral Invariant Operations for Generating Ternary Bent Functions Through Permutations,True,0.3157894736842105,101,18,0.1138,0.3157894736842105,0.3,0.3
+LaMP_5,3B,vllm,k0,,0,111396,"Title: ""Optimized Random Forest Classifier Using 11 Key Trojan-Net Features for Enhanced Hardware-Trojan Detection""
+
+This title encapsulates the key points",Optimized Random Forest Classifier Using 11 Key Trojan-Net Features for Enhanced Hardware-Trojan Detection,True,0.303030303030303,333,32,0.1138,0.5454545454545454,0.45,0.25
+LaMP_5,3B,vllm,k0,,0,1111310,"Title: Optimal Power Allocation and Precoding for Secondary Link Capacity in Interference-Constrained MIMO Systems
+
+This title encapsulates the main focus of the paper",Optimal Power Allocation and Precoding for Secondary Link Capacity in Interference-Constrained MIMO Systems,True,0.0714285714285714,315,32,0.1138,0.0714285714285714,0.1578947368421052,0.1052631578947368
+LaMP_5,3B,vllm,k0,,0,1111038,"Title: Accelerating Revenue Optimization in Cloud Pricing: From Markov Decision Processes to Value-Projected Q-Learning
+
+This title encapsulates the key elements of the",Accelerating Revenue Optimization in Cloud Pricing: From Markov Decision Processes to Value-Projected Q-Learning,True,0.074074074074074,542,32,0.1138,0.2222222222222222,0.1666666666666666,0.0555555555555555
+LaMP_5,3B,vllm,k0,,0,111808,"Title: Improved Bounds and Algorithms for Maximal $\alpha$-Gapped Repeats and Subrepetitions
+
+This title encapsulates the main contributions of the",Improved Bounds and Algorithms for Maximal $\alpha$-Gapped Repeats and Subrepetitions,True,0.2105263157894737,347,32,0.1138,0.2105263157894737,0.2142857142857142,0.1428571428571428
+LaMP_5,3B,vllm,k0,,0,1111102,Title: Automated Shading Generation for 2D Cartoon and Manga Art Using Image Analysis,Automated Shading Generation for 2D Cartoon and Manga Art Using Image Analysis,True,0.1,105,18,0.1138,0.1,0.0952380952380952,0.0952380952380952
+LaMP_5,3B,vllm,k0,,0,111389,Title: Joint Encoding of Multiple Depth Maps with Optimal Rate-Distortion Optimization for Multi-View Sequences,Joint Encoding of Multiple Depth Maps with Optimal Rate-Distortion Optimization for Multi-View Sequences,True,0.3333333333333333,163,23,0.1138,0.4166666666666667,0.3999999999999999,0.32
+LaMP_5,3B,vllm,k0,,0,111533,"Title: Enhancing Reversible Data Hiding in Encrypted Images through Multi-Plane MSB Substitution
+
+This title encapsulates the key aspects of the paper",Enhancing Reversible Data Hiding in Encrypted Images through Multi-Plane MSB Substitution,True,0.5454545454545454,328,32,0.1138,0.5454545454545454,0.3749999999999999,0.3749999999999999
+LaMP_5,3B,vllm,k0,,0,111223,Title: Cloud-Based Online Video Transcoding System (COVT): Economical and QoS-Aware Video Transcoding in a Heterogeneous Cloud Environment,Cloud-Based Online Video Transcoding System (COVT): Economical and QoS-Aware Video Transcoding in a Heterogeneous Cloud Environment,True,0.3703703703703704,369,31,0.1138,0.3703703703703704,0.3571428571428571,0.3571428571428571
+LaMP_5,3B,vllm,k0,,0,1111070,"Title: ""1/4-Competitive Algorithm for Time-Dependent Agent Matching in Dynamic Marketplaces""
+
+This title encapsulates the main focus of the paper",1/4-Competitive Algorithm for Time-Dependent Agent Matching in Dynamic Marketplaces,True,0.2222222222222222,281,32,0.1138,0.3333333333333333,0.2142857142857142,0.1428571428571428
+LaMP_5,3B,vllm,k0,,0,111755,"Title: XDAI: Prompt-Aware, Tuning-Free PLM for Knowledge-Grounded Dialogue Systems","XDAI: Prompt-Aware, Tuning-Free PLM for Knowledge-Grounded Dialogue Systems",True,0.5185185185185185,303,22,0.1138,0.5185185185185185,0.5,0.5
+LaMP_5,3B,vllm,k0,,0,111280,"Title: ""Generalized Sphere-Packing Bounds for Subblock-Constrained Codes via Automorphisms""
+
+This title encapsulates the main focus of the paper, which",Generalized Sphere-Packing Bounds for Subblock-Constrained Codes via Automorphisms,True,0.7777777777777777,209,32,0.1138,0.7777777777777777,0.4827586206896551,0.4827586206896551
+LaMP_5,3B,vllm,k0,,0,1111447,"Title: ""Navigating the Fog: Challenges and Architectures for the Internet of Everything through Fog Orchestrator Development""
+
+This title encapsulates the main focus of",Navigating the Fog: Challenges and Architectures for the Internet of Everything through Fog Orchestrator Development,True,0.4137931034482759,270,32,0.1138,0.6206896551724138,0.5405405405405405,0.3783783783783784
+LaMP_5,3B,vllm,k0,,0,111906,"Title: ""Enhancing Load Balancing in Virtualized Networks: A Study of Hash-based Traffic Steering on Softswitches (HATS) with Flowcell-based",Enhancing Load Balancing in Virtualized Networks: A Study of Hash-based Traffic Steering on Softswitches (HATS) with Flowcell-based,True,0.4516129032258065,273,32,0.1138,0.4516129032258065,0.4375,0.4375
+LaMP_5,3B,vllm,k0,,0,111644,"Title: ""Deep Learning Reveals Hierarchical Leaf Features and Enhances Plant Recognition""",Deep Learning Reveals Hierarchical Leaf Features and Enhances Plant Recognition,True,0.4761904761904761,96,18,0.1138,0.5714285714285713,0.5454545454545454,0.4545454545454545
+LaMP_5,3B,vllm,k0,,0,1111347,Title: Navigating the Curriculum in an Evolving Computing Discipline: Meeting the Needs of an Extended Family of Disciplines,Navigating the Curriculum in an Evolving Computing Discipline: Meeting the Needs of an Extended Family of Disciplines,True,0.1739130434782609,66,26,0.1138,0.2608695652173913,0.25,0.1666666666666666
+LaMP_5,3B,vllm,k0,,0,1111208,"Title: Autonomous Client Participation in Federated Learning: Incentivizing and Managing Volatility Through Minority Games
+
+This title encapsulates the key aspects of the paper",Autonomous Client Participation in Federated Learning: Incentivizing and Managing Volatility Through Minority Games,True,0.5714285714285714,444,32,0.1138,0.5714285714285714,0.3870967741935483,0.3870967741935483
+LaMP_5,3B,vllm,k0,,0,111200,"Title: ""Production-Level Telemetry Traces from Microsoft Azure SQL Database: A Resource Consumption Dataset for Cloud Database Research""",Production-Level Telemetry Traces from Microsoft Azure SQL Database: A Resource Consumption Dataset for Cloud Database Research,True,0.3636363636363636,139,25,0.1138,0.4545454545454545,0.4347826086956522,0.3478260869565218
+LaMP_5,3B,vllm,k0,,0,1111268,"Title: ""Low-Latency Point Cloud Tracking Using High-Frame Rate ToF Cameras with Ground Truth from Kinect Cameras""",Low-Latency Point Cloud Tracking Using High-Frame Rate ToF Cameras with Ground Truth from Kinect Cameras,True,0.2439024390243902,138,26,0.1138,0.2926829268292683,0.2857142857142857,0.2380952380952381
+LaMP_5,3B,vllm,k0,,0,1111184,Title: Enhancing Topic Diversity Measurement in Text Documents Using Hierarchical Re-estimation of Topic Models,Enhancing Topic Diversity Measurement in Text Documents Using Hierarchical Re-estimation of Topic Models,True,0.5,229,21,0.1138,0.5833333333333334,0.56,0.48
+LaMP_5,3B,vllm,k0,,0,1111272,Title: Data-Driven Job Duration Prediction for Optimizing High Performance Computing Dispatching Strategies,Data-Driven Job Duration Prediction for Optimizing High Performance Computing Dispatching Strategies,True,0.4210526315789474,169,18,0.1084,0.4210526315789474,0.4,0.4
+LaMP_5,3B,vllm,k0,,0,111818,"Title: Self-Translation Network Embedding: A Novel Approach to Enhance Network Representations
+
+This title encapsulates the key innovation of the proposed method, """,Self-Translation Network Embedding: A Novel Approach to Enhance Network Representations,True,0.4444444444444444,386,32,0.1084,0.5555555555555556,0.3448275862068965,0.2758620689655172
+LaMP_5,3B,vllm,k0,,0,111108,"Title: ""A Novel Robust and Reversible Watermarking Algorithm Using Centroid and Centre Circles""
+
+This title encapsulates the key aspects of the proposed",A Novel Robust and Reversible Watermarking Algorithm Using Centroid and Centre Circles,True,0.380952380952381,197,32,0.1084,0.380952380952381,0.2580645161290322,0.2580645161290322
+LaMP_5,3B,vllm,k0,,0,1111314,"Title: ""Voice Biometrics for Identical Twin Verification: A Comparative Study with Facial Appearance""
+
+This title encapsulates the main focus of the paper, which is",Voice Biometrics for Identical Twin Verification: A Comparative Study with Facial Appearance,True,0.1176470588235294,237,32,0.1084,0.1176470588235294,0.0689655172413793,0.0689655172413793
+LaMP_5,3B,vllm,k0,,0,111913,Title: **Multitask Multimodal Modeling for Predicting Emojis in Social Media Texts**,Multitask Multimodal Modeling for Predicting Emojis in Social Media Texts,True,0.4444444444444445,272,22,0.1084,0.4444444444444445,0.4210526315789474,0.4210526315789474
+LaMP_5,3B,vllm,k0,,0,111954,Title: Learning Molecular Features with Convolutional Neural Networks for Enhanced Virtual Screening Efficiency,Learning Molecular Features with Convolutional Neural Networks for Enhanced Virtual Screening Efficiency,True,0.1176470588235294,152,17,0.1084,0.1176470588235294,0.1111111111111111,0.1111111111111111
+LaMP_5,3B,vllm,k0,,0,1111166,"Title: ""Deep Learning-Based Blind Image Quality Assessment Using Full-Resolution Pyramidal CNN with Large Labeled Dataset""",Deep Learning-Based Blind Image Quality Assessment Using Full-Resolution Pyramidal CNN with Large Labeled Dataset,True,0.3703703703703703,241,25,0.1084,0.3703703703703703,0.3571428571428571,0.3571428571428571
+LaMP_5,3B,vllm,k0,,0,111978,Title: Extending Monotone Path Arguments for Long Markov Chains: An Extremal Result Generalizing Courtade and Jiao's Work,Extending Monotone Path Arguments for Long Markov Chains: An Extremal Result Generalizing Courtade and Jiao's Work,True,0.4137931034482758,61,30,0.1084,0.6206896551724139,0.6,0.4
+LaMP_5,3B,vllm,k0,,0,1111127,Title: Event-Based Output Feedback Control for Heterogeneous Multiagent Nonlinear Systems: Practical Output Regulation via Stabilization of Augmented Systems,Event-Based Output Feedback Control for Heterogeneous Multiagent Nonlinear Systems: Practical Output Regulation via Stabilization of Augmented Systems,True,0.4666666666666666,152,29,0.1084,0.6666666666666667,0.6451612903225806,0.4516129032258065
+LaMP_5,3B,vllm,k0,,0,111224,"Title: Least Angle Regression-Based Constrained Sparse Unmixing (LARCSU): Enhancing Precision in Hyperspectral Remote Sensing Imagery Analysis
+
+",Least Angle Regression-Based Constrained Sparse Unmixing (LARCSU): Enhancing Precision in Hyperspectral Remote Sensing Imagery Analysis,True,0.7857142857142857,427,32,0.1084,0.7857142857142857,0.7586206896551724,0.7586206896551724
+LaMP_5,3B,vllm,k0,,0,11118,"Title: Efficient SMT Solvers for Monotonic Theories: A New Approach to Hard Combinatorial Problems
+
+This title encapsulates the key points of",Efficient SMT Solvers for Monotonic Theories: A New Approach to Hard Combinatorial Problems,True,0.2352941176470588,241,32,0.1084,0.2352941176470588,0.16,0.16
+LaMP_5,3B,vllm,k0,,0,1111010,Title: Throughput Maximization and Online Algorithms for Provisioning Network Services in Cloud-Networked NFV Environments,Throughput Maximization and Online Algorithms for Provisioning Network Services in Cloud-Networked NFV Environments,True,0.3333333333333333,364,24,0.1084,0.4166666666666666,0.4,0.32
+LaMP_5,3B,vllm,k0,,0,1111448,"Title: Hierarchical Availability Evaluation of Redundant Private Clouds Using RBDs and Markov Chains: A Sensitivity Analysis Approach
+
+This title encapsulates",Hierarchical Availability Evaluation of Redundant Private Clouds Using RBDs and Markov Chains: A Sensitivity Analysis Approach,True,0.4800000000000001,223,32,0.1084,0.56,0.4827586206896551,0.4137931034482758
+LaMP_5,3B,vllm,k0,,0,111159,"Title: ""Hierarchical Confidence Sets for Fine-Grained Plant Species Categorization from Leaf Images""",Hierarchical Confidence Sets for Fine-Grained Plant Species Categorization from Leaf Images,True,0.6363636363636365,284,22,0.1084,0.7272727272727272,0.6956521739130435,0.608695652173913
+LaMP_5,3B,vllm,k0,,0,111601,Title: Learning-Based Branch-and-Bound Algorithm for Efficiently Solving Non-Convex Complex Modulus Constrained Problems in Wireless Communications,Learning-Based Branch-and-Bound Algorithm for Efficiently Solving Non-Convex Complex Modulus Constrained Problems in Wireless Communications,True,0.8571428571428571,292,28,0.1084,0.8571428571428571,0.8333333333333333,0.8333333333333333
+LaMP_5,3B,vllm,k0,,0,111226,"Title: High-Throughput, High-Accuracy FPGA Emulation for Digitally-Driven Mixed-Signal Systems","High-Throughput, High-Accuracy FPGA Emulation for Digitally-Driven Mixed-Signal Systems",True,0.4545454545454545,210,24,0.1084,0.4545454545454545,0.4347826086956522,0.4347826086956522
+LaMP_5,3B,vllm,k0,,0,111429,Title: Imitation Learning for Taiwanese Sign Language Using a Humanoid Robot: A Skeleton Motion-Based Approach,Imitation Learning for Taiwanese Sign Language Using a Humanoid Robot: A Skeleton Motion-Based Approach,True,0.4444444444444445,272,22,0.1084,0.5185185185185186,0.5,0.4285714285714285
+LaMP_5,3B,vllm,k0,,0,111931,"Title: ""Effectiveness of Web-Based Interactive Learning Material in Enhancing Reading and Homework Completion Rates in Introductory Programming Courses""
+
+This title encapsulates the main focus",Effectiveness of Web-Based Interactive Learning Material in Enhancing Reading and Homework Completion Rates in Introductory Programming Courses,True,0.375,367,32,0.1084,0.375,0.3076923076923076,0.3076923076923076
+LaMP_5,3B,vllm,k0,,0,111183,Title: **Unsupervised Learning of 3D Object Geometry via Probabilistic Viewpoint and Depth Estimation Networks**,Unsupervised Learning of 3D Object Geometry via Probabilistic Viewpoint and Depth Estimation Networks,True,0.1818181818181818,260,26,0.1084,0.2727272727272727,0.2608695652173913,0.1739130434782608
+LaMP_5,3B,vllm,k0,,0,1111129,"Title: Edge Partitioning of Optimal k-Plane Graphs: Complexity and Structure Analysis
+
+This title encapsulates the main focus of the paper, which is",Edge Partitioning of Optimal k-Plane Graphs: Complexity and Structure Analysis,True,0.4761904761904761,383,32,0.1084,0.5714285714285713,0.3636363636363636,0.303030303030303
+LaMP_5,3B,vllm,k0,,0,111887,"Title: ""Optimizing Recursive Multiplier Synthesis: The Impact of Component Form Factors on Performance and Cost""",Optimizing Recursive Multiplier Synthesis: The Impact of Component Form Factors on Performance and Cost,True,0.1538461538461538,158,24,0.1084,0.2307692307692307,0.2222222222222222,0.1481481481481481
+LaMP_5,3B,vllm,k0,,0,111995,"Title: ""SPHINX: A Secure Password Management System Resistant to Device Compromise""
+
+This title encapsulates the key points of the paper: the",SPHINX: A Secure Password Management System Resistant to Device Compromise,True,0.3,542,32,0.1084,0.3,0.1935483870967741,0.1935483870967741
+LaMP_5,3B,vllm,k0,,0,111309,"Title: Understanding Clone Information Needs: Mapping User Goals to Clone Detection Tool Suitability
+
+This title encapsulates the main focus of the paper, which is to analyze",Understanding Clone Information Needs: Mapping User Goals to Clone Detection Tool Suitability,True,0.3076923076923076,153,32,0.1084,0.3846153846153846,0.25,0.2
+LaMP_5,3B,vllm,k0,,0,1111210,"Title: ""Adaptive Projection Augmented Reality System for Real-Time Object Recognition and Spatial Interaction""",Adaptive Projection Augmented Reality System for Real-Time Object Recognition and Spatial Interaction,True,0.4999999999999999,183,20,0.1084,0.4999999999999999,0.4799999999999999,0.4799999999999999
+LaMP_5,3B,vllm,k0,,0,111747,"Title: **Perfect Privacy in RFID Ownership Transfers via Noisy Tags and Secure Channels**
+
+This title encapsulates the key points of the paper: the focus on",Perfect Privacy in RFID Ownership Transfers via Noisy Tags and Secure Channels,True,0.3,177,32,0.1084,0.3,0.1818181818181818,0.1818181818181818
+LaMP_5,3B,vllm,k0,,0,11114,"Title: ""Efficient Image Feature Extraction and Classification Using Hadamard Transform and Ternary Decision Trees""",Efficient Image Feature Extraction and Classification Using Hadamard Transform and Ternary Decision Trees,True,0.2499999999999999,68,23,0.1084,0.2499999999999999,0.2399999999999999,0.2399999999999999
+LaMP_5,3B,vllm,k0,,0,111171,"Title: Enhancing Visual Content Indexing through Web-Integrated Semantic Concepts and Bimodal Indexing
+
+This title encapsulates the key elements of the paper:",Enhancing Visual Content Indexing through Web-Integrated Semantic Concepts and Bimodal Indexing,True,0.0769230769230769,227,32,0.1084,0.1538461538461538,0.1666666666666666,0.0555555555555555
+LaMP_5,3B,vllm,k0,,0,111554,"Title: Integrating Multi-Perspective Process Mining Techniques for Hierarchical BPMN Model Discovery
+
+This title encapsulates the key aspects of the paper: the integration of",Integrating Multi-Perspective Process Mining Techniques for Hierarchical BPMN Model Discovery,True,0.0999999999999999,322,32,0.1084,0.1999999999999999,0.1212121212121212,0.0606060606060606
+LaMP_5,3B,vllm,k0,,0,111690,"Title: ""The Edge of Chaos in Weight Initialization and Activation Functions: Enhancing Information Propagation in Deep Neural Networks""
+
+This title encapsulates the key themes of",The Edge of Chaos in Weight Initialization and Activation Functions: Enhancing Information Propagation in Deep Neural Networks,True,0.5517241379310345,332,32,0.1084,0.5517241379310345,0.4324324324324324,0.4324324324324324
+LaMP_5,3B,vllm,k0,,0,11190,"Title: ""CoSSMic: A Multi-Agent System for Optimal Energy Management in Shared Photovoltaic Panels""",CoSSMic: A Multi-Agent System for Optimal Energy Management in Shared Photovoltaic Panels,True,0.0769230769230769,116,24,0.1084,0.0769230769230769,0.074074074074074,0.074074074074074
+LaMP_5,3B,vllm,k0,,0,111185,Title: Adaptive RRH Control for Maximizing Capacity in FDD Cloud RANs Considering RS Transmission Overhead,Adaptive RRH Control for Maximizing Capacity in FDD Cloud RANs Considering RS Transmission Overhead,True,0.3333333333333333,177,23,0.1084,0.3333333333333333,0.32,0.32
+LaMP_5,3B,vllm,k0,,0,1111155,"Title: Exploring Collaborative Skills and Group Roles in CSCL Systems: Discovering Association Rules for Role Recognition and Balanced Group Formation
+
+This title encapsulates the",Exploring Collaborative Skills and Group Roles in CSCL Systems: Discovering Association Rules for Role Recognition and Balanced Group Formation,True,0.3749999999999999,205,32,0.1084,0.3749999999999999,0.3243243243243243,0.3243243243243243
+LaMP_5,3B,vllm,k0,,0,1111489,"Title: ""Gradient Ascent-Based Dynamic Representation for Efficient Feature Weight Estimation and Neighbor Sparse Reconstruction""",Gradient Ascent-Based Dynamic Representation for Efficient Feature Weight Estimation and Neighbor Sparse Reconstruction,True,0.56,94,21,0.1084,0.8,0.7692307692307692,0.5384615384615385
+LaMP_5,3B,vllm,k0,,0,111387,Title: **Navigating the Landscape of Empowerment in Human-Computer Interaction: A Framework for Understanding and Designing Technology**,Navigating the Landscape of Empowerment in Human-Computer Interaction: A Framework for Understanding and Designing Technology,True,0.3478260869565217,197,27,0.1084,0.4347826086956521,0.4166666666666667,0.3333333333333333
+LaMP_5,3B,vllm,k0,,0,11146,"Title: ""Efficient Person Detection via Probabilistic Mixture Modeling at Runtime""",Efficient Person Detection via Probabilistic Mixture Modeling at Runtime,True,0.375,91,18,0.1084,0.375,0.3529411764705882,0.3529411764705882
+LaMP_5,3B,vllm,k0,,0,111742,"Title: ""Advancing Evaluation of Personalization in Information Retrieval: From WEPIR 2018 to Novel Methodologies""
+
+This title encapsulates",Advancing Evaluation of Personalization in Information Retrieval: From WEPIR 2018 to Novel Methodologies,True,0.4999999999999999,183,32,0.1084,0.4999999999999999,0.4285714285714285,0.4285714285714285
+LaMP_5,3B,vllm,k0,,0,111427,"Title: Optimal Adaptive Strategy for Identifying the Most Biased Coin in a Bayesian Multi-Armed Bandit Setting
+
+This title encapsulates the main focus",Optimal Adaptive Strategy for Identifying the Most Biased Coin in a Bayesian Multi-Armed Bandit Setting,True,0.25,221,32,0.1084,0.3333333333333333,0.2580645161290322,0.1935483870967741
+LaMP_5,3B,vllm,k0,,0,111678,Title: Enhancing Strategic Business Outsourcing through a New Framework and Weight Learning Algorithm,Enhancing Strategic Business Outsourcing through a New Framework and Weight Learning Algorithm,True,0.1904761904761905,83,17,0.1084,0.1904761904761905,0.1818181818181818,0.1818181818181818
+LaMP_5,3B,vllm,k0,,0,111258,"Title: ""Estimating Relative Acoustic Transfer Functions Using Known Speech Phrases in Far-Field Microphone Arrays: A Template Matching and Time-Frequency Masking",Estimating Relative Acoustic Transfer Functions Using Known Speech Phrases in Far-Field Microphone Arrays: A Template Matching and Time-Frequency Masking,True,0.2142857142857142,181,32,0.1084,0.2142857142857142,0.2068965517241379,0.2068965517241379
+LaMP_5,3B,vllm,k0,,0,111861,"Title: ""Geographic Analysis of Mobile Edge Infrastructure: Characterizing Deployments and Opportunities for Expansion""
+
+This title encapsulates the key aspects of the paper, including",Geographic Analysis of Mobile Edge Infrastructure: Characterizing Deployments and Opportunities for Expansion,True,0.2857142857142857,192,32,0.1084,0.2857142857142857,0.25,0.1875
+LaMP_5,3B,vllm,k0,,0,111965,"Title: ""Exploring Gender Representation in IEEE Visualization (VIS) Conference Authors, Committee Members, and Award Winners Over 30 Years: A Descriptive Analysis","Exploring Gender Representation in IEEE Visualization (VIS) Conference Authors, Committee Members, and Award Winners Over 30 Years: A Descriptive Analysis",True,0.2962962962962963,107,32,0.1084,0.4444444444444444,0.4285714285714285,0.2857142857142857
+LaMP_5,3B,vllm,k0,,0,111123,Title: vSolar: Virtualizing Community Solar and Battery Arrays for Independent Home Energy Management,vSolar: Virtualizing Community Solar and Battery Arrays for Independent Home Energy Management,True,0.6666666666666666,159,18,0.1084,0.6666666666666666,0.6363636363636364,0.6363636363636364
+LaMP_5,3B,vllm,k0,,0,11123,"Title: **MAPE Specification Language: A Domain-Specific Approach for Modeling and Executable Analysis of Adaptive Systems**
+
+This title encapsulates the key elements of the",MAPE Specification Language: A Domain-Specific Approach for Modeling and Executable Analysis of Adaptive Systems,True,0.24,245,32,0.1084,0.32,0.2352941176470588,0.1764705882352941
+LaMP_5,3B,vllm,k0,,0,111173,Title: Integrating Secure Software Engineering Practices into Cyber-Physical Systems Engineering Processes for Autonomous Vehicles,Integrating Secure Software Engineering Practices into Cyber-Physical Systems Engineering Processes for Autonomous Vehicles,True,0.4,156,19,0.1084,0.4,0.3846153846153846,0.3846153846153846
+LaMP_5,3B,vllm,k0,,0,111458,"Title: ""Hybrid Multi-Objective Optimization for Ship Hull Design: Combining DIRECT-Type Algorithms with Derivative-Free Local Methods""
+
+This title encapsulates the main",Hybrid Multi-Objective Optimization for Ship Hull Design: Combining DIRECT-Type Algorithms with Derivative-Free Local Methods,True,0.3125,253,32,0.1084,0.5,0.4210526315789474,0.263157894736842
+LaMP_5,3B,vllm,k0,,0,111219,"Title: Enhancing Image Annotation Accuracy through Machine Learning-Assisted Training and Weighting Algorithms
+
+This title encapsulates the main focus of the paper, which is about",Enhancing Image Annotation Accuracy through Machine Learning-Assisted Training and Weighting Algorithms,True,0.0909090909090909,325,32,0.1084,0.0909090909090909,0.1142857142857142,0.0571428571428571
+LaMP_5,3B,vllm,k0,,0,1111320,"Title: Maximum Volume Inscribed Ellipsoid Framework for Simplicial Matrix Factorization: Theoretical Guarantees and Practical Implementation
+
+This title encapsulates the",Maximum Volume Inscribed Ellipsoid Framework for Simplicial Matrix Factorization: Theoretical Guarantees and Practical Implementation,True,0.4516129032258064,274,32,0.1084,0.5161290322580646,0.4444444444444444,0.3888888888888889
+LaMP_5,3B,vllm,k0,,0,111441,"Title: Optimizing 3D Planes for Scene Reconstruction: A Hybrid Approach with Photo and Edge Consistency Terms
+
+This title encapsulates the main focus of",Optimizing 3D Planes for Scene Reconstruction: A Hybrid Approach with Photo and Edge Consistency Terms,True,0.0,267,32,0.1084,0.0,0.0588235294117647,0.0588235294117647
+LaMP_5,3B,vllm,k0,,0,111512,"Title: Enhancing Machine Translation Quality through Word-Level Quality Prediction and Re-decoding Approaches
+
+This title encapsulates the key elements of the paper: the use",Enhancing Machine Translation Quality through Word-Level Quality Prediction and Re-decoding Approaches,True,0.3076923076923077,238,32,0.1084,0.3076923076923077,0.3157894736842105,0.2105263157894737
+LaMP_5,3B,vllm,k0,,0,1111189,"Title: Solving Intuitionistic Fuzzy Transportation Problems with Real Demands and Costs Using a Lexicographic Multi-Objective Approach
+
+This title encapsulates the",Solving Intuitionistic Fuzzy Transportation Problems with Real Demands and Costs Using a Lexicographic Multi-Objective Approach,True,0.3846153846153846,209,32,0.1084,0.6153846153846154,0.5161290322580645,0.3225806451612903
+LaMP_5,3B,vllm,k0,,0,111826,"Title: ""Challenges and Solutions for Efficient and Reliable mURLLC Communications with Massive UE Access""",Challenges and Solutions for Efficient and Reliable mURLLC Communications with Massive UE Access,True,0.1666666666666666,114,21,0.1008,0.2499999999999999,0.2399999999999999,0.16
+LaMP_5,3B,vllm,k0,,0,11183,"Title: ""Spatial Distribution of Contrast as a Neglected Cue in Global Contrast-Based Saliency Measurement""",Spatial Distribution of Contrast as a Neglected Cue in Global Contrast-Based Saliency Measurement,True,0.0869565217391304,110,22,0.1008,0.0869565217391304,0.0833333333333333,0.0833333333333333
+LaMP_5,3B,vllm,k0,,0,111234,"Title: Characterizing Urban Game Arenas: A Review of Location-Based Mobile Games and Their Affordances and Restrictions
+
+This title encapsulates the main focus of",Characterizing Urban Game Arenas: A Review of Location-Based Mobile Games and Their Affordances and Restrictions,True,0.3999999999999999,152,32,0.1008,0.3999999999999999,0.3684210526315789,0.3157894736842105
+LaMP_5,3B,vllm,k0,,0,111208,"Title: RF-Wear1: Low-Cost, Washable RFID System for Lightweight Skeleton Tracking in Daily Wear","RF-Wear1: Low-Cost, Washable RFID System for Lightweight Skeleton Tracking in Daily Wear",True,0.25,197,23,0.1008,0.3333333333333333,0.32,0.24
+LaMP_5,3B,vllm,k0,,0,111635,"Title: ""Low-Complexity NGMA Schemes Using Compressive Sensing for Massive Device Access with Generalized Spatial Modulation""
+
+This title encapsulates the",Low-Complexity NGMA Schemes Using Compressive Sensing for Massive Device Access with Generalized Spatial Modulation,True,0.1538461538461538,108,32,0.1008,0.1538461538461538,0.1290322580645161,0.1290322580645161
+LaMP_5,3B,vllm,k0,,0,11155,Title: **Fogstore: A Context-Aware Key-Value Store for Event-Based Systems with Differential Consistency Guarantees**,Fogstore: A Context-Aware Key-Value Store for Event-Based Systems with Differential Consistency Guarantees,True,0.4137931034482759,356,28,0.1008,0.4137931034482759,0.3999999999999999,0.3999999999999999
+LaMP_5,3B,vllm,k0,,0,111150,Title: **RGB-to-Depth Prediction for Infering Bread Units from Food Images in Diabetes Management**,RGB-to-Depth Prediction for Infering Bread Units from Food Images in Diabetes Management,True,0.3846153846153846,315,21,0.1008,0.3846153846153846,0.3703703703703704,0.3703703703703704
+LaMP_5,3B,vllm,k0,,0,1111042,Title: Robust Multi-Channel Wake-Up Scheduling for Broadcast in Duty-Cycling Wireless Body Area Networks,Robust Multi-Channel Wake-Up Scheduling for Broadcast in Duty-Cycling Wireless Body Area Networks,True,0.7692307692307692,185,22,0.1008,0.7692307692307692,0.7407407407407406,0.7407407407407406
+LaMP_5,3B,vllm,k0,,0,111469,"Title: ""Comparing Test Prioritization Techniques on Real vs. Artificial Faults: Insights from the Defects4J Database""
+
+This title encapsulates",Comparing Test Prioritization Techniques on Real vs. Artificial Faults: Insights from the Defects4J Database,True,0.1333333333333333,220,32,0.1008,0.2666666666666666,0.2352941176470588,0.1176470588235294
+LaMP_5,3B,vllm,k0,,0,1111383,"Title: ""Quantifying the Importance of Real-Time Perception in Reactive Motion Generation for Robotic Grasping and Manipulation under Uncertainty""
+
+This title encapsulates",Quantifying the Importance of Real-Time Perception in Reactive Motion Generation for Robotic Grasping and Manipulation under Uncertainty,True,0.48,96,32,0.1008,0.48,0.4137931034482758,0.4137931034482758
+LaMP_5,3B,vllm,k0,,0,111582,"Title: ""Hybrid Machine Learning Enhances Domain Expertise Classification in Pen-Based Writing Systems""",Hybrid Machine Learning Enhances Domain Expertise Classification in Pen-Based Writing Systems,True,0.2105263157894737,214,20,0.1008,0.2105263157894737,0.2,0.2
+LaMP_5,3B,vllm,k0,,0,1111366,"Title: Assessing Technical Lag in Docker Containers: Identifying Vulnerable Packages and Strategies for Update Management
+
+This title encapsulates the main focus of the paper,",Assessing Technical Lag in Docker Containers: Identifying Vulnerable Packages and Strategies for Update Management,True,0.2399999999999999,290,32,0.1008,0.2399999999999999,0.2285714285714286,0.1714285714285714
+LaMP_5,3B,vllm,k0,,0,1111172,Title: Automated Discovery of Multi-Perspective Declarative Process Models with Correlated Data Attributes Discovery,Automated Discovery of Multi-Perspective Declarative Process Models with Correlated Data Attributes Discovery,True,0.2499999999999999,275,20,0.1008,0.3333333333333333,0.32,0.2399999999999999
+LaMP_5,3B,vllm,k0,,0,111352,"Title: Managing Collaboration Risks in IT-Enabled Asymmetric Partnerships: A Case Study of Telestroke Networks
+
+This title encapsulates the main focus of the",Managing Collaboration Risks in IT-Enabled Asymmetric Partnerships: A Case Study of Telestroke Networks,True,0.6153846153846153,295,32,0.1008,0.6153846153846153,0.4571428571428571,0.4571428571428571
+LaMP_5,3B,vllm,k0,,0,111670,"Title: ""Roots: An Automated System for Identifying Root Causes of Performance Anomalies in PaaS Clouds without Application-Level Instrumentation""",Roots: An Automated System for Identifying Root Causes of Performance Anomalies in PaaS Clouds without Application-Level Instrumentation,True,0.0689655172413793,157,31,0.1008,0.2068965517241379,0.1999999999999999,0.0666666666666666
+LaMP_5,3B,vllm,k0,,0,1111020,"Title: Predicting Demographics from Music Listening Habits: A Study on Last.fm Users
+
+This title encapsulates the main focus of the study, which is",Predicting Demographics from Music Listening Habits: A Study on Last.fm Users,True,0.5263157894736842,293,32,0.1008,0.5263157894736842,0.3225806451612903,0.3225806451612903
+LaMP_5,3B,vllm,k0,,0,111853,"Title: ""Modeling and Experimental Validation of Spine Arrays for Robotic Attachment to Rough Surfaces""
+
+This title encapsulates the main focus of the paper,",Modeling and Experimental Validation of Spine Arrays for Robotic Attachment to Rough Surfaces,True,0.4347826086956522,169,32,0.1008,0.4347826086956522,0.303030303030303,0.303030303030303
+LaMP_5,3B,vllm,k0,,0,111845,"Title: ""Upper-Class Dynamics in Aion: Socio-Economic Correlations and Real Money Trade Analysis in a Multi-Layer Graph Model""
+
+This title encaps",Upper-Class Dynamics in Aion: Socio-Economic Correlations and Real Money Trade Analysis in a Multi-Layer Graph Model,True,0.2352941176470588,323,32,0.1008,0.2352941176470588,0.2105263157894737,0.2105263157894737
+LaMP_5,3B,vllm,k0,,0,111686,"Title: ""Optimizing User Association in Heterogeneous Networks: Balancing Approximate Solutions with Solution Quality Exploration""
+
+This title encapsulates the main focus of",Optimizing User Association in Heterogeneous Networks: Balancing Approximate Solutions with Solution Quality Exploration,True,0.3846153846153846,100,32,0.1008,0.3846153846153846,0.3529411764705882,0.2941176470588235
+LaMP_5,3B,vllm,k0,,0,111955,"Title: Temporal Prophecy: Enhancing Precision in Liveness-to-Safety Transformations for Infinite-State Systems
+
+This title encapsulates the key concepts discussed in",Temporal Prophecy: Enhancing Precision in Liveness-to-Safety Transformations for Infinite-State Systems,True,0.5217391304347826,196,32,0.1008,0.5217391304347826,0.3749999999999999,0.3749999999999999
+LaMP_5,3B,vllm,k0,,0,111776,"Title: ""Cloud-Based Wireless Storage Area Network for Efficient Storage and Management of Health Data Using Temporal Conceptual Graphs""
+
+This title encapsulates the key elements",Cloud-Based Wireless Storage Area Network for Efficient Storage and Management of Health Data Using Temporal Conceptual Graphs,True,0.3636363636363636,301,32,0.1008,0.4242424242424242,0.4,0.3
+LaMP_5,3B,vllm,k0,,0,111425,"Title: Optimal Search Strategies for Two Mobile Robots with Communication Constraints
+
+This title encapsulates the main focus of the paper, which is about the optimal strategies for",Optimal Search Strategies for Two Mobile Robots with Communication Constraints,True,0.2105263157894737,431,32,0.1008,0.2105263157894737,0.1666666666666666,0.1111111111111111
+LaMP_5,3B,vllm,k0,,0,1111249,"Title: Automating End-to-End Table Processing for Web Tables Using Header-Indexed Algorithms
+
+This title encapsulates the main focus of the paper, which is",Automating End-to-End Table Processing for Web Tables Using Header-Indexed Algorithms,True,0.0869565217391304,229,32,0.1008,0.2608695652173913,0.2285714285714285,0.1142857142857142
+LaMP_5,3B,vllm,k0,,0,111908,"Title: ""Creating an Energy Consumption Model for Single Board Computers: A Practical Approach for the Raspberry Pi 2""",Creating an Energy Consumption Model for Single Board Computers: A Practical Approach for the Raspberry Pi 2,True,0.4137931034482758,194,24,0.1008,0.4827586206896552,0.4666666666666666,0.4
+LaMP_5,3B,vllm,k0,,0,1111007,"Title: ""Enhancing Software FMEA through Ontological Modeling and Automated Tool Support""
+
+This title encapsulates the key elements of the abstract: the enhancement of Failure",Enhancing Software FMEA through Ontological Modeling and Automated Tool Support,True,0.2222222222222222,216,32,0.1008,0.2222222222222222,0.125,0.125
+LaMP_5,3B,vllm,k0,,0,1111389,"Title: A Simple and Generic Multiobjective Transformation Technique for Solving Nonlinear Equation Systems
+
+This title encapsulates the key points of the abstract, highlighting the simplicity",A Simple and Generic Multiobjective Transformation Technique for Solving Nonlinear Equation Systems,True,0.25,313,32,0.1008,0.3333333333333333,0.2702702702702703,0.1621621621621621
+LaMP_5,3B,vllm,k0,,0,1111085,"Title: **Balancing Generalizability and Contextualization: A Conceptual Model for Student-Facing Learning Analytics**
+
+This title encapsulates the main focus of",Balancing Generalizability and Contextualization: A Conceptual Model for Student-Facing Learning Analytics,True,0.2608695652173913,225,32,0.1008,0.4347826086956521,0.3225806451612903,0.1935483870967741
+LaMP_5,3B,vllm,k0,,0,1111329,"Title: ""Combining Physical and Social Layer Information for Rapid Content Dissemination in Internet of Vehicles""",Combining Physical and Social Layer Information for Rapid Content Dissemination in Internet of Vehicles,True,0.5833333333333334,99,22,0.1008,0.5833333333333334,0.56,0.56
+LaMP_5,3B,vllm,k0,,0,111915,Title: Measuring Learnability in Interactive Systems: A Fitness Value Approach Based on User Logs and Interaction Models,Measuring Learnability in Interactive Systems: A Fitness Value Approach Based on User Logs and Interaction Models,True,0.4285714285714285,194,22,0.1008,0.5,0.4827586206896552,0.4137931034482758
+LaMP_5,3B,vllm,k0,,0,11169,"Title: ""Exploring and Optimizing Batch Processing Strategies for Unevenly Sized Scientific Problems: A Comparative Study""
+
+This title encapsulates the main focus of the",Exploring and Optimizing Batch Processing Strategies for Unevenly Sized Scientific Problems: A Comparative Study,True,0.0,258,32,0.1008,0.0,0.0,0.0
+LaMP_5,3B,vllm,k0,,0,1111369,Title: Optimal Scaling and Quasi-Linear Complexity in Polar-Coded Binary Erasure Channels,Optimal Scaling and Quasi-Linear Complexity in Polar-Coded Binary Erasure Channels,True,0.2608695652173913,105,20,0.1008,0.4347826086956521,0.4166666666666666,0.2499999999999999
+LaMP_5,3B,vllm,k0,,0,111237,"Title: ""A Frequency-Sharing Weather Radar Network System: Mitigating Interferences Through Multi-Site Collaboration and Pulse Compression""
+
+This title encapsulates the key",A Frequency-Sharing Weather Radar Network System: Mitigating Interferences Through Multi-Site Collaboration and Pulse Compression,True,0.6206896551724138,179,32,0.1008,0.6896551724137931,0.5714285714285714,0.5142857142857142
+LaMP_5,3B,vllm,k0,,0,111157,"Titel: ""Gestaltung der Zukunft durch Rückblick auf die Vergangenheit: Eine Analyse des Arbeitsgebietes Künstliche Intelligen","Titel: ""Gestaltung der Zukunft durch Rückblick auf die Vergangenheit: Eine Analyse des Arbeitsgebietes Künstliche Intelligen",True,0.0,174,32,0.1008,0.0,0.0,0.0
+LaMP_5,3B,vllm,k0,,0,111922,"Title: ""Gaussian Processes for Transfer Learning in Particle Filters: A Tracking Framework Integrating GPR and CFs""
+
+This title encapsulates the key elements of",Gaussian Processes for Transfer Learning in Particle Filters: A Tracking Framework Integrating GPR and CFs,True,0.2307692307692307,109,32,0.1008,0.3076923076923076,0.2352941176470588,0.1764705882352941
+LaMP_5,3B,vllm,k0,,0,111161,"Title: Characterizing Human Dendritic Spines Using Model-Based Clustering: Identification of Six Groups and Their Functional Implications
+
+This title encapsulates the main",Characterizing Human Dendritic Spines Using Model-Based Clustering: Identification of Six Groups and Their Functional Implications,True,0.2142857142857142,220,32,0.1008,0.5,0.4117647058823529,0.1764705882352941
+LaMP_5,3B,vllm,k0,,0,111959,"Title: **Unified Framework for Bounded-Rational Agents: Integrating Probabilistic Argumentation and Reinforcement Learning**
+
+This title encapsulates the main focus of",Unified Framework for Bounded-Rational Agents: Integrating Probabilistic Argumentation and Reinforcement Learning,True,0.2962962962962963,196,32,0.1008,0.5185185185185186,0.4,0.2285714285714286
+LaMP_5,3B,vllm,k0,,0,111220,"Title: ""Archface-U and Aspect-Oriented Programming: Simplifying A/B Testing Through Clean Code Implementation""",Archface-U and Aspect-Oriented Programming: Simplifying A/B Testing Through Clean Code Implementation,True,0.2727272727272727,181,24,0.1008,0.2727272727272727,0.2608695652173913,0.2608695652173913
+LaMP_5,3B,vllm,k0,,0,1111157,"Title: ""BPRMeth: Enhanced Bioconductor Package for Quantifying DNA Methylation Profiles Using Generalized Linear Model Regression with Variational Inference and",BPRMeth: Enhanced Bioconductor Package for Quantifying DNA Methylation Profiles Using Generalized Linear Model Regression with Variational Inference and,True,0.4444444444444444,189,32,0.1008,0.4444444444444444,0.4285714285714285,0.4285714285714285
+LaMP_5,3B,vllm,k0,,0,11140,"Title: ""Exploring UAV Airspace Structure and Safety Performance Using Spatial Digital Twins and CNN Algorithm""",Exploring UAV Airspace Structure and Safety Performance Using Spatial Digital Twins and CNN Algorithm,True,0.5185185185185186,103,21,0.1008,0.5185185185185186,0.5,0.5
+LaMP_5,3B,vllm,k0,,0,111526,"Title: Nonuniform State Space Reconstruction for Multivariate Chaotic Time Series Using Information Criteria and Optimization
+
+This title encapsulates the key aspects of the paper: the",Nonuniform State Space Reconstruction for Multivariate Chaotic Time Series Using Information Criteria and Optimization,True,0.782608695652174,202,32,0.1008,0.782608695652174,0.5294117647058824,0.5294117647058824
+LaMP_5,3B,vllm,k0,,0,1111044,"Title: ""Interactive Passive Props for Enhanced Virtual Reality Experiences: A User-Actuated Approach""
+
+This title encapsulates the key elements of the paper, including",Interactive Passive Props for Enhanced Virtual Reality Experiences: A User-Actuated Approach,True,0.2962962962962963,218,32,0.1008,0.2962962962962963,0.2105263157894737,0.2105263157894737
+LaMP_5,3B,vllm,k0,,0,1111088,"Title: ""Uncertainty-Aware Assembly Pathway Prediction Using Statistical-Ensemble Sampling and Bayesian Factor Graphs""
+
+This title encapsulates the key aspects of the",Uncertainty-Aware Assembly Pathway Prediction Using Statistical-Ensemble Sampling and Bayesian Factor Graphs,True,0.1,335,32,0.1008,0.2,0.1379310344827586,0.0689655172413793
+LaMP_5,3B,vllm,k0,,0,111820,"Title: ""PPMA: Privacy-Preserving Multisubset Data Aggregation for Fine-Grained Demand Analysis in Smart Grids""",PPMA: Privacy-Preserving Multisubset Data Aggregation for Fine-Grained Demand Analysis in Smart Grids,True,0.6956521739130435,107,30,0.1008,0.6956521739130435,0.6666666666666667,0.6666666666666667
+LaMP_5,3B,vllm,k0,,0,1111263,"Title: ""Best Path Query on Road Networks: An Efficient Approach for Spatial Keyword Routes""
+
+This title encapsulates the main focus of the research, which is the",Best Path Query on Road Networks: An Efficient Approach for Spatial Keyword Routes,True,0.3571428571428571,225,32,0.1008,0.7142857142857142,0.4878048780487804,0.2439024390243902
+LaMP_5,3B,vllm,k0,,0,1111030,"Title: ""Real Options Approach to IT Security Investments: Timing Strategies and Stock Performance""
+
+This title encapsulates the main focus of the research, which is the use",Real Options Approach to IT Security Investments: Timing Strategies and Stock Performance,True,0.2142857142857142,202,32,0.1008,0.3571428571428571,0.3333333333333333,0.2380952380952381
+LaMP_5,3B,vllm,k0,,0,11122,"Title: ""Whole-Body Remote Control Framework Using Kinematic Mapping and Quadratic Programming for Efficient Human Motion Imitation""
+
+This title encapsulates the key components",Whole-Body Remote Control Framework Using Kinematic Mapping and Quadratic Programming for Efficient Human Motion Imitation,True,0.5142857142857142,229,32,0.1008,0.6285714285714286,0.5238095238095238,0.4285714285714285
+LaMP_5,3B,vllm,k0,,0,111507,"Title: Evaluating Business-Aligned IT: A Method for Assessing and Enhancing IT Applications in Business Operations
+
+This title encapsulates the main focus of the",Evaluating Business-Aligned IT: A Method for Assessing and Enhancing IT Applications in Business Operations,True,0.2307692307692307,187,32,0.1008,0.2307692307692307,0.2857142857142857,0.2857142857142857
+LaMP_5,3B,vllm,k0,,0,111654,Title: **Expressiveness Hierarchy and Complete Fragments of Hennessy-Milner Logic with Recursion for Linear-Time Monitoring**,Expressiveness Hierarchy and Complete Fragments of Hennessy-Milner Logic with Recursion for Linear-Time Monitoring,True,0.1538461538461538,212,28,0.1008,0.2307692307692307,0.2222222222222222,0.1481481481481481
+LaMP_5,3B,vllm,k0,,0,111762,"Title: **Directional Monotonicity in Riesz Spaces: Extending Axiom of Monotonicity to Uncertain Data Fusion**
+
+This title",Directional Monotonicity in Riesz Spaces: Extending Axiom of Monotonicity to Uncertain Data Fusion,True,0.5384615384615384,200,32,0.1008,0.6153846153846154,0.5517241379310345,0.4827586206896552
+LaMP_5,3B,vllm,k0,,0,111215,"Title: ""The Impact of Inaccurate Debugging Information on Source-Level Diagnosis Efficiency in Optimized Native Code""",The Impact of Inaccurate Debugging Information on Source-Level Diagnosis Efficiency in Optimized Native Code,True,0.16,78,24,0.1008,0.16,0.1538461538461538,0.1538461538461538
+LaMP_5,3B,vllm,k0,,0,111814,"Title: ""Optimal Dynamic Finger Bound for GreedyASS Online Binary Search Trees: A Simpler and Stronger Proof""",Optimal Dynamic Finger Bound for GreedyASS Online Binary Search Trees: A Simpler and Stronger Proof,True,0.4545454545454545,195,26,0.0995,0.4545454545454545,0.4347826086956521,0.4347826086956521
+LaMP_5,3B,vllm,k0,,0,1111405,Title: **Emotion-Driven Adaptive Planning Horizon for Seamless Integration of Model-Based and Model-Free Control**,Emotion-Driven Adaptive Planning Horizon for Seamless Integration of Model-Based and Model-Free Control,True,0.4285714285714285,207,22,0.0995,0.5,0.4827586206896552,0.4137931034482758
+LaMP_5,3B,vllm,k0,,0,111271,"Title: ""Algebraic Self-Orthogonality Conditions and Quantum Code Construction for Quasi-Cyclic Codes of Index Two""",Algebraic Self-Orthogonality Conditions and Quantum Code Construction for Quasi-Cyclic Codes of Index Two,True,0.2857142857142857,108,28,0.0995,0.4761904761904761,0.4545454545454545,0.2727272727272727
+LaMP_5,3B,vllm,k0,,0,1111099,"Title: Real-Time Bidirectional Texture Function and Image-Based Lighting Rendering of Takigi Noh: Reflectance Analysis and Dynamic Lighting Simulation
+
+This title encapsulates the",Real-Time Bidirectional Texture Function and Image-Based Lighting Rendering of Takigi Noh: Reflectance Analysis and Dynamic Lighting Simulation,True,0.3571428571428571,222,32,0.0995,0.4285714285714285,0.3636363636363636,0.303030303030303
+LaMP_5,3B,vllm,k0,,0,1111086,"Title: Comparison of Landmark-Based and Shape-Based Methods for Predicting Respiratory Motion in Liver Tumors Using Tracking Data
+
+This title encapsulates the main",Comparison of Landmark-Based and Shape-Based Methods for Predicting Respiratory Motion in Liver Tumors Using Tracking Data,True,0.1333333333333333,254,32,0.0995,0.2,0.1666666666666666,0.1111111111111111
+LaMP_5,3B,vllm,k0,,0,1111278,"Title: ""Spatial Region Interaction Techniques (SPRITEs): Enhancing Nonvisual Access to Web User Interfaces""
+
+This title encapsulates the main focus of the paper",Spatial Region Interaction Techniques (SPRITEs): Enhancing Nonvisual Access to Web User Interfaces,True,0.2105263157894737,203,32,0.0995,0.3157894736842105,0.2758620689655172,0.2068965517241379
+LaMP_5,3B,vllm,k0,,0,111240,Title: Adaptive Dynamic Cumulative Sum Algorithms for Quickest Change Detection in Transiently Varying Distributions,Adaptive Dynamic Cumulative Sum Algorithms for Quickest Change Detection in Transiently Varying Distributions,True,0.2608695652173913,233,23,0.0995,0.2608695652173913,0.25,0.25
+LaMP_5,3B,vllm,k0,,0,1111484,"Title: ""Writer Retrieval and Identification via Triplet Networks and Convolutional Neural Networks: A Novel Feature Descriptor Approach""",Writer Retrieval and Identification via Triplet Networks and Convolutional Neural Networks: A Novel Feature Descriptor Approach,True,0.3846153846153846,269,26,0.0995,0.3846153846153846,0.3703703703703703,0.3703703703703703
+LaMP_5,3B,vllm,k0,,0,1111493,"Title: ""Designing Secure Cryptographic Accelerators with Hardware-Level Information Flow Control: A Formal Verification Approach for AES""",Designing Secure Cryptographic Accelerators with Hardware-Level Information Flow Control: A Formal Verification Approach for AES,True,0.6206896551724138,131,25,0.0995,0.6206896551724138,0.5999999999999999,0.5999999999999999
+LaMP_5,3B,vllm,k0,,0,1111252,Title: Evaluating Subjective Quality Assessments of Light Field Images: A Statistical Analysis of Single-Image Rendering Parameters,Evaluating Subjective Quality Assessments of Light Field Images: A Statistical Analysis of Single-Image Rendering Parameters,True,0.3333333333333333,282,24,0.0995,0.6000000000000001,0.5806451612903226,0.3225806451612903
+LaMP_5,3B,vllm,k0,,0,111422,"Title: **IT Ambidexterity Facilitates Organizational Agility Through Operational Ambidexterity: The Role of Environmental Dynamism**
+
+This title encapsulates the key",IT Ambidexterity Facilitates Organizational Agility Through Operational Ambidexterity: The Role of Environmental Dynamism,True,0.4,182,32,0.0995,0.4,0.3076923076923077,0.3076923076923077
+LaMP_5,3B,vllm,k0,,0,111216,"Title: Extending Covariance Shaping for Multi-User Massive MIMO: Theory and Performance Evaluation
+
+This title encapsulates the main focus of the paper,",Extending Covariance Shaping for Multi-User Massive MIMO: Theory and Performance Evaluation,True,0.3636363636363636,177,32,0.0995,0.4545454545454545,0.4375,0.25
+LaMP_5,3B,vllm,k0,,0,111895,"Title: ""PUFs-and-PIM Based Protection for Secure Neural Models in Edge Computing""",PUFs-and-PIM Based Protection for Secure Neural Models in Edge Computing,True,0.32,231,19,0.0995,0.4,0.3846153846153846,0.3076923076923077
+LaMP_5,3B,vllm,k0,,0,1111058,"Title: Enhancing Robustness in Fuzzy C-Means Clustering via Local Spatial Information: Balancing Complexity and Performance
+
+This title encapsulates the",Enhancing Robustness in Fuzzy C-Means Clustering via Local Spatial Information: Balancing Complexity and Performance,True,0.3225806451612903,101,32,0.0995,0.3225806451612903,0.2777777777777778,0.2777777777777778
+LaMP_5,3B,vllm,k0,,0,11145,Title: Impact Activation: Enhancing Button Timing Accuracy in Rapid Pressing Applications,Impact Activation: Enhancing Button Timing Accuracy in Rapid Pressing Applications,True,0.5,192,16,0.0995,0.625,0.5882352941176471,0.4705882352941177
+LaMP_5,3B,vllm,k0,,0,111744,Title: Minimum Uncertainty Hidden Conditional Random Fields for Enhanced Human Activity Recognition in Sequential Interactions,Minimum Uncertainty Hidden Conditional Random Fields for Enhanced Human Activity Recognition in Sequential Interactions,True,0.3846153846153846,273,19,0.0995,0.4615384615384615,0.4444444444444445,0.3703703703703704
+LaMP_5,3B,vllm,k0,,0,111669,"Title: ""Structural Analysis and Execution Schemes for Multi-Mode Differential Algebraic Equations: A Comprehensive Approach""
+
+This title encapsulates the main focus of",Structural Analysis and Execution Schemes for Multi-Mode Differential Algebraic Equations: A Comprehensive Approach,True,0.3809523809523809,233,32,0.0995,0.3809523809523809,0.3448275862068965,0.2758620689655172
+LaMP_5,3B,vllm,k0,,0,1111230,"Title: ""New Cryptographic Secret Sharing Protocols Using Grammar Solutions and Personal/Behavioral Parameters for Secure Information Management in Distributed and Cloud Environments""",New Cryptographic Secret Sharing Protocols Using Grammar Solutions and Personal/Behavioral Parameters for Secure Information Management in Distributed and Cloud Environments,True,0.2,106,31,0.0995,0.2666666666666666,0.2580645161290322,0.1935483870967742
+LaMP_5,3B,vllm,k0,,0,111592,"Title: ""Direct Convolution Overcomes Memory Overhead and Enhances Performance in Deep Neural Networks""",Direct Convolution Overcomes Memory Overhead and Enhances Performance in Deep Neural Networks,True,0.2105263157894737,216,21,0.0995,0.4210526315789474,0.4,0.2
+LaMP_5,3B,vllm,k0,,0,111885,"Title: Map-Reduce-Based Portfolio Optimization: Accelerating Group Stock Portfolio Mining
+
+This title effectively captures the key elements of the paper: the use of map-re",Map-Reduce-Based Portfolio Optimization: Accelerating Group Stock Portfolio Mining,True,0.2608695652173913,258,32,0.0995,0.3478260869565217,0.2051282051282051,0.1538461538461538
+LaMP_5,3B,vllm,k0,,0,11147,Title: **KDet: A Decentralized Protocol for Detecting Forwarding Faults in Wireless Community Networks**,KDet: A Decentralized Protocol for Detecting Forwarding Faults in Wireless Community Networks,True,0.5714285714285715,245,24,0.0995,0.5714285714285715,0.5454545454545455,0.5454545454545455
+LaMP_5,3B,vllm,k0,,0,111911,Title: Automated Generation of Destination Maps: A System Based on Design Principles for User Navigation,Automated Generation of Destination Maps: A System Based on Design Principles for User Navigation,True,0.4210526315789473,207,18,0.0995,0.4210526315789473,0.4,0.4
+LaMP_5,3B,vllm,k0,,0,1111165,Title: PBMarsNet: An Ensemble Approach Using Multivariate Adaptive Regression Splines for Robust Gene Regulatory Network Reconstruction,PBMarsNet: An Ensemble Approach Using Multivariate Adaptive Regression Splines for Robust Gene Regulatory Network Reconstruction,True,0.5,190,25,0.0995,0.5,0.4827586206896552,0.4827586206896552
+LaMP_5,3B,vllm,k0,,0,11159,"Title: ""Energy Management Strategies for Enhancing the Operational Efficiency of Unmanned Aerial Vehicle Networks in Disaster-Stricken Areas""",Energy Management Strategies for Enhancing the Operational Efficiency of Unmanned Aerial Vehicle Networks in Disaster-Stricken Areas,True,0.1290322580645161,93,28,0.0995,0.1290322580645161,0.125,0.125
+LaMP_5,3B,vllm,k0,,0,11121,"Title: ""Efficacy of FitForAll Exergame Protocol in Enhancing the Health of Senior Individuals and Patient Groups: A Comprehensive Review and Pilot Study",Efficacy of FitForAll Exergame Protocol in Enhancing the Health of Senior Individuals and Patient Groups: A Comprehensive Review and Pilot Study,True,0.0975609756097561,110,32,0.0995,0.1951219512195122,0.1904761904761905,0.0952380952380952
+LaMP_5,3B,vllm,k0,,0,1111154,"Title: ""Analyzing Three-Player Kuhn Poker: A Parameterized Family of Equilibrium Strategies and Utility Transfer""
+
+This title encapsulates the main focus of",Analyzing Three-Player Kuhn Poker: A Parameterized Family of Equilibrium Strategies and Utility Transfer,True,0.4,142,32,0.0995,0.7200000000000001,0.5454545454545455,0.303030303030303
+LaMP_5,3B,vllm,k0,,0,1111106,"Title: ""Grant-Free Random Access Scheme for Machine-Type Communication: Comprehensive Synchronization, Channel Estimation, and Multi-User Detection via Compressive Sensing and","Grant-Free Random Access Scheme for Machine-Type Communication: Comprehensive Synchronization, Channel Estimation, and Multi-User Detection via Compressive Sensing and",True,0.3870967741935483,194,32,0.0995,0.4516129032258064,0.4375,0.3749999999999999
+LaMP_5,3B,vllm,k0,,0,111888,"Title: ""Human-in-the-Loop Control Architecture for Multiple Unmanned Aerial Vehicles in Search and Rescue Missions""
+
+This title encapsulates the key elements",Human-in-the-Loop Control Architecture for Multiple Unmanned Aerial Vehicles in Search and Rescue Missions,True,0.4666666666666667,206,32,0.0995,0.4666666666666667,0.3783783783783784,0.3783783783783784
+LaMP_5,3B,vllm,k0,,0,111567,"Title: GeRoNa: A Modular Framework for Robust Navigation of Wheeled Mobile Robots
+
+This title encapsulates the key aspects of the paper, including the",GeRoNa: A Modular Framework for Robust Navigation of Wheeled Mobile Robots,True,0.2666666666666666,205,32,0.0995,0.2666666666666666,0.1481481481481481,0.1481481481481481
+LaMP_5,3B,vllm,k0,,0,111529,"Title: Online Topology Inference from Streaming Graph Signals Using ADMM and Graph-Shift Operator
+
+This title encapsulates the main focus of the paper, which",Online Topology Inference from Streaming Graph Signals Using ADMM and Graph-Shift Operator,True,0.6666666666666667,224,32,0.0995,0.6666666666666667,0.4375,0.4375
+LaMP_5,3B,vllm,k0,,0,111624,"Title: ""Full-Duplex Covert Millimeter Wave Communications: Jamming Strategies Against a Watchful Warden""
+
+This title encapsulates the main focus of",Full-Duplex Covert Millimeter Wave Communications: Jamming Strategies Against a Watchful Warden,True,0.380952380952381,120,32,0.0995,0.5714285714285715,0.4827586206896551,0.2758620689655173
+LaMP_5,3B,vllm,k0,,0,11153,"Title: ""Continuous Reverse Skyline Query Processing Considering Mobile Device Mobility""",Continuous Reverse Skyline Query Processing Considering Mobile Device Mobility,True,0.5217391304347826,139,15,0.0995,0.5217391304347826,0.5,0.5
+LaMP_5,3B,vllm,k0,,0,1111160,"Title: ""Robust Censored Adaptive Algorithm for Impulsive Noise with Non-Gaussian Background: Theoretical Insights and Simulation Results""",Robust Censored Adaptive Algorithm for Impulsive Noise with Non-Gaussian Background: Theoretical Insights and Simulation Results,True,0.2857142857142857,109,27,0.0995,0.3571428571428571,0.3448275862068966,0.2758620689655172
+LaMP_5,3B,vllm,k0,,0,111936,Title: Efficient Parallel Algorithm for Finite-State Machines Across Multiple FSM Applications,Efficient Parallel Algorithm for Finite-State Machines Across Multiple FSM Applications,True,0.5000000000000001,192,14,0.0995,0.5000000000000001,0.4705882352941176,0.4705882352941176
+LaMP_5,3B,vllm,k0,,0,111641,"Title: SCRank: An Iterative Algorithm for Identifying Celebrities and Follow Spammers in Directed Social Networks
+
+This title encapsulates the main focus of the",SCRank: An Iterative Algorithm for Identifying Celebrities and Follow Spammers in Directed Social Networks,True,0.5217391304347826,274,32,0.0995,0.5217391304347826,0.375,0.375
+LaMP_5,3B,vllm,k0,,0,1111362,"Title: ""Reimagining Graph Processing: Wedge Frontier for Purely Pull-Based Optimization Overcoming Push-Pull Trade-offs""
+
+This title encapsulates the main",Reimagining Graph Processing: Wedge Frontier for Purely Pull-Based Optimization Overcoming Push-Pull Trade-offs,True,0.3478260869565218,395,32,0.0995,0.5217391304347827,0.4137931034482759,0.2758620689655172
+LaMP_5,3B,vllm,k0,,0,1111324,"Title: Approximation Algorithms for Shape Rectangularization in Intensity-Modulated Radiation Therapy
+
+This title encapsulates the main focus of the paper, which is",Approximation Algorithms for Shape Rectangularization in Intensity-Modulated Radiation Therapy,True,0.7777777777777777,395,32,0.0995,0.7777777777777777,0.4666666666666667,0.4666666666666667
+LaMP_5,3B,vllm,k0,,0,1111134,"Title: ""Modernizing the QED Dream: A Decade of Research in Mathematical Knowledge Representation and Management""
+
+This title encapsulates the main themes of the paper",Modernizing the QED Dream: A Decade of Research in Mathematical Knowledge Representation and Management,True,0.4166666666666666,174,32,0.0995,0.4166666666666666,0.2941176470588235,0.2941176470588235
+LaMP_5,3B,vllm,k0,,0,111632,"Title: ""Enhancing Local Search for MAXSAT via Genetic Partition Crossover: A Novel Approach""
+
+This title encapsulates the key elements of the paper:
+-",Enhancing Local Search for MAXSAT via Genetic Partition Crossover: A Novel Approach,True,0.2222222222222222,271,32,0.0995,0.2962962962962963,0.3243243243243243,0.1621621621621621
+LaMP_5,3B,vllm,k0,,0,111568,"Title: ""End-to-End Gated Context Aggregation Network for Image Dehazing and Deraining: Bridging the Gap with Smoothed Dilation and",End-to-End Gated Context Aggregation Network for Image Dehazing and Deraining: Bridging the Gap with Smoothed Dilation and,True,0.6428571428571429,200,32,0.0995,0.6428571428571429,0.6206896551724138,0.6206896551724138
+LaMP_5,3B,vllm,k0,,0,1111311,"Title: Enhancing MOEA/D for Bi-Objective Optimization with Discontinuous Pareto Fronts Through Weight Vector Adjustment
+
+This title encapsulates the main focus of",Enhancing MOEA/D for Bi-Objective Optimization with Discontinuous Pareto Fronts Through Weight Vector Adjustment,True,0.6666666666666666,229,32,0.0995,0.7333333333333333,0.5789473684210527,0.5263157894736841
+LaMP_5,3B,vllm,k0,,0,111169,"Title: OptiSpace: Automated Perspectively Corrected Projection Mapping Content Placement System
+
+This title encapsulates the key aspects of the system described in the abstract",OptiSpace: Automated Perspectively Corrected Projection Mapping Content Placement System,True,0.5555555555555556,188,32,0.0995,0.6666666666666666,0.4375,0.3125
+LaMP_5,3B,vllm,k0,,0,111736,"Title: ""Visibility Widgets: Enhancing 3D Terrain Visualization through Occlusion Management and Interactive Exploration""",Visibility Widgets: Enhancing 3D Terrain Visualization through Occlusion Management and Interactive Exploration,True,0.4545454545454545,169,22,0.0995,0.4545454545454545,0.4347826086956522,0.4347826086956522
+LaMP_5,3B,vllm,k0,,0,11193,Title: A Novel Monotone Path Construction and the Optimality of Gaussian Distribution in Extremal Inequality Approach for Network Information Theory,A Novel Monotone Path Construction and the Optimality of Gaussian Distribution in Extremal Inequality Approach for Network Information Theory,True,0.3076923076923077,77,28,0.0995,0.3846153846153846,0.3703703703703703,0.2962962962962963
+LaMP_5,3B,vllm,k0,,0,1111353,"Title: ""Enhanced Singing Style Control Using Multiple Regression Hidden Semi-Markov Models for Natural Synthesized Voices""
+
+This title encapsulates the key aspects of",Enhanced Singing Style Control Using Multiple Regression Hidden Semi-Markov Models for Natural Synthesized Voices,True,0.2068965517241379,244,32,0.0995,0.2068965517241379,0.1621621621621621,0.1621621621621621
+LaMP_5,3B,vllm,k0,,0,111260,"Title: ""Polytopal Structure of the Tight-Span for Totally Split-Decomposable Metrics: A Canonical Decomposition""
+
+This title encapsulates the main focus",Polytopal Structure of the Tight-Span for Totally Split-Decomposable Metrics: A Canonical Decomposition,True,0.6666666666666666,232,32,0.0995,0.7407407407407408,0.6470588235294118,0.5294117647058824
+LaMP_5,3B,vllm,k0,,0,111866,"Title: ""MIP-DOI: Information Sharing in Loosely-Coupled Extended-Duration Teamwork Using Mutual Influence Potential Networks""
+
+This title encapsulates",MIP-DOI: Information Sharing in Loosely-Coupled Extended-Duration Teamwork Using Mutual Influence Potential Networks,True,0.5714285714285715,282,32,0.0995,0.8571428571428571,0.7499999999999999,0.5
+LaMP_5,3B,vllm,k0,,0,1111167,Title: Predicting User Engagement in Search Tasks Using Behavioral Log Data: A Supervised Learning Approach,Predicting User Engagement in Search Tasks Using Behavioral Log Data: A Supervised Learning Approach,True,0.2105263157894736,270,20,0.0995,0.2105263157894736,0.2,0.2
+LaMP_5,3B,vllm,k0,,0,111750,"Title: ""Development of an Educational Provisioning System (EPS) for Flexible Online Course Delivery in Adult Education""
+
+This title encapsulates the main focus of the paper",Development of an Educational Provisioning System (EPS) for Flexible Online Course Delivery in Adult Education,True,0.2105263157894737,262,32,0.0995,0.3157894736842105,0.2068965517241379,0.1379310344827586
+LaMP_5,3B,vllm,k0,,0,111932,"Title: ""A Comprehensive Survey of Spatio-Temporal Modelling in Geographic Information Science: Trends, Developments, and Future Directions""
+
+This title encapsulates","A Comprehensive Survey of Spatio-Temporal Modelling in Geographic Information Science: Trends, Developments, and Future Directions",True,0.4166666666666667,199,32,0.0995,0.5833333333333334,0.4999999999999999,0.3571428571428571
+LaMP_5,3B,vllm,k0,,0,111591,"Title: Open Source Approach to Information Scent: Enhancing Novice Interface Exploration and Research
+
+This title encapsulates the key points of the abstract, highlighting the",Open Source Approach to Information Scent: Enhancing Novice Interface Exploration and Research,True,0.631578947368421,191,32,0.1069,0.631578947368421,0.3870967741935483,0.3870967741935483
+LaMP_5,3B,vllm,k0,,0,111231,Title: Strengthening Sufficient Conditions for Equivalence in Time Petri Nets via Structural and Temporal Analysis,Strengthening Sufficient Conditions for Equivalence in Time Petri Nets via Structural and Temporal Analysis,True,0.1666666666666666,258,23,0.1069,0.1666666666666666,0.16,0.16
+LaMP_5,3B,vllm,k0,,0,1111468,"Title: ""TiD-Based Update Index for Real-Time Big-Data Analysis in Column-Oriented DBMSs Utilizing Storage Class Memories""
+
+This title encaps",TiD-Based Update Index for Real-Time Big-Data Analysis in Column-Oriented DBMSs Utilizing Storage Class Memories,True,0.0,228,32,0.1069,0.0,0.0,0.0
+LaMP_5,3B,vllm,k0,,0,1111079,"Title: ""Enhancing Variant Calling Accuracy with Pan-Genomic References: A Comparative Study with GATK""",Enhancing Variant Calling Accuracy with Pan-Genomic References: A Comparative Study with GATK,True,0.0909090909090909,82,24,0.1069,0.1818181818181818,0.1739130434782608,0.0869565217391304
+LaMP_5,3B,vllm,k0,,0,1111315,Title: Long Short-Term Relation Transformer (LSRT): Enhancing Video Captioning through Spatial and Temporal Graph Reasoning,Long Short-Term Relation Transformer (LSRT): Enhancing Video Captioning through Spatial and Temporal Graph Reasoning,True,0.5384615384615385,300,26,0.1069,0.5384615384615385,0.5185185185185185,0.5185185185185185
+LaMP_5,3B,vllm,k0,,0,1111400,"Title: Comparative Analysis of Labeled Sample Selection Approaches for Enhancing Semisupervised Learning in Complex Visual Pattern Recognition Tasks
+
+This title encapsulates the main",Comparative Analysis of Labeled Sample Selection Approaches for Enhancing Semisupervised Learning in Complex Visual Pattern Recognition Tasks,True,0.625,216,32,0.1069,0.7500000000000001,0.6842105263157895,0.5263157894736841
+LaMP_5,3B,vllm,k0,,0,111924,Title: Energy-Efficient Online Service Function Chaining Orchestration Across Multiple Domains: An ILP Formulation and Heuristic Approach,Energy-Efficient Online Service Function Chaining Orchestration Across Multiple Domains: An ILP Formulation and Heuristic Approach,True,0.4137931034482758,275,29,0.1069,0.4827586206896552,0.4666666666666667,0.4000000000000001
+LaMP_5,3B,vllm,k0,,0,111442,"Title: ""Multi-Modal Sentiment, Emotion, and Sarcasm-Aware Frameworks for Detecting Cyberbullying in Code-Mixed Memes","Multi-Modal Sentiment, Emotion, and Sarcasm-Aware Frameworks for Detecting Cyberbullying in Code-Mixed Memes",True,0.5625,320,32,0.1069,0.7500000000000001,0.7272727272727272,0.5454545454545455
+LaMP_5,3B,vllm,k0,,0,1111338,"Title: ""A Comprehensive Methodology for Creating Therapeutic Exergames: Balancing Exercise and Engagement for Real Therapy Pathways""",A Comprehensive Methodology for Creating Therapeutic Exergames: Balancing Exercise and Engagement for Real Therapy Pathways,True,0.3448275862068965,262,27,0.1069,0.4137931034482759,0.3999999999999999,0.3333333333333333
+LaMP_5,3B,vllm,k0,,0,111502,Title: Interactive Fuzzy Programming for Multiobjective Fuzzy Random Linear Programming via Possibility-Based Probability Maximization,Interactive Fuzzy Programming for Multiobjective Fuzzy Random Linear Programming via Possibility-Based Probability Maximization,True,0.896551724137931,152,22,0.1069,0.896551724137931,0.8666666666666667,0.8666666666666667
+LaMP_5,3B,vllm,k0,,0,111181,Title: Integrating Game-Based Learning with Peer Response: A Joyful Approach to Enhancing Writing Performance in High- and Low-Ability Students,Integrating Game-Based Learning with Peer Response: A Joyful Approach to Enhancing Writing Performance in High- and Low-Ability Students,True,0.303030303030303,199,29,0.1069,0.4242424242424242,0.4117647058823528,0.2941176470588235
+LaMP_5,3B,vllm,k0,,0,1111143,Title: Adaptive Robust Control for Coaxial-Rotor Micro-Aerial Vehicles Using Neural Networks and Observer Techniques,Adaptive Robust Control for Coaxial-Rotor Micro-Aerial Vehicles Using Neural Networks and Observer Techniques,True,0.2758620689655172,233,23,0.1069,0.3448275862068965,0.3333333333333333,0.2666666666666666
+LaMP_5,3B,vllm,k0,,0,111700,Title: Runtime Adaptive Cache-Coherence Management for Heterogeneous Systems-on-Chip with FPGA-Based Evaluation,Runtime Adaptive Cache-Coherence Management for Heterogeneous Systems-on-Chip with FPGA-Based Evaluation,True,0.0909090909090909,158,21,0.1069,0.0909090909090909,0.0869565217391304,0.0869565217391304
+LaMP_5,3B,vllm,k0,,0,111626,"Title: ""Probabilistic Predicates for Accelerating Machine Learning Inference: A Prototype Query Processing Engine""
+
+This title encapsulates the key elements of the abstract",Probabilistic Predicates for Accelerating Machine Learning Inference: A Prototype Query Processing Engine,True,0.2352941176470588,228,32,0.1069,0.2352941176470588,0.2222222222222221,0.1481481481481481
+LaMP_5,3B,vllm,k0,,0,111751,"Title: ""Automated and Language-Independent Methods for Computing Sense Distributions in Corpora: Enhancing Word Sense Disambiguation Performance""",Automated and Language-Independent Methods for Computing Sense Distributions in Corpora: Enhancing Word Sense Disambiguation Performance,True,0.2307692307692307,136,30,0.1069,0.3076923076923077,0.2962962962962963,0.2222222222222222
+LaMP_5,3B,vllm,k0,,0,111279,"Title: ""A Comprehensive Survey of Per-Instance Algorithm Selection: From Discrete to Continuous Problems""
+
+This title encapsulates the broad scope of the paper, covering",A Comprehensive Survey of Per-Instance Algorithm Selection: From Discrete to Continuous Problems,True,0.2105263157894736,339,32,0.1069,0.3157894736842105,0.2,0.1333333333333333
+LaMP_5,3B,vllm,k0,,0,1111092,"Title: ""Analyzing the Impact of Code Smells on Energy Consumption in Android Applications: A Large-Scale Empirical Study""",Analyzing the Impact of Code Smells on Energy Consumption in Android Applications: A Large-Scale Empirical Study,True,0.5999999999999999,297,27,0.1069,0.5999999999999999,0.5806451612903226,0.5806451612903226
+LaMP_5,3B,vllm,k0,,0,111518,"Title: Enhancing Software Measurement with GQM+Strategies(R): Linking Operational Goals to Organizational Strategies
+
+This title encapsulates the main focus of the",Enhancing Software Measurement with GQM+Strategies(R): Linking Operational Goals to Organizational Strategies,True,0.24,218,32,0.1069,0.48,0.3529411764705882,0.1764705882352941
+LaMP_5,3B,vllm,k0,,0,1111216,"Title: GORA-S: An Optimized Algorithm for Real-Time Humanoid Action Recognition Using Skeleton Sequences
+
+This title encapsulates the key elements of the paper",GORA-S: An Optimized Algorithm for Real-Time Humanoid Action Recognition Using Skeleton Sequences,True,0.16,339,32,0.1069,0.2399999999999999,0.2285714285714286,0.1714285714285714
+LaMP_5,3B,vllm,k0,,0,111424,"Title: ""Exploring Facebook as a Complementary Tool in Higher Education: Enhancing Teaching and Learning""
+
+This title encapsulates the main focus of the paper,",Exploring Facebook as a Complementary Tool in Higher Education: Enhancing Teaching and Learning,True,0.3478260869565217,99,32,0.1069,0.5217391304347826,0.3636363636363636,0.2424242424242424
+LaMP_5,3B,vllm,k0,,0,1111359,Title: **VIP-GAN: An Unsupervised Representation Learning Approach for 3D Shapes Using View Inter-Prediction and Global Memory**,VIP-GAN: An Unsupervised Representation Learning Approach for 3D Shapes Using View Inter-Prediction and Global Memory,True,0.4324324324324324,265,30,0.1069,0.5945945945945946,0.5789473684210527,0.4210526315789474
+LaMP_5,3B,vllm,k0,,0,1111006,"Title: Intermittent Output Triggered Backstepping Control for Uncertain Nonlinear Systems Using Dynamic Filtering and Observer Design
+
+This title encapsulates the key",Intermittent Output Triggered Backstepping Control for Uncertain Nonlinear Systems Using Dynamic Filtering and Observer Design,True,0.4444444444444445,365,32,0.1069,0.5925925925925926,0.4848484848484849,0.3636363636363636
+LaMP_5,3B,vllm,k0,,0,111330,Title: Address-first Value-next Predictor with Value Prefetching (AVPP): Improving Load Value Prediction for Efficient Superscalar Processors,Address-first Value-next Predictor with Value Prefetching (AVPP): Improving Load Value Prediction for Efficient Superscalar Processors,True,0.7058823529411765,477,29,0.1069,0.8235294117647058,0.7999999999999999,0.6857142857142857
+LaMP_5,3B,vllm,k0,,0,1111470,"Title: Temporal Density Predictability and Spatial Distribution Modeling of Real-World Buildings: A Comprehensive Data-Driven Study
+
+This title encapsulates the main focus of",Temporal Density Predictability and Spatial Distribution Modeling of Real-World Buildings: A Comprehensive Data-Driven Study,True,0.1379310344827586,411,32,0.1069,0.1379310344827586,0.1081081081081081,0.1081081081081081
+LaMP_5,3B,vllm,k0,,0,111303,"Title: ""3D-Printed Smart Eyeglasses for Real-Time Dietary Monitoring via Temporalis Muscle Activity""",3D-Printed Smart Eyeglasses for Real-Time Dietary Monitoring via Temporalis Muscle Activity,True,0.1739130434782608,107,25,0.1069,0.2608695652173913,0.25,0.1666666666666666
+LaMP_5,3B,vllm,k0,,0,111113,"Title: ""BCIs in Artistic Expression: A Workshop to Bridge BCI and HCI Research with Artists and Designers""",BCIs in Artistic Expression: A Workshop to Bridge BCI and HCI Research with Artists and Designers,True,0.1818181818181818,185,26,0.1069,0.1818181818181818,0.1739130434782609,0.1739130434782609
+LaMP_5,3B,vllm,k0,,0,111828,Title: GOPipe: A Granularity-Oblivious Framework for Efficient Pipelined Stencil Execution,GOPipe: A Granularity-Oblivious Framework for Efficient Pipelined Stencil Execution,True,0.7272727272727272,155,22,0.1069,0.7272727272727272,0.6956521739130435,0.6956521739130435
+LaMP_5,3B,vllm,k0,,0,111988,"Title: ""Generic Semantic Frames from FrameNet for Domain-Adaptive Dialog Understanding: A Syntactic Dependency Approach""
+
+This title encapsulates the key elements of",Generic Semantic Frames from FrameNet for Domain-Adaptive Dialog Understanding: A Syntactic Dependency Approach,True,0.1904761904761904,165,32,0.1069,0.1904761904761904,0.2068965517241379,0.1379310344827586
+LaMP_5,3B,vllm,k0,,0,111646,"Title: ""Real-Time Single Image Deblurring and Video Reconstruction from Motion Blurred Images""",Real-Time Single Image Deblurring and Video Reconstruction from Motion Blurred Images,True,0.125,216,20,0.1069,0.125,0.1176470588235294,0.1176470588235294
+LaMP_5,3B,vllm,k0,,0,111532,"Title: ""Analyzing Randomized Rumor Spreading with Buffers: Upper and Lower Bounds for Push and Pull Algorithms""
+
+This title encapsulates the main focus",Analyzing Randomized Rumor Spreading with Buffers: Upper and Lower Bounds for Push and Pull Algorithms,True,0.4166666666666667,211,32,0.1069,0.4166666666666667,0.3225806451612903,0.3225806451612903
+LaMP_5,3B,vllm,k0,,0,111535,"Title: Dynamic Extensibility for Cross-Document Linking: Supporting Emerging Document Formats in Cross-Media Information Spaces
+
+This title encapsulates the key points of",Dynamic Extensibility for Cross-Document Linking: Supporting Emerging Document Formats in Cross-Media Information Spaces,True,0.1739130434782609,201,32,0.1069,0.1739130434782609,0.1290322580645161,0.1290322580645161
+LaMP_5,3B,vllm,k0,,0,1111464,Title: **Multi-Scale GAN for Automatic Context and Background Hallucination from Face Masks**,Multi-Scale GAN for Automatic Context and Background Hallucination from Face Masks,True,0.3846153846153846,295,21,0.1069,0.5384615384615384,0.5185185185185186,0.3703703703703704
+LaMP_5,3B,vllm,k0,,0,1111151,"Title: ""Multiuser Steered Multiset Space-Time Shift Keying for Millimeter-Wave Communications with Analogue Beamforming Enhancement""",Multiuser Steered Multiset Space-Time Shift Keying for Millimeter-Wave Communications with Analogue Beamforming Enhancement,True,0.846153846153846,119,28,0.1069,0.846153846153846,0.8148148148148148,0.8148148148148148
+LaMP_5,3B,vllm,k0,,0,1111319,"Title: ""Widar2.0: A Single-Link WiFi-Based System for Passive Human Localization and Tracking""",Widar2.0: A Single-Link WiFi-Based System for Passive Human Localization and Tracking,True,0.4,244,24,0.1069,0.64,0.6153846153846153,0.3846153846153846
+LaMP_5,3B,vllm,k0,,0,111578,"Title: ""Automated Root Cause Analysis and Explanations for Machine Learning Pipeline Failures Using Iteration and Provenance""",Automated Root Cause Analysis and Explanations for Machine Learning Pipeline Failures Using Iteration and Provenance,True,0.2105263157894737,168,27,0.1069,0.2105263157894737,0.2,0.2
+LaMP_5,3B,vllm,k0,,0,111938,Title: Sublinear Secure k-NN Query Outsourcing with kd-Trees and Garbled Circuits for DBaaS,Sublinear Secure k-NN Query Outsourcing with kd-Trees and Garbled Circuits for DBaaS,True,0.2399999999999999,219,24,0.1069,0.32,0.3076923076923076,0.2307692307692307
+LaMP_5,3B,vllm,k0,,0,111505,"Title: ""Bounding Magnitude Response in Line Spectral Estimation via Semidefinite Constraints""
+
+This title encapsulates the main topic of the paper, which revolves",Bounding Magnitude Response in Line Spectral Estimation via Semidefinite Constraints,True,0.08,107,32,0.1069,0.08,0.2162162162162162,0.1621621621621621
+LaMP_5,3B,vllm,k0,,0,1111096,"Title: A Survey of Models for Topic Analysis, Information Diffusion, and Social Connection Properties on Online Social Networks: Open Challenges and Future Directions","A Survey of Models for Topic Analysis, Information Diffusion, and Social Connection Properties on Online Social Networks: Open Challenges and Future Directions",True,0.4571428571428572,140,29,0.1069,0.4571428571428572,0.4444444444444444,0.4444444444444444
+LaMP_5,3B,vllm,k0,,0,1111467,"Title: ""Review of In-Body Wireless Medical Devices: Implantables and Ingestibles for Sensing and Stimulation""
+
+This title encapsulates the main",Review of In-Body Wireless Medical Devices: Implantables and Ingestibles for Sensing and Stimulation,True,0.64,108,32,0.1069,0.64,0.5161290322580645,0.5161290322580645
+LaMP_5,3B,vllm,k0,,0,1111212,"Title: ""Enhancing Online Information Problem Solving Skills through Video-Based Modelling Examples: A Comparative Study""
+
+This title encapsulates the key elements of the abstract",Enhancing Online Information Problem Solving Skills through Video-Based Modelling Examples: A Comparative Study,True,0.32,241,32,0.1069,0.4799999999999999,0.4,0.2285714285714286
+LaMP_5,3B,vllm,k0,,0,1111321,"Title: ""Strategic Dynamics in Stock Markets: Fundamentalists, Chartists, and Zero-Information Traders in Replicator Competition""
+
+This title encapsulates","Strategic Dynamics in Stock Markets: Fundamentalists, Chartists, and Zero-Information Traders in Replicator Competition",True,0.074074074074074,285,32,0.1069,0.074074074074074,0.064516129032258,0.064516129032258
+LaMP_5,3B,vllm,k0,,0,1111436,"Title: ""Reviving Algorithms in Medicine: A Comprehensive Look at Protein Design and Its Transformative Impact on Therapeutics""
+
+This title encapsulates the main themes of",Reviving Algorithms in Medicine: A Comprehensive Look at Protein Design and Its Transformative Impact on Therapeutics,True,0.2,224,32,0.1069,0.2,0.1428571428571428,0.1428571428571428
+LaMP_5,3B,vllm,k0,,0,111829,"Title: Learning-Based D2D Caching Algorithm for Minimizing Average Transmission Delay in Dynamic Cellular Networks
+
+This title encapsulates the key elements of the paper",Learning-Based D2D Caching Algorithm for Minimizing Average Transmission Delay in Dynamic Cellular Networks,True,0.4166666666666666,354,32,0.1069,0.5833333333333334,0.4117647058823529,0.2941176470588235
+LaMP_5,3B,vllm,k0,,0,111870,Title: GStar: A Framework for Efficiently Answering Top-k Star Queries on Massive Knowledge Graphs,GStar: A Framework for Efficiently Answering Top-k Star Queries on Massive Knowledge Graphs,True,0.6666666666666667,252,22,0.1069,0.6666666666666667,0.6470588235294117,0.6470588235294117
+LaMP_5,3B,vllm,k0,,0,111403,"Title: ""Validation of Connectivity-Based Cortex Parcellation: A Trade-off Analysis for Improved Informativeness and Robustness""
+
+This title encapsulates the main",Validation of Connectivity-Based Cortex Parcellation: A Trade-off Analysis for Improved Informativeness and Robustness,True,0.4545454545454545,202,32,0.1069,0.5454545454545455,0.4285714285714285,0.3571428571428571
+LaMP_5,3B,vllm,k0,,0,111812,"Title: Enhancing PSCL Decoding Performance and Efficiency: Code Construction, CRC Allocation, and List Size Bounds
+
+This title encapsulates the main focus of the","Enhancing PSCL Decoding Performance and Efficiency: Code Construction, CRC Allocation, and List Size Bounds",True,0.1481481481481481,228,32,0.1069,0.2962962962962963,0.2777777777777777,0.1666666666666666
+LaMP_5,3B,vllm,k0,,0,111420,Title: Enhancing Patient Compliance to Anticoagulation Therapy: Design and Evaluation of the Motivational Patient Assistant (MPA) within the MobiGuide,Enhancing Patient Compliance to Anticoagulation Therapy: Design and Evaluation of the Motivational Patient Assistant (MPA) within the MobiGuide,True,0.2051282051282051,284,32,0.1069,0.2051282051282051,0.2,0.2
+LaMP_5,3B,vllm,k0,,0,111893,"Title: Extending Time Reversal and Ping-Pong Optimized Pulse Shaping for Optimal MISO-OFDM Waveform Design
+
+This title encaps",Extending Time Reversal and Ping-Pong Optimized Pulse Shaping for Optimal MISO-OFDM Waveform Design,True,0.2580645161290323,194,32,0.1069,0.3225806451612903,0.2857142857142857,0.2285714285714285
+LaMP_5,3B,vllm,k0,,0,1111233,"Title: ""Testing Challenges and Methods for Die-to-Die Interconnects in 3D-ICs: Addressing Parametric Defects""
+
+This",Testing Challenges and Methods for Die-to-Die Interconnects in 3D-ICs: Addressing Parametric Defects,True,0.4285714285714285,208,32,0.1069,0.4285714285714285,0.4000000000000001,0.4000000000000001
+LaMP_5,3B,vllm,k0,,0,11136,"Title: ""Energy Efficiency and Resilience in Real-Time UAV Video Summarization: A Software Approximation Study""",Energy Efficiency and Resilience in Real-Time UAV Video Summarization: A Software Approximation Study,True,0.1538461538461538,285,25,0.1069,0.3076923076923076,0.2962962962962963,0.1481481481481481

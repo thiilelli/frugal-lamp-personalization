@@ -1,0 +1,12 @@
+{
+ "LaMP_2": {
+  "task": "LaMP_2",
+  "n_users": 334,
+  "n_items": 3658,
+  "n_items_truncated": 0,
+  "pct_items_truncated": 0.0,
+  "item_text_tokens_mean": 61.04264625478403,
+  "n_queries_truncated": 0,
+  "n_queries_without_marker": 0
+ }
+}

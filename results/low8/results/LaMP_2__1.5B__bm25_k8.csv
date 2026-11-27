@@ -1,0 +1,335 @@
+task,model,engine,condition,retriever,k,user_id,raw_output,prediction,valid,score,n_input_tokens,n_output_tokens,batch_time_s
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81872,sci-fi,sci-fi,True,0.0,738,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811102,classic,classic,True,0.0,753,2,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811191,comedy,comedy,True,0.0,919,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81252,sci-fi,sci-fi,True,1.0,887,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81447,psychology,psychology,True,0.0,702,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81825,social commentary,social commentary,True,0.0,821,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81529,western,western,False,0.0,710,2,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81659,western,western,False,0.0,697,2,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,8139,action,action,True,0.0,850,2,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811382,action,action,True,0.0,635,2,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811387,fantasy,fantasy,True,0.0,779,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811256,fantasy,fantasy,True,0.0,852,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,8125,dystopia,dystopia,True,0.0,768,4,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81182,comedy,comedy,True,0.0,807,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81413,comedy,comedy,True,1.0,800,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811099,violence,violence,True,0.0,788,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81690,psychology,psychology,True,0.0,711,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81824,social commentary,social commentary,True,0.0,807,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811304,action,action,True,0.0,890,2,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81869,fantasy,fantasy,True,1.0,700,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81719,dark comedy,dark comedy,True,0.0,789,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81761,action,action,True,0.0,881,2,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81138,fantasy,fantasy,True,1.0,814,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81742,twist ending,twist ending,True,1.0,906,4,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81654,dystopia,dystopia,True,0.0,631,4,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81414,classic,classic,True,0.0,762,2,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81243,comedy,comedy,True,1.0,867,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811097,dystopia,dystopia,True,0.0,737,4,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81133,gangster,gangster,False,0.0,809,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811303,psychology,psychology,True,0.0,841,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81178,sci-fi,sci-fi,True,1.0,862,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81631,action,action,True,0.0,813,2,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81707,dystopia,dystopia,True,0.0,895,4,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81198,action,action,True,0.0,751,2,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811381,fantasy,fantasy,True,1.0,759,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,8147,comedy,comedy,True,0.0,704,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81752,action,action,True,1.0,847,2,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81847,action,action,True,0.0,825,2,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81179,dystopia,dystopia,True,0.0,751,4,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811041,sci-fi,sci-fi,True,1.0,699,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811040,romance,romance,True,0.0,759,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81465,classic,classic,True,1.0,879,2,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81464,action,action,True,1.0,859,2,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81288,romance,romance,True,1.0,986,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81605,action,action,True,0.0,967,2,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81589,psychology,psychology,True,0.0,819,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,8198,fantasy,fantasy,True,0.0,788,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,8184,space opera,space opera,False,0.0,800,3,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81966,dystopia,dystopia,True,1.0,879,4,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,8155,twist ending,twist ending,True,0.0,687,4,0.1557
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81721,based on a book,based on a book,True,0.0,745,5,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81811,action,action,True,0.0,1036,2,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811038,fantasy,fantasy,True,0.0,885,3,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81996,dystopia,dystopia,True,0.0,610,4,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811186,fantasy,fantasy,True,0.0,726,3,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81383,dystopia,dystopia,True,0.0,767,4,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81547,action,action,True,0.0,688,2,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811056,fantasy,fantasy,True,0.0,771,3,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81997,dystopia,dystopia,True,0.0,593,4,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81753,action,action,True,0.0,771,2,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811238,action,action,True,0.0,725,2,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81652,dark comedy,dark comedy,True,0.0,838,3,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811365,psychology,psychology,True,0.0,702,3,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811371,action,action,True,0.0,782,2,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81519,romance,romance,True,0.0,786,3,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,8128,dystopia,dystopia,True,0.0,781,4,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811325,action,action,True,0.0,853,2,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81760,fantasy,fantasy,True,1.0,891,3,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81473,action,action,True,0.0,880,2,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811354,dystopia,dystopia,True,0.0,818,4,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811317,fantasy,fantasy,True,0.0,813,3,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81789,dystopia,dystopia,True,1.0,850,4,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81743,romance,romance,True,0.0,765,3,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811364,sci-fi,sci-fi,True,1.0,731,3,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811108,sci-fi,sci-fi,True,0.0,924,3,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81116,fantasy,fantasy,True,0.0,789,3,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81956,dystopia,dystopia,True,0.0,783,4,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,8191,action,action,True,0.0,828,2,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811039,dystopia,dystopia,True,0.0,843,4,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81118,fantasy,fantasy,True,1.0,846,3,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81137,fantasy,fantasy,True,1.0,814,3,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81160,action,action,True,0.0,763,2,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811015,dystopia,dystopia,True,0.0,830,4,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81717,psychology,psychology,True,0.0,687,3,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81807,dystopia,dystopia,True,0.0,727,4,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81889,romance,romance,True,1.0,889,3,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,815,comedy,comedy,True,1.0,837,3,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81701,action,action,True,1.0,785,2,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811348,dystopia,dystopia,True,0.0,707,4,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81379,action,action,True,0.0,787,2,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81999,fantasy,fantasy,True,0.0,831,3,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81718,thought-provoking,thought-provoking,True,0.0,767,5,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,8146,western,western,False,0.0,703,2,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81294,action,action,True,0.0,822,2,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811235,comedy,comedy,True,1.0,784,3,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811199,classic,classic,True,0.0,780,2,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81504,dark comedy,dark comedy,True,1.0,819,3,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81295,romance,romance,True,0.0,860,3,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811080,romance,romance,True,1.0,625,3,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811275,biography,biography,False,0.0,738,3,0.153
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81611,drama,drama,False,0.0,954,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81706,sci-fi,sci-fi,True,0.0,828,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811326,comedy,comedy,True,1.0,906,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811272,thought-provoking,thought-provoking,True,0.0,917,5,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81935,psychology,psychology,True,0.0,751,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81918,comedy,comedy,True,0.0,744,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81876,sci-fi,sci-fi,True,1.0,723,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,8140,comedy,comedy,True,0.0,927,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81296,fantasy,fantasy,True,0.0,859,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81582,true story,true story,True,0.0,731,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81292,psychology,psychology,True,1.0,890,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811222,sci-fi,sci-fi,True,1.0,728,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81604,action,action,True,0.0,886,2,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81814,action,action,True,0.0,626,2,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81859,fantasy,fantasy,True,1.0,822,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81676,action,action,True,0.0,814,2,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81421,sci-fi,sci-fi,True,0.0,851,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81633,action,action,True,0.0,828,2,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81864,dystopia,dystopia,True,0.0,869,4,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81583,true story,true story,True,0.0,775,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81965,crime,crime,False,0.0,875,2,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81298,twist ending,twist ending,True,0.0,809,4,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81588,action,action,True,0.0,838,2,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81380,sci-fi,sci-fi,True,0.0,839,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81474,sci-fi,sci-fi,True,1.0,858,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81482,action,action,True,1.0,938,2,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811192,romance,romance,True,0.0,829,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81634,sci-fi,sci-fi,True,0.0,772,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811379,fantasy,fantasy,True,1.0,848,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,8154,fantasy,fantasy,True,0.0,785,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811318,space-opera,space-opera,False,0.0,817,4,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81270,action,action,True,0.0,714,2,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81120,fantasy,fantasy,True,0.0,611,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81983,dark comedy,dark comedy,True,0.0,923,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811234,western,western,False,0.0,777,2,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81856,action,action,True,0.0,862,2,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811031,dystopia,dystopia,True,1.0,931,4,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81518,fantasy,fantasy,True,0.0,809,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811101,comedy,comedy,True,0.0,814,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811043,romance,romance,True,0.0,754,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81443,true story,true story,True,1.0,975,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81846,comedy,comedy,True,1.0,811,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,8182,action,action,True,1.0,850,2,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811004,action,action,True,0.0,715,2,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81658,psychology,psychology,True,0.0,668,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81132,action,action,True,0.0,751,2,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81968,action,action,True,1.0,728,2,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81629,action,action,True,1.0,699,2,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81592,action,action,True,1.0,781,2,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81452,sci-fi,sci-fi,True,0.0,799,3,0.158
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81268,sci-fi,sci-fi,True,1.0,782,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,8129,true story,true story,True,1.0,778,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81755,dystopia,dystopia,True,0.0,838,4,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811378,action,action,True,0.0,686,2,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81653,psychology,psychology,True,0.0,673,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81890,sci-fi,sci-fi,True,1.0,659,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81982,dystopia,dystopia,True,0.0,906,4,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81596,fantasy,fantasy,True,0.0,866,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811032,psychology,psychology,True,0.0,861,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81494,twist ending,twist ending,True,0.0,791,4,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811315,thought-provoking,thought-provoking,True,0.0,802,5,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81866,violence,violence,True,1.0,644,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81860,fantasy,fantasy,True,1.0,775,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81848,crime,crime,False,0.0,760,2,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81756,fantasy,fantasy,True,0.0,753,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81675,comedy,comedy,True,1.0,809,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81453,romance,romance,True,0.0,674,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81612,romance,romance,True,1.0,772,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81112,action,action,True,0.0,762,2,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81863,dark comedy,dark comedy,True,0.0,933,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81419,dystopia,dystopia,True,0.0,643,4,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81590,classic,classic,True,1.0,767,2,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811346,psychology,psychology,True,1.0,746,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811079,fantasy,fantasy,True,0.0,841,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,8181,sci-fi,sci-fi,True,1.0,821,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81870,comedy,comedy,True,0.0,667,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811044,dark comedy,dark comedy,True,0.0,667,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811257,comedy,comedy,True,0.0,688,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811230,action,action,True,1.0,870,2,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81998,thought-provoking,thought-provoking,True,1.0,848,5,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811091,fantasy,fantasy,True,0.0,671,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81203,sci-fi,sci-fi,True,0.0,790,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81849,action,action,True,0.0,856,2,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81152,sci-fi,sci-fi,True,1.0,635,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811306,action,action,True,0.0,801,2,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811213,sci-fi,sci-fi,True,1.0,614,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81422,action,action,True,1.0,738,2,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81387,dystopia,dystopia,True,1.0,871,4,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,8122,action,action,True,0.0,703,2,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81630,action,action,True,1.0,717,2,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81192,action,action,True,1.0,867,2,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81736,dystopia,dystopia,True,0.0,789,4,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81156,action,action,True,0.0,745,2,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811305,true story,true story,True,1.0,836,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81919,action,action,True,1.0,744,2,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811109,romance,romance,True,0.0,830,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811274,psychology,psychology,True,0.0,752,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811089,biography,biography,False,0.0,859,3,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811086,action,action,True,1.0,867,2,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81469,action,action,True,1.0,689,2,0.1442
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81790,dystopia,dystopia,True,0.0,818,4,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,8137,action,action,True,0.0,928,2,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81386,dystopia,dystopia,True,0.0,952,4,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81698,action,action,True,0.0,847,2,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81119,action,action,True,0.0,792,2,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81806,romance,romance,True,0.0,730,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81153,true story,true story,True,0.0,741,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81423,action,action,True,1.0,760,2,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81656,sci-fi,sci-fi,True,0.0,884,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811361,true story,true story,True,0.0,680,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811393,action,action,True,0.0,898,2,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81712,comedy,comedy,True,0.0,715,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81747,action,action,True,0.0,672,2,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811259,dystopia,dystopia,True,1.0,893,4,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811388,fantasy,fantasy,True,0.0,724,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81669,action,action,True,0.0,753,2,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81716,twist ending,twist ending,True,1.0,632,4,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81875,dystopia,dystopia,True,0.0,829,4,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81483,true story,true story,True,0.0,875,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811081,action,action,True,0.0,677,2,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,8121,dystopia,dystopia,True,0.0,867,4,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811355,romance,romance,True,0.0,729,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81841,drama,drama,False,0.0,666,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81109,true story,true story,True,1.0,703,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811380,fantasy,fantasy,True,1.0,844,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811385,comedy,comedy,True,0.0,938,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81952,comedy,comedy,True,1.0,671,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81813,dystopia,dystopia,True,0.0,619,4,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,8130,romance,romance,True,0.0,765,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811141,romance,romance,True,0.0,766,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81606,twist ending,twist ending,True,1.0,741,4,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81498,psychology,psychology,True,0.0,712,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811185,sci-fi,sci-fi,True,0.0,698,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81702,action,action,True,1.0,814,2,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81757,western,western,False,0.0,729,2,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81444,classic,classic,True,0.0,905,2,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811065,science fiction,science fiction,False,0.0,817,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81867,violence,violence,True,1.0,606,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81169,fantasy,fantasy,True,0.0,778,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811084,psychology,psychology,True,0.0,826,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81304,fantasy,fantasy,True,0.0,762,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81995,sci-fi,sci-fi,True,1.0,843,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811103,science-fiction,science-fiction,False,0.0,845,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81150,dark comedy,dark comedy,True,0.0,759,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811139,action,action,True,0.0,524,2,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811367,comedy,comedy,True,1.0,732,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811014,dystopia,dystopia,True,1.0,881,4,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81933,dystopia,dystopia,True,0.0,787,4,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81741,action,action,True,0.0,906,2,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81267,horror,horror,False,0.0,797,3,0.1472
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811362,fantasy,fantasy,True,0.0,718,3,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81934,romance,romance,True,0.0,779,3,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811092,fantasy,fantasy,True,0.0,705,3,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811347,dystopia,dystopia,True,0.0,836,4,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81266,dystopia,dystopia,True,1.0,887,4,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81418,comedy,comedy,True,1.0,679,3,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811386,dystopia,dystopia,True,0.0,795,4,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81303,dystopia,dystopia,True,0.0,788,4,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81671,dystopia,dystopia,True,0.0,805,4,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81269,violence,violence,True,0.0,812,3,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811372,twist ending,twist ending,True,0.0,719,4,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811251,fantasy,fantasy,True,0.0,710,3,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81244,comedy,comedy,True,1.0,875,3,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811402,violence,violence,True,0.0,595,3,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811098,dystopia,dystopia,True,0.0,751,4,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81497,social commentary,social commentary,True,1.0,710,3,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81689,comedy,comedy,True,0.0,753,3,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811085,fantasy,fantasy,True,0.0,850,3,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81976,dystopia,dystopia,True,0.0,771,4,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81541,fiction,fiction,False,0.0,746,2,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81159,dystopia,dystopia,True,0.0,778,4,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81496,dark comedy,dark comedy,True,1.0,783,3,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,8185,sci-fi,sci-fi,True,1.0,803,3,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81812,fantasy,fantasy,True,0.0,906,3,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81111,romance,romance,True,0.0,755,3,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81735,sci-fi,sci-fi,True,0.0,825,3,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81448,black comedy,black comedy,False,0.0,761,3,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811118,twist ending,twist ending,True,0.0,755,4,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811276,action,action,True,1.0,730,2,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81697,dystopia,dystopia,True,0.0,896,4,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81720,based on a book,based on a book,True,0.0,757,5,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81597,action,action,True,0.0,787,2,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,8127,action,action,True,0.0,737,2,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,814,dystopia,dystopia,True,0.0,793,4,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81539,comedy,comedy,True,1.0,724,3,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81468,action,action,True,0.0,716,2,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811072,action,action,True,0.0,836,2,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811294,action,action,True,0.0,605,2,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,8135,action,action,True,0.0,820,2,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81542,action,action,True,1.0,597,2,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811253,dystopia,dystopia,True,0.0,755,4,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81651,dystopia,dystopia,True,0.0,810,4,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81436,action,action,True,0.0,824,2,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81191,action,action,True,0.0,913,2,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81495,science fiction,science fiction,False,0.0,958,3,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811255,action,action,True,0.0,779,2,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81454,dystopia,dystopia,True,0.0,822,4,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81180,true story,true story,True,1.0,754,3,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81655,action,action,True,0.0,831,2,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811169,action,action,True,1.0,789,2,0.1527
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,8134,comedy,comedy,True,0.0,726,3,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81994,sci-fi,sci-fi,True,0.0,818,3,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81151,horror,horror,False,0.0,784,3,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81499,action,action,True,0.0,779,2,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81668,sci-fi,sci-fi,True,0.0,628,3,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811088,dystopia,dystopia,True,0.0,754,4,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811258,political,political,False,0.0,744,2,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,8126,dystopia,dystopia,True,1.0,784,4,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81166,action,action,True,0.0,632,2,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81115,action,action,True,0.0,865,2,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81975,action,action,True,0.0,709,2,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811240,"""true story""",true story,True,0.0,766,5,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81548,action,action,True,0.0,701,2,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811316,thought-provoking,thought-provoking,True,0.0,772,5,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,8136,action,action,True,0.0,888,2,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81549,crime,crime,False,0.0,751,2,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81794,action,action,True,1.0,890,2,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811237,dystopia,dystopia,True,0.0,801,4,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81967,action,action,True,1.0,805,2,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811100,psychology,psychology,True,0.0,684,3,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81873,comedy,comedy,True,1.0,779,3,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81287,fantasy,fantasy,True,0.0,829,3,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811064,action,action,True,0.0,732,2,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811302,dark comedy,dark comedy,True,0.0,619,3,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81737,dark comedy,dark comedy,True,0.0,896,3,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81183,action,action,True,1.0,883,2,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81463,psychology,psychology,True,0.0,756,3,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,811104,fantasy,fantasy,True,0.0,848,3,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81505,dark comedy,dark comedy,True,0.0,765,3,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81466,classic,classic,True,1.0,1022,2,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81293,psychology,psychology,True,1.0,884,3,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81157,romance,romance,True,0.0,727,3,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81550,dystopia,dystopia,True,0.0,713,4,0.1501
+LaMP_2,1.5B,vllm,bm25_k8,bm25,8,81754,dystopia,dystopia,True,0.0,793,4,0.1501

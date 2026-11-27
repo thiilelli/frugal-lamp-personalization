@@ -1,0 +1,31 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}l rrr rrr rrr rrr@{}}
+\toprule
+ & \multicolumn{3}{c}{LaMP-2 macro-F1 $\uparrow$} & \multicolumn{3}{c}{LaMP-3 RMSE $\downarrow$} & \multicolumn{3}{c}{LaMP-5 ROUGE-1 $\uparrow$} & \multicolumn{3}{c}{LaMP-5 raw ROUGE-L $\uparrow$} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(l){11-13}
+Condition & 0.5B & 1.5B & 3B & 0.5B & 1.5B & 3B & 0.5B & 1.5B & 3B & 0.5B & 1.5B & 3B \\
+\midrule
+$k=0$ & .089 & .121 & .166 & 1.147 & .896 & .936 & .396 & .398 & .416 & .327 & .324 & .305 \\
+\midrule
+BM25 $k=1$ & .145 & .198 & .231 & 1.032 & 1.016 & 1.019 & .386 & .411 & .429 & .326 & .344 & .361 \\
+BM25 $k=2$ & .145 & .229 & .237 & .973 & 1.010 & .910 & .388 & .410 & .433 & .329 & .341 & .367 \\
+BM25 $k=4$ & .155 & .205 & .275 & .991 & .958 & .872 & .394 & .413 & .439 & .328 & .342 & .374 \\
+BM25 $k=8$ & .146 & .221 & .291 & .993 & .946 & .840 & .392 & .418 & .439 & .327 & .353 & .368 \\
+BM25 $k=16$ & .177 & .212 & .292 & .980 & .871 & .925 & .386 & .416 & .433 & .322 & .351 & .355 \\
+\midrule
+Contr.\ $k=1$ & .173 & .235 & .205 & 1.048 & .953 & 1.030 & .385 & .413 & .428 & .325 & .346 & .359 \\
+Contr.\ $k=2$ & .194 & .236 & .281 & .988 & .858 & .901 & .383 & .416 & .429 & .322 & .351 & .363 \\
+Contr.\ $k=4$ & .211 & .272 & .301 & .975 & .844 & .913 & .389 & .416 & .436 & .323 & .346 & .365 \\
+Contr.\ $k=8$ & .179 & .270 & .343 & .955 & .829 & .828 & .380 & .411 & .439 & .319 & .344 & .366 \\
+Contr.\ $k=16$ & .183 & .269 & .328 & .965 & .827 & .890 & .388 & .413 & .441 & .324 & .342 & .360 \\
+\midrule
+\cond{sum} & .114 & .178 & .238 & 1.187 & .992 & .998 & .386 & .413 & .399 & .319 & .347 & .337 \\
+\cond{sum+k1} & .170 & .220 & .260 & 1.092 & .997 & 1.001 & .402 & .416 & .403 & .337 & .356 & .345 \\
+\bottomrule
+\end{tabular}
+\caption{Secondary metrics (mean over 500 users): macro-F1 over the 15 LaMP-2 tags, RMSE on LaMP-3, ROUGE-1 on cleaned LaMP-5 titles, and ROUGE-L on raw LaMP-5 outputs (whitespace stripped only), comparable to the official LaMP script. 95\% bootstrap CIs are in the released \texttt{secondary\_metrics.csv}.}
+\label{tab:secondary}
+\end{table*}
