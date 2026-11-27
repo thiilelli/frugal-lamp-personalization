@@ -2,7 +2,7 @@
 
 Code, per-user results and figures for the preprint:
 
-> Thilleli Rouas. *How Much User History Do Small Language Models Need? A Controlled Study of Retrieval-Based Personalization below 3B Parameters.* Université Mouloud Mammeri de Tizi-Ouzou, 2026.
+> Thilleli Rouas. *How Much User History Do Small Language Models Need? A Controlled Study of Retrieval-Based Personalization up to 3B Parameters.* Université Mouloud Mammeri de Tizi-Ouzou, 2026.
 
 The study measures how much retrieved user history (k profile items) small instruction-tuned models need on three LaMP tasks (LaMP-2, LaMP-3, LaMP-5), with Qwen2.5-0.5B/1.5B/3B-Instruct served by vLLM. Every experiment ran on the free Kaggle tier (2 × NVIDIA T4).
 
@@ -77,9 +77,10 @@ To regenerate only the tables and figures from the released results, step 4 is e
 ```bibtex
 @misc{rouas2026history,
   author = {Rouas, Thilleli},
-  title  = {How Much User History Do Small Language Models Need? A Controlled Study of Retrieval-Based Personalization below 3B Parameters},
+  title  = {How Much User History Do Small Language Models Need? A Controlled Study of Retrieval-Based Personalization up to 3B Parameters},
   year   = {2026},
-  note   = {Preprint}
+  note   = {Preprint, HAL Id: hal-05885875},
+  url    = {https://hal.science/hal-05885875}
 }
 ```
 
